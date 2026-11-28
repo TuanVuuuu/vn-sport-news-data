@@ -1168,5 +1168,31 @@
     "published_at": "Sat, 28 Nov 2026 20:15:23 +0700",
     "createAt": "2026-11-28T13:15:23.000Z",
     "thumbnail_blurhash": "L6EVTZl100$-KG_1yC$y00%L~V9a"
+  },
+  {
+    "id": "https://vnexpress.net/nghe-si-phi-dieu-tai-ngo-ho-van-cuong-sau-10-nam-5150109.html",
+    "category_id": "entertainment",
+    "category_name": "Giải trí",
+    "source": "VnExpress",
+    "title": "Nghệ sĩ Phi Điểu tái ngộ Hồ Văn Cường sau 10 năm",
+    "description": "Nghệ sĩ Phi Điểu, 93 tuổi, nhận lời diễn minh họa cho Hồ Văn Cường trong tiết mục \"Bà Năm\" tại liveshow \"Bước\" tối 28/11.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/11/28/ho-van-cuong-1795884215-2945-1795884382.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=gruEu7dSPfGMn_TpPc2zxg",
+    "link": "https://vnexpress.net/nghe-si-phi-dieu-tai-ngo-ho-van-cuong-sau-10-nam-5150109.html",
+    "published_at": "Sun, 29 Nov 2026 00:04:44 +0700",
+    "createAt": "2026-11-28T17:04:44.000Z",
+    "thumbnail_blurhash": "LAEUci-NDn0.6;WZENN20Ts;xu$%"
+  },
+  {
+    "id": "https://vnexpress.net/dan-sao-du-tham-do-lien-hoan-phim-quoc-te-ha-noi-5150115.html",
+    "category_id": "entertainment",
+    "category_name": "Giải trí",
+    "source": "VnExpress",
+    "title": "Dàn sao dự thảm đỏ Liên hoan phim quốc tế Hà Nội",
+    "description": "Kaity Nguyễn, Uyển Ân, cặp tình nhân Việt Anh - Quỳnh Nga, cùng dự khai mạc Liên hoan phim quốc tế Hà Nội, tối 28/11.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/11/29/haniff-1795885585.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=erB0MBMXxE42otPsoW-Ybg",
+    "link": "https://vnexpress.net/dan-sao-du-tham-do-lien-hoan-phim-quoc-te-ha-noi-5150115.html",
+    "published_at": "Sun, 29 Nov 2026 00:12:52 +0700",
+    "createAt": "2026-11-28T17:12:52.000Z",
+    "thumbnail_blurhash": "LsJ8;qxaX=o}NONIt7bHk6jYxDs-"
   }
 ]
