@@ -921,5 +921,44 @@
     "published_at": "Sun, 29 Nov 2026 00:00:00 +0700",
     "createAt": "2026-11-28T17:00:00.000Z",
     "thumbnail_blurhash": "LOFYx+01oy_2~pIBoft7%Mt7xtIU"
+  },
+  {
+    "id": "https://vnexpress.net/chay-nha-tho-hon-100-nam-tuoi-o-ninh-binh-5150165.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Cháy nhà thờ hơn 100 năm tuổi ở Ninh Bình",
+    "description": "Nhà thờ giáo xứ Nam Trực, xã Nam Minh, bốc cháy lúc rạng sáng 29/11, khu vực cung thánh gần như bị thiêu rụi, một phần mái đổ sập.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/11/29/932331570-n-1795919955-7713-1795919993.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=iTnCyC3hp0zxiWCg-V1kSw",
+    "link": "https://vnexpress.net/chay-nha-tho-hon-100-nam-tuoi-o-ninh-binh-5150165.html",
+    "published_at": "Sun, 29 Nov 2026 10:13:39 +0700",
+    "createAt": "2026-11-29T03:13:39.000Z",
+    "thumbnail_blurhash": "LUC}Xv}rJB9}=x$%R.Nes.oLa#oL"
+  },
+  {
+    "id": "https://vnexpress.net/lap-tuong-chong-on-duong-tren-cao-quoc-lo-51-5150172.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Lắp tường chống ồn đường trên cao quốc lộ 51",
+    "description": "Tường cao khoảng 2,5 m sẽ được lắp dọc tuyến đường trên cao quốc lộ 51 dài 6,2 km ở Đồng Nai, nhằm hạn chế tiếng ồn và ánh sáng ảnh hưởng khu dân cư.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/11/29/nutgiao-1795922587-5809-1795922695.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=VUPYccK1mEGF1Y79xyrPgA",
+    "link": "https://vnexpress.net/lap-tuong-chong-on-duong-tren-cao-quoc-lo-51-5150172.html",
+    "published_at": "Sun, 29 Nov 2026 10:25:46 +0700",
+    "createAt": "2026-11-29T03:25:46.000Z",
+    "thumbnail_blurhash": "LOINpyzA}uxH$,ohJ6Opt8WAW=kX"
+  },
+  {
+    "id": "https://vnexpress.net/mien-trung-giam-mua-mien-bac-sap-co-suong-mu-day-5150167.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Miền Trung giảm mưa, miền Bắc sắp có sương mù dày",
+    "description": "Mưa lớn ở miền Trung giảm dần, trong khi miền Bắc từ ngày 30/11 chuyển nhiều mây, có mưa về đêm và sáng, sương mù dày ở đồng bằng và ven biển.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/11/29/1795920606839-ffeb2c291610fca0-6857-7532-1795920856.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=4tLTOE_Ek4iqs6no6x6HtA",
+    "link": "https://vnexpress.net/mien-trung-giam-mua-mien-bac-sap-co-suong-mu-day-5150167.html",
+    "published_at": "Sun, 29 Nov 2026 10:43:41 +0700",
+    "createAt": "2026-11-29T03:43:41.000Z",
+    "thumbnail_blurhash": "LbH2.uWCWVof_Nogofofxuofofj]"
   }
 ]
