@@ -765,5 +765,44 @@
     "published_at": "Sun, 29 Nov 2026 11:00:00 +0700",
     "createAt": "2026-11-29T04:00:00.000Z",
     "thumbnail_blurhash": "L9GHPF^h#R^j~BEjRPkD0i0gNHx]"
+  },
+  {
+    "id": "https://vnexpress.net/khach-tay-gop-suc-dap-rach-trong-cua-nguoi-ma-coong-5150105.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "Khách Tây góp sức đập rách trống của người Ma Coong",
+    "description": "Người dân và du khách quốc tế cầm cây mây đập vào mặt trống trong đêm tái hiện lễ hội truyền thống của người Ma Coong, tại xã Phong Nha.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/11/28/wm1-anh-1-1795880176-1795881136.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=XKnCa-lCOACtj9xwODX4ng",
+    "link": "https://vnexpress.net/khach-tay-gop-suc-dap-rach-trong-cua-nguoi-ma-coong-5150105.html",
+    "published_at": "Sun, 29 Nov 2026 13:32:52 +0700",
+    "createAt": "2026-11-29T06:32:52.000Z",
+    "thumbnail_blurhash": "L68gW#4pE2~Uf3tQNHV@9ut7V[Rk"
+  },
+  {
+    "id": "https://vnexpress.net/bat-giu-khach-giau-600-con-ret-nhen-trong-vali-5150186.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "Bắt giữ khách giấu 600 con rết, nhện trong vali",
+    "description": "Hai hành khách Trung Quốc bị bắt ở sân bay Lima vì vận chuyển trái phép hơn 600 động vật hoang dã gồm nhện, rết, bọ cạp.",
+    "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2026/11/29/nhen-taran-jpeg-1795928628-7060-1795928802.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=C--pRWPV-sbM7eE_rg929g",
+    "link": "https://vnexpress.net/bat-giu-khach-giau-600-con-ret-nhen-trong-vali-5150186.html",
+    "published_at": "Sun, 29 Nov 2026 13:37:23 +0700",
+    "createAt": "2026-11-29T06:37:23.000Z",
+    "thumbnail_blurhash": "LNG[sHD*WEIV?a%M%Mof~pRjs:t7"
+  },
+  {
+    "id": "https://vnexpress.net/tau-du-lich-dinh-cu-duy-nhat-tren-the-gioi-van-song-khoe-5150198.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "Tàu du lịch định cư duy nhất trên thế giới vẫn 'sống khỏe'",
+    "description": "Tàu du lịch định cư vòng quanh thế giới chỉ có duy nhất một con tàu thành công, đã hoạt động gần 25 năm.",
+    "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2026/11/29/duthuyen-jpeg-1795934582-7989-1795934989.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=gbTsnJFiQp6gu_a7tqmJwQ",
+    "link": "https://vnexpress.net/tau-du-lich-dinh-cu-duy-nhat-tren-the-gioi-van-song-khoe-5150198.html",
+    "published_at": "Sun, 29 Nov 2026 15:00:00 +0700",
+    "createAt": "2026-11-29T08:00:00.000Z",
+    "thumbnail_blurhash": "LjI#$3_No}tStlNIWCxu-pofWBRj"
   }
 ]
