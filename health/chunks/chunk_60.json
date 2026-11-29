@@ -713,5 +713,31 @@
     "published_at": "Sun, 29 Nov 2026 19:00:00 +0700",
     "createAt": "2026-11-29T12:00:00.000Z",
     "thumbnail_blurhash": "LRIYOb9Ebv?b_Nt5xvD*x]t5n+kD"
+  },
+  {
+    "id": "https://vnexpress.net/vi-sao-tu-the-nam-ngoi-sai-cach-de-lam-hong-cot-song-5150154.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Vì sao tư thế nằm, ngồi sai cách dễ làm hỏng cột sống?",
+    "description": "Tư thế ngồi, nằm không phù hợp cùng những vật dụng như ghế, gối không đúng độ cao có thể tạo áp lực lên cột sống, lâu dài gây đau và ảnh hưởng chức năng vận động.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/11/29/gemini-generated-image-e5xa6me-3334-6769-1795918590.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=jxxKW37cKGEYkPk0ByTT6A",
+    "link": "https://vnexpress.net/vi-sao-tu-the-nam-ngoi-sai-cach-de-lam-hong-cot-song-5150154.html",
+    "published_at": "Mon, 30 Nov 2026 00:04:00 +0700",
+    "createAt": "2026-11-29T17:04:00.000Z",
+    "thumbnail_blurhash": "LbMQx2-;~q?b?bxux]t7M_R%M{WB"
+  },
+  {
+    "id": "https://vnexpress.net/dieu-gi-xay-ra-voi-co-bap-khi-an-trung-thuong-xuyen-5150092.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Điều gì xảy ra với cơ bắp khi ăn trứng thường xuyên?",
+    "description": "Trứng cung cấp protein chất lượng cao cùng các axit amin thiết yếu, góp phần kích thích tổng hợp protein, hỗ trợ duy trì khối cơ.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/11/28/a-nh-ma-n-hi-nh-lu-c-179587699-1942-2669-1795877066.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=M26eZBX-0zYIXFw1OLEkLg",
+    "link": "https://vnexpress.net/dieu-gi-xay-ra-voi-co-bap-khi-an-trung-thuong-xuyen-5150092.html",
+    "published_at": "Mon, 30 Nov 2026 00:05:00 +0700",
+    "createAt": "2026-11-29T17:05:00.000Z",
+    "thumbnail_blurhash": "LNKA+%?wt-$f%MtRWBxutmxaMxNG"
   }
 ]
