@@ -596,5 +596,57 @@
     "published_at": "Sun, 29 Nov 2026 19:00:00 +0700",
     "createAt": "2026-11-29T12:00:00.000Z",
     "thumbnail_blurhash": "LRIYOb9Ebv?b_Nt5xvD*x]t5n+kD"
+  },
+  {
+    "id": "https://vnexpress.net/phat-hien-bom-250-kg-tai-diem-sat-lo-quoc-lo-15d-5150261.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "Phát hiện bom 250 kg tại điểm sạt lở quốc lộ 15D",
+    "description": "Trong quá trình san gạt đất đá trên quốc lộ 15D, đoạn cách cửa khẩu quốc tế La Lay khoảng 4 km, lực lượng chức năng phát hiện quả bom nặng khoảng 250 kg.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/11/29/a-1795949950-5689-1795950018.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=8hetAAMlU_vuFRwsE29zgg",
+    "link": "https://vnexpress.net/phat-hien-bom-250-kg-tai-diem-sat-lo-quoc-lo-15d-5150261.html",
+    "published_at": "Sun, 29 Nov 2026 19:16:10 +0700",
+    "createAt": "2026-11-29T12:16:10.000Z",
+    "thumbnail_blurhash": "LLJtxN-o0e-pITS#9Zsm?^R*V@t7"
+  },
+  {
+    "id": "https://vnexpress.net/arab-saudi-tan-cong-cang-yemen-houthi-tuyen-bo-se-dap-tra-5150260.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "Arab Saudi tấn công cảng Yemen, Houthi tuyên bố sẽ đáp trả",
+    "description": "Liên quân Arab Saudi tấn công cảng Ras Isa, cơ sở nhiên liệu ở khu vực Houthi kiểm soát, khiến nhóm vũ trang Yemen ra cảnh báo trả đũa.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/11/29/5563187178137269596c-179595272-3715-8749-1795952810.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TLxNTXupvMz5NP6yEcj48g",
+    "link": "https://vnexpress.net/arab-saudi-tan-cong-cang-yemen-houthi-tuyen-bo-se-dap-tra-5150260.html",
+    "published_at": "Sun, 29 Nov 2026 19:16:32 +0700",
+    "createAt": "2026-11-29T12:16:32.000Z",
+    "thumbnail_blurhash": "LD8~KXpLIuXB?wtRadogt.XAw?xt"
+  },
+  {
+    "id": "https://vnexpress.net/nhan-sac-my-tam-tu-thap-nien-1990-toi-nay-5147783.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "Nhan sắc Mỹ Tâm từ thập niên 1990 tới nay",
+    "description": "Ca sĩ Mỹ Tâm được khen ngày càng biết cách làm đẹp, chọn trang phục bắt mắt hơn thời mới vào nghề những năm 1990.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/11/23/my-tam-qua-thoi-gian-1795422485.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=8--sVX5XRitb6O_xQeSiPg",
+    "link": "https://vnexpress.net/nhan-sac-my-tam-tu-thap-nien-1990-toi-nay-5147783.html",
+    "published_at": "Sun, 29 Nov 2026 19:16:55 +0700",
+    "createAt": "2026-11-29T12:16:55.000Z",
+    "thumbnail_blurhash": "LLGRoF%3~WI9D-s7E1ob9vs*kBoz"
+  },
+  {
+    "id": "https://vnexpress.net/ai-cua-startup-viet-phat-hien-loi-san-pham-trong-mot-giay-5150266.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "AI của startup Việt phát hiện lỗi sản phẩm trong một giây",
+    "description": "Từ những dự án robot và tự động hóa, Viet Dynamic phát triển nền tảng AI kiểm tra chất lượng sản phẩm, cho phép công nhân trực tiếp huấn luyện mô hình ngay tại nhà máy.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/11/29/b1-1795954552-7274-1795954640.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=cmeYyaWXPIH_qwJaF_qn0A",
+    "link": "https://vnexpress.net/ai-cua-startup-viet-phat-hien-loi-san-pham-trong-mot-giay-5150266.html",
+    "published_at": "Sun, 29 Nov 2026 19:30:00 +0700",
+    "createAt": "2026-11-29T12:30:00.000Z",
+    "thumbnail_blurhash": "L%PZlct7_4t7xuj[j]j@%NafM{j["
   }
 ]
