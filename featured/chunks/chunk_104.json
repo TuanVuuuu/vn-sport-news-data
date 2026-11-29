@@ -154,5 +154,31 @@
     "published_at": "Sun, 29 Nov 2026 06:00:00 +0700",
     "createAt": "2026-11-28T23:00:00.000Z",
     "thumbnail_blurhash": "L=Nm1r-Vx]oy~Ws.ayS3tRNGRjR*"
+  },
+  {
+    "id": "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-tang-tro-lai-vao-tuan-toi-5149847.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Chuyên gia dự báo giá vàng tăng trở lại vào tuần tới",
+    "description": "Giá vàng thế giới lấy lại mốc 3.600 USD một ounce sau khi chạm đáy 15 tháng, nhiều nhà phân tích nghiêng về kịch bản giá sẽ tăng trở lại.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/11/29/afp-a7np2tr-v3-highres-uaeecon-9070-9711-1795912724.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=uSXtxfqnvAFs-gULPJf23Q",
+    "link": "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-tang-tro-lai-vao-tuan-toi-5149847.html",
+    "published_at": "Sun, 29 Nov 2026 08:00:00 +0700",
+    "createAt": "2026-11-29T01:00:00.000Z",
+    "thumbnail_blurhash": "LJFp.exF0iRljIfjj@oJ0iR+};xF"
+  },
+  {
+    "id": "https://vnexpress.net/man-utd-lieu-da-cham-day-5150145.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Man Utd liệu đã chạm đáy?",
+    "description": "Thất bại 0-4 trước Brentford cho thấy Man Utd sa sút ở cả ba tuyến, và không có gì đảm bảo thầy trò Mauricio Pochettino sẽ không tiếp tục trượt sâu trong cuộc đua trụ hạng Ngoại hạng Anh.",
+    "thumbnail_url": "https://vcdn1-thethao.vnecdn.net/2026/11/29/ap26332607510091-1795914075-7275-1795914184.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=r1wl3_jptFfM9ZmJ941XAw",
+    "link": "https://vnexpress.net/man-utd-lieu-da-cham-day-5150145.html",
+    "published_at": "Sun, 29 Nov 2026 08:04:39 +0700",
+    "createAt": "2026-11-29T01:04:39.000Z",
+    "thumbnail_blurhash": "L8A0HzO=AC}H04nOeoJ~~lXROUV_"
   }
 ]
