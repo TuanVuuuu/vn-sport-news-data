@@ -1,3 +1,95 @@
 {
-  "featured": []
+  "featured": [
+    {
+      "id": "https://vnexpress.net/cuoc-phong-van-ve-ukraine-khien-con-re-ong-trump-hung-chi-trich-5149844.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Cuộc phỏng vấn về Ukraine khiến con rể ông Trump hứng chỉ trích",
+      "description": "Kushner ca ngợi ông Putin và đưa ra quan điểm gây tranh cãi về chiến sự Ukraine, khiến giới chức Kiev và nhiều chính trị gia châu Âu bất bình.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/11/28/afp-d82c6u8-v1-highres-germany-3910-2795-1795844412.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=YGp12s_Wp7P3u1cOJWifBA",
+      "link": "https://vnexpress.net/cuoc-phong-van-ve-ukraine-khien-con-re-ong-trump-hung-chi-trich-5149844.html",
+      "published_at": "Sun, 29 Nov 2026 05:00:00 +0700",
+      "createAt": "2026-11-28T22:00:00.000Z",
+      "thumbnail_blurhash": "LB97lA%40DEYWIaeozo#EJa_$vjD"
+    },
+    {
+      "id": "https://vnexpress.net/tien-vien-phi-dat-do-them-the-nao-sau-10-nam-5150108.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Tiền viện phí đắt đỏ thêm thế nào sau 10 năm?",
+      "description": "Trong 10 năm, chi tiêu y tế bình quân đầu người Việt Nam đã tăng gấp 2,4 lần. Mỗi lần đau bệnh, người Việt đang tốn tiền hơn thế nào?",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/11/28/thumbnailngang-1795881858-6519-1795882681.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=UIHDNv7p0IQ4g9iDYPbXUg",
+      "link": "https://vnexpress.net/tien-vien-phi-dat-do-them-the-nao-sau-10-nam-5150108.html",
+      "published_at": "Sun, 29 Nov 2026 06:00:00 +0700",
+      "createAt": "2026-11-28T23:00:00.000Z",
+      "thumbnail_blurhash": "L=Nm1r-Vx]oy~Ws.ayS3tRNGRjR*"
+    },
+    {
+      "id": "https://vnexpress.net/chien-thuat-danh-boi-cua-iran-voi-tau-dau-qua-hormuz-5150107.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Chiến thuật 'đánh bồi' của Iran với tàu dầu qua Hormuz",
+      "description": "Iran tăng cường áp dụng chiến thuật đánh bồi, tập kích nhiều lần vào một mục tiêu, nhằm ngăn các tàu dầu né tránh sự kiểm soát của Tehran khi qua Hormuz.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/11/28/5563187178137269595a-179588197-8686-4902-1795882329.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=kdtCa7zqaup8-10DP7ByKQ",
+      "link": "https://vnexpress.net/chien-thuat-danh-boi-cua-iran-voi-tau-dau-qua-hormuz-5150107.html",
+      "published_at": "Sun, 29 Nov 2026 06:00:00 +0700",
+      "createAt": "2026-11-28T23:00:00.000Z",
+      "thumbnail_blurhash": "LaF;?X}P%NOY%Mskt7W=I[I[R.WE"
+    },
+    {
+      "id": "https://vnexpress.net/pochettino-dan-dat-man-utd-kho-hon-toi-nghi-5150128.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Pochettino: 'Dẫn dắt Man Utd khó hơn tôi nghĩ'",
+      "description": "HLV Mauricio Pochettino thừa nhận công việc ở Man Utd khó hơn dự tính, sau khi đội thua Brentford 0-4 ngay tại Old Trafford và nguy cơ tụt xuống bét bảng Ngoại hạng Anh.",
+      "thumbnail_url": "https://vcdn1-thethao.vnecdn.net/2026/11/29/a-nh-ma-n-hi-nh-lu-c-179589967-1439-4324-1795899691.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=c1THTiCu7VB0MMGlaGnbfw",
+      "link": "https://vnexpress.net/pochettino-dan-dat-man-utd-kho-hon-toi-nghi-5150128.html",
+      "published_at": "Sun, 29 Nov 2026 06:05:56 +0700",
+      "createAt": "2026-11-28T23:05:56.000Z",
+      "thumbnail_blurhash": "L3B-*y1t9uJ:1H}G0#0f0z-V,sEM"
+    },
+    {
+      "id": "https://vnexpress.net/giam-doc-ha-noi-len-vung-cao-mo-lop-hoc-tren-may-5149596.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Giám đốc Hà Nội lên vùng cao mở 'lớp học trên mây'",
+      "description": "Tạm gác cuộc sống ở thủ đô, anh Nghiêm Trúc Tùng lên vùng cao mở 26 lớp tiếng Anh miễn phí, giúp hơn 1.150 trẻ em và người dân bản địa tự tin làm du lịch.",
+      "thumbnail_url": "https://vcdn1-giadinh.vnecdn.net/2026/11/27/a-nh-ma-n-hi-nh-lu-c-179577607-1540-5185-1795776107.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=2ldEW4hh8hGtWkGU6pc1Zw",
+      "link": "https://vnexpress.net/giam-doc-ha-noi-len-vung-cao-mo-lop-hoc-tren-may-5149596.html",
+      "published_at": "Sun, 29 Nov 2026 06:31:00 +0700",
+      "createAt": "2026-11-28T23:31:00.000Z",
+      "thumbnail_blurhash": "LGCYg@w]v#|xEx+vwfS4ELsCsBR+"
+    },
+    {
+      "id": "https://vnexpress.net/real-guc-nga-tai-bernabeu-5150129.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Real gục ngã tại Bernabeu",
+      "description": "Với thất bại 1-2 trước Alaves ở vòng 14 La Liga, thầy trò HLV Mourinho đứt mạch 10 trận thắng.",
+      "thumbnail_url": "https://vcdn1-thethao.vnecdn.net/2026/11/29/ap263327706174671-1795908905-1230-1795908956.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=0Kw3gsjXrnjkEaQzqYfIwQ",
+      "link": "https://vnexpress.net/real-guc-nga-tai-bernabeu-5150129.html",
+      "published_at": "Sun, 29 Nov 2026 06:38:10 +0700",
+      "createAt": "2026-11-28T23:38:10.000Z",
+      "thumbnail_blurhash": "L9F6OL~pRg-r4h%2-Vo~D|D%E1Vs"
+    },
+    {
+      "id": "https://vnexpress.net/lang-co-hon-900-tuoi-o-trung-quoc-duoi-ong-kinh-khach-viet-5148592.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Làng cổ hơn 900 tuổi ở Trung Quốc dưới ống kính khách Việt",
+      "description": "Hoành Thôn được UNESCO công nhận Di sản Văn hóa Thế giới và từng là bối cảnh của bộ phim Ngọa Hổ Tàng Long.",
+      "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2026/11/25/920608902-n-1795577558.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=BHE9uVxcFZezV1HzngtY3g",
+      "link": "https://vnexpress.net/lang-co-hon-900-tuoi-o-trung-quoc-duoi-ong-kinh-khach-viet-5148592.html",
+      "published_at": "Sun, 29 Nov 2026 07:00:00 +0700",
+      "createAt": "2026-11-29T00:00:00.000Z",
+      "thumbnail_blurhash": "LKFh;Y$yMybwyZkExts,E2Xnb_aK"
+    }
+  ]
 }
