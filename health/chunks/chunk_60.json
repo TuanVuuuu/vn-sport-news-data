@@ -557,5 +557,31 @@
     "published_at": "Sun, 29 Nov 2026 09:27:34 +0700",
     "createAt": "2026-11-29T02:27:34.000Z",
     "thumbnail_blurhash": "L8C=@-~V00It^jE101IUAdog4:f*"
+  },
+  {
+    "id": "https://vnexpress.net/sang-loc-phoi-co-giam-nguy-co-di-truyen-gene-ung-thu-vu-5150122.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Sàng lọc phôi có giảm nguy cơ di truyền gene ung thư vú?",
+    "description": "Tôi hiếm muộn 2 năm do giảm dự trữ buồng trứng, đột biến gene BRCA làm tăng nguy cơ ung thư vú. Thụ tinh trong ống nghiệm kết hợp sàng lọc phôi, con có thể không mang đột biến gene này không? (Thảo, 37 tuổi)",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/11/29/screenshot-at-1795887613-5894-1795887731.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=toMK7zeibci0To8ncETEUQ",
+    "link": "https://vnexpress.net/sang-loc-phoi-co-giam-nguy-co-di-truyen-gene-ung-thu-vu-5150122.html",
+    "published_at": "Sun, 29 Nov 2026 10:00:00 +0700",
+    "createAt": "2026-11-29T03:00:00.000Z",
+    "thumbnail_blurhash": "LCFrnu0101v}i_Dh-;yE~W4:t7?G"
+  },
+  {
+    "id": "https://vnexpress.net/sai-lam-khi-bo-sung-protein-khong-tot-cho-ruot-5149955.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Sai lầm khi bổ sung protein không tốt cho ruột",
+    "description": "Tăng lượng protein đột ngột, chỉ ăn thực phẩm từ động vật, thiếu chất xơ và ít uống nước có thể gây táo bón, rối loạn tiêu hóa.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/11/28/thanh-pham-1795853891-7658-1795857421.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=rabc6AKdorSaaTTPl8qUkw",
+    "link": "https://vnexpress.net/sai-lam-khi-bo-sung-protein-khong-tot-cho-ruot-5149955.html",
+    "published_at": "Sun, 29 Nov 2026 10:00:00 +0700",
+    "createAt": "2026-11-29T03:00:00.000Z",
+    "thumbnail_blurhash": "L3Bzg_0004.g+YHX%Pv#*X~p00,3"
   }
 ]
