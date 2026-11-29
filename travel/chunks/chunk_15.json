@@ -713,5 +713,31 @@
     "published_at": "Sun, 29 Nov 2026 00:10:00 +0700",
     "createAt": "2026-11-28T17:10:00.000Z",
     "thumbnail_blurhash": "LCIp^|}qE*o{aiD%^+IB-pD%NHM}"
+  },
+  {
+    "id": "https://vnexpress.net/10-thanh-pho-khach-co-the-vung-tien-mua-sam-5149981.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "10 thành phố khách có thể 'vung tiền' mua sắm",
+    "description": "TP HCM và Bangkok là hai đại diện Đông Nam Á trong top 10 thành phố tốt nhất thế giới để mua sắm năm 2026 do Time Out bình chọn.",
+    "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2026/11/28/bangkok-chatuchak-market-1795851853.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=0ZR8H-MEpiVUhz6tJSlywA",
+    "link": "https://vnexpress.net/10-thanh-pho-khach-co-the-vung-tien-mua-sam-5149981.html",
+    "published_at": "Sun, 29 Nov 2026 00:10:00 +0700",
+    "createAt": "2026-11-28T17:10:00.000Z",
+    "thumbnail_blurhash": "LCIp^|}qE*o{aiD%^+IB-pD%NHM}"
+  },
+  {
+    "id": "https://vnexpress.net/lang-co-hon-900-tuoi-o-trung-quoc-duoi-ong-kinh-khach-viet-5148592.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "Làng cổ hơn 900 tuổi ở Trung Quốc dưới ống kính khách Việt",
+    "description": "Hoành Thôn được UNESCO công nhận Di sản Văn hóa Thế giới và từng là bối cảnh của bộ phim Ngọa Hổ Tàng Long.",
+    "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2026/11/25/920608902-n-1795577558.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=BHE9uVxcFZezV1HzngtY3g",
+    "link": "https://vnexpress.net/lang-co-hon-900-tuoi-o-trung-quoc-duoi-ong-kinh-khach-viet-5148592.html",
+    "published_at": "Sun, 29 Nov 2026 07:00:00 +0700",
+    "createAt": "2026-11-29T00:00:00.000Z",
+    "thumbnail_blurhash": "LKFh;Y$yMybwyZkExts,E2Xnb_aK"
   }
 ]
