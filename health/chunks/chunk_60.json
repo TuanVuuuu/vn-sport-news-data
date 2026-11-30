@@ -1233,5 +1233,31 @@
     "published_at": "Mon, 30 Nov 2026 19:00:00 +0700",
     "createAt": "2026-11-30T12:00:00.000Z",
     "thumbnail_blurhash": "LdJR~;9GS%x]_NoyoeaetQj@jFxu"
+  },
+  {
+    "id": "https://vnexpress.net/vi-sao-duong-huyet-tang-dot-ngot-du-khong-mac-tieu-duong-5143119.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Vì sao đường huyết tăng đột ngột dù không mắc tiểu đường?",
+    "description": "Căng thẳng, ăn nhiều tinh bột, đường bổ sung hoặc sử dụng một số loại thuốc đều có thể khiến lượng đường trong máu tăng tạm thời.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/11/12/ba-nh-ngo-t-a-nh-ly-nguye-n-jp-4336-9191-1794470132.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=XjRQlR-tlusUVtoVV3RaXQ",
+    "link": "https://vnexpress.net/vi-sao-duong-huyet-tang-dot-ngot-du-khong-mac-tieu-duong-5143119.html",
+    "published_at": "Tue, 01 Dec 2026 00:02:00 +0700",
+    "createAt": "2026-11-30T17:02:00.000Z",
+    "thumbnail_blurhash": "LNM775_1O^?a$wVrDjNKY8-;DNIW"
+  },
+  {
+    "id": "https://vnexpress.net/suc-khoe/cam-nang/benh-wilson-467",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Bệnh Wilson",
+    "description": "Bệnh Wilson là rối loạn di truyền khiến đồng tích tụ trong gan, não và mắt, có thể gây tổn thương cơ quan nghiêm trọng nếu không được phát hiện, điều trị sớm.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/11/30/cncnhmtnuphnchiunhsng-17960232-1166-1679-1796023258.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=7p0Lk4X621Mk5U1up9ck-g",
+    "link": "https://vnexpress.net/suc-khoe/cam-nang/benh-wilson-467",
+    "published_at": "Tue, 01 Dec 2026 00:07:00 +0700",
+    "createAt": "2026-11-30T17:07:00.000Z",
+    "thumbnail_blurhash": "LNM5%v9G$yRjr?V@t8Ip}[-UNyNF"
   }
 ]
