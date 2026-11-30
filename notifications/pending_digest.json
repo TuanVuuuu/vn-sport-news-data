@@ -1,3 +1,43 @@
 {
-  "featured": []
+  "featured": [
+    {
+      "id": "https://vnexpress.net/ruc-rich-sam-tet-som-5149569.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Rục rịch sắm Tết sớm",
+      "description": "Còn hơn hai tháng đến Tết Đinh Mùi 2027, người tiêu dùng bắt đầu chuẩn bị sắm trước áo dài, giỏ quà, vật dụng nhà cửa trên kênh online.",
+      "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/11/27/1-livestream-ba-n-sa-n-pha-m-n-2601-7072-1795762248.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=GAjjUSGGY_6gAaz3UztTgg",
+      "link": "https://vnexpress.net/ruc-rich-sam-tet-som-5149569.html",
+      "published_at": "Mon, 30 Nov 2026 05:00:00 +0700",
+      "createAt": "2026-11-29T22:00:00.000Z",
+      "thumbnail_blurhash": "LKB3g1~V%3bdE0InNFM{D*Rjs:xa"
+    },
+    {
+      "id": "https://vnexpress.net/iran-xem-xet-phuong-an-quan-su-de-pha-vong-phong-toa-cua-my-5150421.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Iran xem xét phương án quân sự để phá vòng phong tỏa của Mỹ",
+      "description": "Quan chức quốc phòng Iran cho biết nước này đang cân nhắc những phương án sử dụng biện pháp quân sự để phá vòng phong tỏa của Mỹ.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/11/30/tau-hang-1796008931-6622-1796009583.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=zlzTKCplijQpcJZgtDpAng",
+      "link": "https://vnexpress.net/iran-xem-xet-phuong-an-quan-su-de-pha-vong-phong-toa-cua-my-5150421.html",
+      "published_at": "Mon, 30 Nov 2026 10:48:37 +0700",
+      "createAt": "2026-11-30T03:48:37.000Z",
+      "thumbnail_blurhash": "L]MR78j]WBof~WoffRoet7oeofj["
+    },
+    {
+      "id": "https://vnexpress.net/quan-pho-dung-can-cau-vot-xuong-ham-nuoc-dung-luc-4h-sang-5150062.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Quán phở dùng cần cẩu vớt xương hầm nước dùng lúc 4h sáng",
+      "description": "4h sáng, trong con hẻm thuộc cư xá Hàng không cũ, sọt xương bò được cần cẩu nhấc khỏi nồi nước dùng, trong mẻ khoảng 400 kg xương quán phở Dậu ninh bằng than, củi mỗi ngày.",
+      "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2026/11/30/ezgif576c2c70633a99a333-179600-3703-9412-1796006227.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=mkANIZxQv5GMoPIxzD39zQ&t=image",
+      "link": "https://vnexpress.net/quan-pho-dung-can-cau-vot-xuong-ham-nuoc-dung-luc-4h-sang-5150062.html",
+      "published_at": "Mon, 30 Nov 2026 10:58:55 +0700",
+      "createAt": "2026-11-30T03:58:55.000Z",
+      "thumbnail_blurhash": "LKG[+o%g?a9F~qM|xuV?D*jYRj%M"
+    }
+  ]
 }
