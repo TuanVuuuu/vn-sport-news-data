@@ -1,6 +1,19 @@
 {
   "featured": [
     {
+      "id": "https://vnexpress.net/binh-minh-tren-lang-chai-hon-300-tuoi-tai-tp-hcm-5149337.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Bình minh trên làng chài hơn 300 tuổi tại TP HCM",
+      "description": "Du khách TP HCM \"phải lòng\" làng chài Phước Hải bởi vẻ đẹp mộc mạc và nhịp lao động hối hả của ngư dân lúc bình minh.",
+      "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2026/11/26/LDT-63-1795688811.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=HKRWATod6U89wdcTla0bfg",
+      "link": "https://vnexpress.net/binh-minh-tren-lang-chai-hon-300-tuoi-tai-tp-hcm-5149337.html",
+      "published_at": "Mon, 30 Nov 2026 04:00:00 +0700",
+      "createAt": "2026-11-29T21:00:00.000Z",
+      "thumbnail_blurhash": "LYIx.+s.11xF}UjsNIoL}UoKI@oK"
+    },
+    {
       "id": "https://vnexpress.net/ruc-rich-sam-tet-som-5149569.html",
       "category_id": "featured",
       "category_name": "Tin nổi bật",
@@ -12,6 +25,32 @@
       "published_at": "Mon, 30 Nov 2026 05:00:00 +0700",
       "createAt": "2026-11-29T22:00:00.000Z",
       "thumbnail_blurhash": "LKB3g1~V%3bdE0InNFM{D*Rjs:xa"
+    },
+    {
+      "id": "https://vnexpress.net/nguoi-benh-duoc-tu-choi-dieu-tri-bac-si-lung-tung-vi-thieu-quy-trinh-5149443.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Người bệnh từ chối điều trị, bác sĩ lúng túng vì thiếu quy trình",
+      "description": "Luật cho phép người bệnh từ chối những can thiệp kéo dài sự sống trong vô vọng, nhưng không có quy trình hướng dẫn khiến bác sĩ không biết dựa vào đâu để thực hiện.",
+      "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/11/27/233a5129-1795757293-7321-1795757489.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=CFXmaw5yRXDHTGsg_7P7tw",
+      "link": "https://vnexpress.net/nguoi-benh-duoc-tu-choi-dieu-tri-bac-si-lung-tung-vi-thieu-quy-trinh-5149443.html",
+      "published_at": "Mon, 30 Nov 2026 06:00:00 +0700",
+      "createAt": "2026-11-29T23:00:00.000Z",
+      "thumbnail_blurhash": "LHGb;xOwD*xV~l_0E1R:%Nt8tRWB"
+    },
+    {
+      "id": "https://vnexpress.net/vi-sao-var-khong-cho-man-city-huong-phat-den-truoc-arsenal-5150324.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Vì sao VAR không cho Man City hưởng phạt đền trước Arsenal?",
+      "description": "Trọng tài VAR Darren England gây tranh cãi khi cho rằng tay Viktor Gyokeres ở vị trí tự nhiên, dù tiền đạo Arsenal dùng hai tay chắn cú đánh đầu hướng vào khung thành của Man City.",
+      "thumbnail_url": "https://vcdn1-thethao.vnecdn.net/2026/11/30/gyokeres-jpeg-1796004394-5223-1796004834.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=wxljIEfGVepjoMv_FxH1zw",
+      "link": "https://vnexpress.net/vi-sao-var-khong-cho-man-city-huong-phat-den-truoc-arsenal-5150324.html",
+      "published_at": "Mon, 30 Nov 2026 06:03:28 +0700",
+      "createAt": "2026-11-29T23:03:28.000Z",
+      "thumbnail_blurhash": "LnG[yw8|%LxassoNj=oe-aM+t3of"
     },
     {
       "id": "https://vnexpress.net/kien-nghi-khong-tang-tien-dong-bhyt-theo-luong-co-so-5150382.html",
@@ -64,6 +103,32 @@
       "published_at": "Mon, 30 Nov 2026 10:58:55 +0700",
       "createAt": "2026-11-30T03:58:55.000Z",
       "thumbnail_blurhash": "LKG[+o%g?a9F~qM|xuV?D*jYRj%M"
+    },
+    {
+      "id": "https://vnexpress.net/dan-truong-lam-truong-vua-nhay-vua-hat-mua-phi-truong-5150369.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Đan Trường, Lam Trường vừa nhảy vừa hát 'Mưa phi trường'",
+      "description": "Đan Trường, Lam Trường lần đầu kết hợp vũ đạo khi hát hit thập niên 1990 \"Mưa phi trường\", khiến khán giả phấn khích trong đêm nhạc tối 29/11.",
+      "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/11/30/1795975020516-eddb92dc1afe3c673b816126d2c8037d-1796013294.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=HMWyytkec8UdBcUqoISytA",
+      "link": "https://vnexpress.net/dan-truong-lam-truong-vua-nhay-vua-hat-mua-phi-truong-5150369.html",
+      "published_at": "Mon, 30 Nov 2026 11:37:09 +0700",
+      "createAt": "2026-11-30T04:37:09.000Z",
+      "thumbnail_blurhash": "L697^=y900H;=dMaI..A0Jxc?FK9"
+    },
+    {
+      "id": "https://vnexpress.net/ngoi-sao-la-liga-ngan-dong-doi-ghi-ban-vi-thuong-doi-thu-5146078.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Ngôi sao La Liga ngăn đồng đội ghi bàn vì thương đối thủ",
+      "description": "Tiền đạo Iago Aspas được vinh danh vì yêu cầu đồng đội Celta Vigo ngừng tấn công, sau khi Valencia mất thủ môn và phải đưa một tiền vệ vào bắt gôn trong trận đấu tại La Liga.",
+      "thumbnail_url": "https://vcdn1-thethao.vnecdn.net/2026/11/30/capturadepantalla2026010316143-6660-4772-1796015998.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=5S_vuAieEIB_pcKJtLdwHg",
+      "link": "https://vnexpress.net/ngoi-sao-la-liga-ngan-dong-doi-ghi-ban-vi-thuong-doi-thu-5146078.html",
+      "published_at": "Mon, 30 Nov 2026 12:20:32 +0700",
+      "createAt": "2026-11-30T05:20:32.000Z",
+      "thumbnail_blurhash": "LFFE+r%ivxMH}.V=K6sp-6V?TL-W"
     }
   ]
 }
