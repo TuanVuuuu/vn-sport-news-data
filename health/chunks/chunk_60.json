@@ -934,5 +934,57 @@
     "published_at": "Mon, 30 Nov 2026 09:24:53 +0700",
     "createAt": "2026-11-30T02:24:53.000Z",
     "thumbnail_blurhash": "LeF6OcRkxaVt~qozjZWBxGs:WUt7"
+  },
+  {
+    "id": "https://vnexpress.net/dang-ky-kham-suc-khoe-tra-cuu-don-thuoc-ngay-tren-vneid-5150399.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Đăng ký khám sức khỏe, tra cứu đơn thuốc ngay trên VNeID",
+    "description": "Người dân có thể đăng ký khám sức khỏe định kỳ và khám sàng lọc thẳng trên ứng dụng VNeID, đồng thời tra cứu lịch sử khám chữa bệnh, đơn thuốc, kết quả khám và thông tin tiêm chủng qua Sổ sức khỏe điện tử.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/11/30/233a5288-1796006165-8802-1796006189.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=6KN5_IR0SeRur4d3D72DZA",
+    "link": "https://vnexpress.net/dang-ky-kham-suc-khoe-tra-cuu-don-thuoc-ngay-tren-vneid-5150399.html",
+    "published_at": "Mon, 30 Nov 2026 09:46:21 +0700",
+    "createAt": "2026-11-30T02:46:21.000Z",
+    "thumbnail_blurhash": "L9B|mGuh00t2New~-VoI4TVY%gt9"
+  },
+  {
+    "id": "https://vnexpress.net/cac-phuong-phap-phat-hien-ung-thu-gan-5150342.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Các phương pháp phát hiện ung thư gan",
+    "description": "Siêu âm kết hợp xét nghiệm máu giúp kiểm tra gan, nếu phát hiện bất thường nghi ung thư, người bệnh cần chụp CT, MRI để xác định chẩn đoán.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/11/30/gan-1795997670-1915-1795997800.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=qbh_KEjvqlgYkJjGJejjQw",
+    "link": "https://vnexpress.net/cac-phuong-phap-phat-hien-ung-thu-gan-5150342.html",
+    "published_at": "Mon, 30 Nov 2026 10:00:00 +0700",
+    "createAt": "2026-11-30T03:00:00.000Z",
+    "thumbnail_blurhash": "LTNmvYJq4:_3_MVWM{kX%1Io%2jE"
+  },
+  {
+    "id": "https://vnexpress.net/khong-the-nhac-tay-len-cao-co-phai-rach-gan-vai-5150123.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Không thể nhấc tay lên cao có phải rách gân vai?",
+    "description": "Khoảng một tuần trước, tôi khiêng vật nặng khi dọn dẹp nhà, sau đó không thể nhấc tay lên cao. Có phải tôi bị rách gân vai? (Nguyễn Dũng, 27 tuổi)",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/11/30/bao-1796004972-5734-1796005186.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=9dQY0LEshJ-5XpgstOzbkA",
+    "link": "https://vnexpress.net/khong-the-nhac-tay-len-cao-co-phai-rach-gan-vai-5150123.html",
+    "published_at": "Mon, 30 Nov 2026 10:30:00 +0700",
+    "createAt": "2026-11-30T03:30:00.000Z",
+    "thumbnail_blurhash": "LPMQ@v?wDO%LMva}Dhx^InnNI=Vs"
+  },
+  {
+    "id": "https://vnexpress.net/nguoi-phu-nu-cung-luc-mac-ba-loai-ung-thu-5150340.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Người phụ nữ cùng lúc mắc ba loại ung thư",
+    "description": "Bà Trang, 56 tuổi, nuốt vướng, ù tai, đau ngực trái, bác sĩ phát hiện mắc ung thư vú, ung thư tuyến giáp và ung thư biểu mô tế bào vảy ở lưỡi.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/11/30/ba-c-si-bi-nh-tu-va-n-17959973-6828-9025-1795997487.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=QM7AYcqltkoB_z02fDqJnw",
+    "link": "https://vnexpress.net/nguoi-phu-nu-cung-luc-mac-ba-loai-ung-thu-5150340.html",
+    "published_at": "Mon, 30 Nov 2026 11:00:00 +0700",
+    "createAt": "2026-11-30T04:00:00.000Z",
+    "thumbnail_blurhash": "LTM@G,oJ00D%_NNdo#V@xC%M%Nxt"
   }
 ]
