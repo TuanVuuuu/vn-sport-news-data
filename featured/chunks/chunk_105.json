@@ -284,5 +284,44 @@
     "published_at": "Mon, 30 Nov 2026 18:39:48 +0700",
     "createAt": "2026-11-30T11:39:48.000Z",
     "thumbnail_blurhash": "LKE.^ayZ^*9aIVxtE2V?Os?cT1oz"
+  },
+  {
+    "id": "https://vnexpress.net/vi-sao-nguoi-tre-cung-bi-dot-quy-5149111.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Vì sao người trẻ cũng bị đột quỵ?",
+    "description": "Dù sinh hoạt bình thường và chưa mắc bệnh nền, một số người trẻ vẫn có thể có bất thường ở tim hoặc mạch máu, làm tăng nguy cơ đột quỵ.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/11/26/meomat-1795665606-5000-1795665622.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=PUpHIcl4ZA-iRKHUZNHPvA",
+    "link": "https://vnexpress.net/vi-sao-nguoi-tre-cung-bi-dot-quy-5149111.html",
+    "published_at": "Mon, 30 Nov 2026 07:00:00 +0700",
+    "createAt": "2026-11-30T00:00:00.000Z",
+    "thumbnail_blurhash": "LbJasB_4K6nN?Fs-x]R*oJRixtR*"
+  },
+  {
+    "id": "https://vnexpress.net/nguyen-thu-tuong-pham-minh-chinh-nhan-danh-hieu-tien-si-danh-du-5150727.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Nguyên Thủ tướng Phạm Minh Chính nhận danh hiệu tiến sĩ danh dự",
+    "description": "Đại học Kỹ thuật Xây dựng Bucharest (Romania) trao danh hiệu tiến sĩ danh dự cho nguyên Thủ tướng Phạm Minh Chính vì những đóng góp cho sự phát triển của Việt Nam và quan hệ hữu nghị hai nước.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/11/30/wm31-wm31-base64-1796042906-7311-1796043155.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=l7Dzk4yBjf13FXpDpkengQ",
+    "link": "https://vnexpress.net/nguyen-thu-tuong-pham-minh-chinh-nhan-danh-hieu-tien-si-danh-du-5150727.html",
+    "published_at": "Mon, 30 Nov 2026 20:33:49 +0700",
+    "createAt": "2026-11-30T13:33:49.000Z",
+    "thumbnail_blurhash": "LbGS{3ozpLogtpogn#f5WbbHjYoJ"
+  },
+  {
+    "id": "https://vnexpress.net/ha-noi-ban-giai-phap-ho-tro-nguoi-dan-sau-vu-no-khi-gas-5150731.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Hà Nội bàn giải pháp hỗ trợ người dân sau vụ nổ khí gas",
+    "description": "Thành phố đang xây dựng phương án tái định cư cho các hộ dân nhà tập thể cũ E4, tạo điều kiện cho học sinh được chuyển trường, sau vụ nổ khí gas ngày 24/11.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/11/30/TCThuongThanh-1796047882-3888-1796048129.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=aBWIj0lOTLI7br5BFwRgnQ",
+    "link": "https://vnexpress.net/ha-noi-ban-giai-phap-ho-tro-nguoi-dan-sau-vu-no-khi-gas-5150731.html",
+    "published_at": "Mon, 30 Nov 2026 21:36:09 +0700",
+    "createAt": "2026-11-30T14:36:09.000Z",
+    "thumbnail_blurhash": "LJCQMZxGe:-:*0ShR*bbN#xtt6M{"
   }
 ]
