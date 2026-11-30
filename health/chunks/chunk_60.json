@@ -856,5 +856,83 @@
     "published_at": "Mon, 30 Nov 2026 08:06:20 +0700",
     "createAt": "2026-11-30T01:06:20.000Z",
     "thumbnail_blurhash": "LVKLEv}=yCpx_4$*bvI@?uELjEwc"
+  },
+  {
+    "id": "https://vnexpress.net/ha-huyet-ap-tu-the-do-bien-chung-tieu-duong-5150338.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Hạ huyết áp tư thế do biến chứng tiểu đường",
+    "description": "Ông Trọng, 76 tuổi, ngất xỉu 8 lần trong một tháng do biến chứng tiểu đường gây tổn thương thần kinh tự chủ, dẫn đến hạ huyết áp tư thế.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/11/30/ba-o-1795997035-5594-1795997146.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=emk1eeABcEUblyurykbueg",
+    "link": "https://vnexpress.net/ha-huyet-ap-tu-the-do-bien-chung-tieu-duong-5150338.html",
+    "published_at": "Mon, 30 Nov 2026 08:00:00 +0700",
+    "createAt": "2026-11-30T01:00:00.000Z",
+    "thumbnail_blurhash": "LGKeNC.TH=57Y8DiDiXo-.-;NM-p"
+  },
+  {
+    "id": "https://vnexpress.net/cum-a-gay-viem-phoi-suy-ho-hap-5150350.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Cúm A gây viêm phổi, suy hô hấp",
+    "description": "Bà Hằng, 72 tuổi, sốt cao, suy hô hấp, viêm phổi nặng do mắc cúm A.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/11/30/image001-1796003408-1954-1796003790.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=A68MMFVJRPhtS7BaMGqCDQ",
+    "link": "https://vnexpress.net/cum-a-gay-viem-phoi-suy-ho-hap-5150350.html",
+    "published_at": "Mon, 30 Nov 2026 09:00:00 +0700",
+    "createAt": "2026-11-30T02:00:00.000Z",
+    "thumbnail_blurhash": "LOI=ru%#~qW=yENGIot8xvjbM{WU"
+  },
+  {
+    "id": "https://vnexpress.net/40-tuoi-moi-phat-hien-tang-dong-giam-chu-y-5150337.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "40 tuổi mới phát hiện tăng động giảm chú ý",
+    "description": "Anh Lâm, 40 tuổi, gần đây thường quên và khó tập trung, bác sĩ chẩn đoán tăng động giảm chú ý.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/11/30/adhd-1796002222-8069-1796002383.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=WfEnMOxb1bTUXR6n5zvSqg",
+    "link": "https://vnexpress.net/40-tuoi-moi-phat-hien-tang-dong-giam-chu-y-5150337.html",
+    "published_at": "Mon, 30 Nov 2026 09:00:00 +0700",
+    "createAt": "2026-11-30T02:00:00.000Z",
+    "thumbnail_blurhash": "LJL;s:0=Ene8^*oHMwMdDi.AM}Mx"
+  },
+  {
+    "id": "https://vnexpress.net/dieu-tri-do-da-sau-mun-bang-anh-sang-nhu-the-nao-5150124.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Điều trị đỏ da sau mụn bằng ánh sáng như thế nào?",
+    "description": "Tôi bị mụn viêm, sau khi khỏi thì trên da vẫn còn nhiều vết đỏ, nhất là ở hai bên má. Tình trạng này có thể điều trị bằng phương pháp ánh sáng IPL không? (Mỹ Lan, 25 tuổi, Đồng Nai)",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/11/29/anh-1795888159-2974-1795888184.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=MR8X3mPZeTmwI6uI9a4nRA",
+    "link": "https://vnexpress.net/dieu-tri-do-da-sau-mun-bang-anh-sang-nhu-the-nao-5150124.html",
+    "published_at": "Mon, 30 Nov 2026 09:00:00 +0700",
+    "createAt": "2026-11-30T02:00:00.000Z",
+    "thumbnail_blurhash": "LMN^PU?ZE1IC?Z$~%0tT?]IpE2%L"
+  },
+  {
+    "id": "https://vnexpress.net/nu-tuong-o-khoa-cap-cuu-5149912.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "'Nữ tướng' ở khoa Cấp cứu",
+    "description": "Người đàn ông 50 tuổi đau ngực dữ dội, bác sĩ Diễm Tuyết xác định nhồi máu cơ tim cấp kèm rối loạn nhịp tim, kích hoạt báo động đỏ nội viện.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/11/28/bstuyetanhcan-1795837660-9075-1795837819.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=3CZ-kf2-xjwYTSGkiIXMmA",
+    "link": "https://vnexpress.net/nu-tuong-o-khoa-cap-cuu-5149912.html",
+    "published_at": "Mon, 30 Nov 2026 09:00:00 +0700",
+    "createAt": "2026-11-30T02:00:00.000Z",
+    "thumbnail_blurhash": "LKKBUZNh0L%f%h9G_4%M.8WX%gV["
+  },
+  {
+    "id": "https://vnexpress.net/kien-nghi-khong-tang-tien-dong-bhyt-theo-luong-co-so-5150382.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Kiến nghị không tăng tiền đóng BHYT theo lương cơ sở",
+    "description": "Cử tri Tây Ninh đề nghị không tăng mức đóng bảo hiểm y tế theo lương cơ sở, lo ngại gánh nặng này khiến nhiều người gặp khó khăn khi tham gia và duy trì bảo hiểm.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/11/30/233a5275-1796004255-1982-1796004275.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=95bvhoTQMlN9UiW1IdcLEA",
+    "link": "https://vnexpress.net/kien-nghi-khong-tang-tien-dong-bhyt-theo-luong-co-so-5150382.html",
+    "published_at": "Mon, 30 Nov 2026 09:24:53 +0700",
+    "createAt": "2026-11-30T02:24:53.000Z",
+    "thumbnail_blurhash": "LeF6OcRkxaVt~qozjZWBxGs:WUt7"
   }
 ]
