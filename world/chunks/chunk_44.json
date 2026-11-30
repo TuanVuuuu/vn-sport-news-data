@@ -141,5 +141,44 @@
     "published_at": "Mon, 30 Nov 2026 05:00:00 +0700",
     "createAt": "2026-11-29T22:00:00.000Z",
     "thumbnail_blurhash": "LBGSASxtV|t8.mxb-qk8pJRj%3ax"
+  },
+  {
+    "id": "https://vnexpress.net/phe-canh-huu-cham-dut-8-nam-cam-quyen-cua-thu-tuong-tay-ban-nha-5150330.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Phe cánh hữu chấm dứt 8 năm cầm quyền của Thủ tướng Tây Ban Nha",
+    "description": "Đảng cánh tả của Thủ tướng Sanchez thất bại trong cuộc bầu cử sớm tại Tây Ban Nha, trong khi phe bảo thủ và cực hữu dự kiến nắm đa số tại quốc hội.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/11/30/5563187178137269599a-179599545-6239-5624-1795995743.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=nht8OknaLUhJAKTkuJZyRg",
+    "link": "https://vnexpress.net/phe-canh-huu-cham-dut-8-nam-cam-quyen-cua-thu-tuong-tay-ban-nha-5150330.html",
+    "published_at": "Mon, 30 Nov 2026 06:54:19 +0700",
+    "createAt": "2026-11-29T23:54:19.000Z",
+    "thumbnail_blurhash": "LBB{.Rn2H?Dk0KE1_3j;_NIAOpkB"
+  },
+  {
+    "id": "https://vnexpress.net/tinh-toan-cua-nga-ukraine-khi-tap-kich-cau-huyet-mach-cua-nhau-5149420.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Tính toán của Nga - Ukraine khi tập kích cầu huyết mạch của nhau",
+    "description": "Nga - Ukraine liên tiếp nhắm vào các cây cầu trọng yếu của nhau nhằm cản trở hoạt động tiếp tế quân sự và gây sức ép lên hậu phương đối thủ.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/11/27/image-1795763214-6556-1795766062.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=h5uQtHYgDGwgVUuXlHm_MQ",
+    "link": "https://vnexpress.net/tinh-toan-cua-nga-ukraine-khi-tap-kich-cau-huyet-mach-cua-nhau-5149420.html",
+    "published_at": "Mon, 30 Nov 2026 07:00:00 +0700",
+    "createAt": "2026-11-30T00:00:00.000Z",
+    "thumbnail_blurhash": "LoF~p+s:R*az~qoLRkj[xvozWBoM"
+  },
+  {
+    "id": "https://vnexpress.net/spacex-bac-tin-iran-su-dung-starlink-de-tap-kich-luc-luong-my-5150329.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "SpaceX bác tin Iran sử dụng Starlink để tập kích lực lượng Mỹ",
+    "description": "SpaceX của Elon Musk bác bỏ thông tin rằng công nghệ vệ tinh Starlink của họ đã bị Iran sử dụng để tấn công các mục tiêu quân sự Mỹ.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/11/30/20261108t162337z1864348541rc26-2619-9054-1795995931.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=En-5m-PorlNYoBs7LB3Z8w",
+    "link": "https://vnexpress.net/spacex-bac-tin-iran-su-dung-starlink-de-tap-kich-luc-luong-my-5150329.html",
+    "published_at": "Mon, 30 Nov 2026 07:07:30 +0700",
+    "createAt": "2026-11-30T00:07:30.000Z",
+    "thumbnail_blurhash": "LADIg-Mw00~qk?E10fgNGHr=m,%3"
   }
 ]
