@@ -336,5 +336,31 @@
     "published_at": "Tue, 01 Dec 2026 12:12:18 +0700",
     "createAt": "2026-12-01T05:12:18.000Z",
     "thumbnail_blurhash": "LNHBrY^*bwNH~V-;IUxu%NxZs;-p"
+  },
+  {
+    "id": "https://vnexpress.net/rihanna-ke-ky-uc-kinh-hoang-khi-bi-xa-sung-5150807.html",
+    "category_id": "entertainment",
+    "category_name": "Giải trí",
+    "source": "VnExpress",
+    "title": "Rihanna kể ký ức 'kinh hoàng' khi bị xả súng",
+    "description": "Ca sĩ Rihanna nói kinh hoàng khi trải qua vụ nổ súng tại nhà riêng hồi đầu năm khiến cô suýt trúng đạn.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/01/ca-si-rihanna-1796091865-8204-1796092991.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=CIMYaQJvKeeZUolNZN7a0A",
+    "link": "https://vnexpress.net/rihanna-ke-ky-uc-kinh-hoang-khi-bi-xa-sung-5150807.html",
+    "published_at": "Tue, 01 Dec 2026 11:28:57 +0700",
+    "createAt": "2026-12-01T04:28:57.000Z",
+    "thumbnail_blurhash": "LdFYv48wyZjcNHWAt7RjRjj[oLjY"
+  },
+  {
+    "id": "https://vnexpress.net/dan-anh-trai-vuot-ngan-chong-gai-se-bieu-dien-tai-vietnam-icontent-awards-5150824.html",
+    "category_id": "entertainment",
+    "category_name": "Giải trí",
+    "source": "VnExpress",
+    "title": "Dàn 'Anh trai vượt ngàn chông gai' sẽ biểu diễn tại Vietnam iContent Awards",
+    "description": "Sáu \"anh tài\" Toki Thành Thỏ, K.O, Thuận Nguyễn, OSAD, Duy Khánh và Cheng sẽ biểu diễn tại gala Vietnam iContent Awards 2026 tối 11/12.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/01/anhbia-1796106709-8126-1796106798.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=IsBXlKgDtHLBf9ulCPUPXA",
+    "link": "https://vnexpress.net/dan-anh-trai-vuot-ngan-chong-gai-se-bieu-dien-tai-vietnam-icontent-awards-5150824.html",
+    "published_at": "Tue, 01 Dec 2026 13:46:24 +0700",
+    "createAt": "2026-12-01T06:46:24.000Z",
+    "thumbnail_blurhash": "LoGR@^xuj]xu~qt7ofofxvbHayRj"
   }
 ]
