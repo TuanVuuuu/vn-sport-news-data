@@ -245,5 +245,31 @@
     "published_at": "Tue, 01 Dec 2026 07:00:00 +0700",
     "createAt": "2026-12-01T00:00:00.000Z",
     "thumbnail_blurhash": "LYE3J0x]R.ofu6xvxat7?dxut7of"
+  },
+  {
+    "id": "https://vnexpress.net/ba-co-giao-cho-be-gai-mo-coi-den-truong-duoc-khen-thuong-5150869.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Ba cô giáo chở bé gái mồ côi đến trường được khen thưởng",
+    "description": "Nhóm giáo viên trường Mầm non Hóa Quỳ được Chủ tịch UBND tỉnh tặng bằng khen vì tình nguyện thay nhau đưa đón bé gái mồ côi mẹ đến lớp.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/01/co-giao-1796095025-5071-1796095034.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=Dcc-dIA4WcGIxdZnNBY32Q",
+    "link": "https://vnexpress.net/ba-co-giao-cho-be-gai-mo-coi-den-truong-duoc-khen-thuong-5150869.html",
+    "published_at": "Tue, 01 Dec 2026 10:05:05 +0700",
+    "createAt": "2026-12-01T03:05:05.000Z",
+    "thumbnail_blurhash": "LKGuwQ_4?bVr.6xuM|InInV@n+bI"
+  },
+  {
+    "id": "https://vnexpress.net/ha-noi-dung-thu-ba-the-gioi-ve-o-nhiem-khong-khi-5150870.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Hà Nội đứng thứ ba thế giới về ô nhiễm không khí",
+    "description": "Sáng nay, Hà Nội đứng thứ ba thế giới về ô nhiễm không khí, với chỉ số AQI 237, thuộc ngưỡng rất xấu, sau Lahore (Pakistan) và Delhi (Ấn Độ), theo IQAir.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/01/1796092914428-ae6dc299e9bc3dd0-8171-9286-1796093226.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=z3Ze2ZfVcEuXY2wIW209lQ",
+    "link": "https://vnexpress.net/ha-noi-dung-thu-ba-the-gioi-ve-o-nhiem-khong-khi-5150870.html",
+    "published_at": "Tue, 01 Dec 2026 10:15:53 +0700",
+    "createAt": "2026-12-01T03:15:53.000Z",
+    "thumbnail_blurhash": "LiFileozRjof_4ofWBj[xvj[ayj["
   }
 ]
