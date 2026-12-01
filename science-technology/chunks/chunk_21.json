@@ -1012,5 +1012,44 @@
     "published_at": "Tue, 01 Dec 2026 10:08:09 +0700",
     "createAt": "2026-12-01T03:08:09.000Z",
     "thumbnail_blurhash": "LTH2$y9j.9e+?wNNxvoc9cXARlRk"
+  },
+  {
+    "id": "https://vnexpress.net/gigabyte-dieu-tra-tu-may-o-trung-quoc-lap-chip-nvidia-bi-cam-5150871.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Gigabyte điều tra tủ máy ở Trung Quốc lắp chip Nvidia bị cấm",
+    "description": "Theo hãng phần cứng AI Đài Loan Gigabyte, tủ máy chủ tại Thượng Hải bị phát hiện có lắp chip Nvidia, vốn phải giao cho một khách hàng Malaysia.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/01/dsc02222jpg-1796093354-7763-1796093984.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=fkUhbINDXnHzuCgV3ydJHw",
+    "link": "https://vnexpress.net/gigabyte-dieu-tra-tu-may-o-trung-quoc-lap-chip-nvidia-bi-cam-5150871.html",
+    "published_at": "Tue, 01 Dec 2026 10:49:45 +0700",
+    "createAt": "2026-12-01T03:49:45.000Z",
+    "thumbnail_blurhash": "L78z}qys0NVE0_Vs*~NFGXX6rd%N"
+  },
+  {
+    "id": "https://vnexpress.net/mo-hinh-openai-co-the-giai-ma-mot-bi-an-lich-su-5150840.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Mô hình OpenAI có thể giải mã một bí ẩn lịch sử",
+    "description": "ChatGPT 6.2 Astra được sử dụng để xác định danh tính một họa sĩ vô danh, mở ra đột phá trong lĩnh vực \"không mang tính xác định\".",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/01/bi-an-lich-su-1796100738-2866-1796100787.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=pfN3PJWe0Cw0VEtZvstpbw",
+    "link": "https://vnexpress.net/mo-hinh-openai-co-the-giai-ma-mot-bi-an-lich-su-5150840.html",
+    "published_at": "Tue, 01 Dec 2026 11:13:08 +0700",
+    "createAt": "2026-12-01T04:13:08.000Z",
+    "thumbnail_blurhash": "LDE_m[1BBa?HV?t7-VIt00n2#i$K"
+  },
+  {
+    "id": "https://vnexpress.net/vanuatu-viet-nam-mo-rong-hop-tac-khoa-hoc-cong-nghe-ha-tang-so-5150895.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Vanuatu - Việt Nam mở rộng hợp tác khoa học công nghệ, hạ tầng số",
+    "description": "Thủ tướng Vanuatu Jotham Napat đề xuất hai nước hợp tác nghiên cứu, phát triển hạ tầng số, đào tạo nhân lực và chia sẻ kinh nghiệm phát triển, ứng dụng AI.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/01/wm1-wm1-lq-1796096322-9794-1796096564.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=_R0wrJF-U3_iKp0Vv4HmpA",
+    "link": "https://vnexpress.net/vanuatu-viet-nam-mo-rong-hop-tac-khoa-hoc-cong-nghe-ha-tang-so-5150895.html",
+    "published_at": "Tue, 01 Dec 2026 11:25:37 +0700",
+    "createAt": "2026-12-01T04:25:37.000Z",
+    "thumbnail_blurhash": "LOJj6g}EMK#:-TX7IrW;FyFKJ,NG"
   }
 ]
