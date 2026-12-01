@@ -726,5 +726,31 @@
     "published_at": "Tue, 01 Dec 2026 13:00:00 +0700",
     "createAt": "2026-12-01T06:00:00.000Z",
     "thumbnail_blurhash": "LFE0m40}S3}s-UNHWVs:R5ozS2aK"
+  },
+  {
+    "id": "https://vnexpress.net/shark-thuy-xuat-hien-tai-toa-voi-ngoai-hinh-khac-truoc-5150926.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Shark Thủy xuất hiện tại tòa với ngoại hình khác trước",
+    "description": "Ông Nguyễn Ngọc Thủy (Shark Thủy) xuống cân, thay đổi sau 2 năm 8 tháng bị tạm giam, trong ngày xét xử vụ lừa huy động vốn của hơn 10.000 người.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/01/20261201135405-1796108182-7240-1796108188.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=CVS5YIO_s_1GoCrxztvx6w",
+    "link": "https://vnexpress.net/shark-thuy-xuat-hien-tai-toa-voi-ngoai-hinh-khac-truoc-5150926.html",
+    "published_at": "Tue, 01 Dec 2026 12:55:24 +0700",
+    "createAt": "2026-12-01T05:55:24.000Z",
+    "thumbnail_blurhash": "LhH.HLNMIAMv~oM_IpIpocxYofWW"
+  },
+  {
+    "id": "https://vnexpress.net/sat-lo-xoa-so-mot-phan-bai-bien-du-lich-o-gia-lai-5150800.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Sạt lở 'xóa sổ' một phần bãi biển du lịch ở Gia Lai",
+    "description": "Sau hai đợt mưa lớn, nước sông Lại Giang dâng cao cùng với sóng biển làm sạt lở bãi tắm, khu hàng quán phục vụ du khách, đe dọa nhà dân.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/01/wm1-img-jpg-1796108182.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qOyAJ9t8VEACeSq0w6o46g",
+    "link": "https://vnexpress.net/sat-lo-xoa-so-mot-phan-bai-bien-du-lich-o-gia-lai-5150800.html",
+    "published_at": "Tue, 01 Dec 2026 14:00:50 +0700",
+    "createAt": "2026-12-01T07:00:50.000Z",
+    "thumbnail_blurhash": "LtKKWdDiRjR*~qIURjj[%hWBM{oe"
   }
 ]
