@@ -1077,5 +1077,31 @@
     "published_at": "Tue, 01 Dec 2026 13:16:00 +0700",
     "createAt": "2026-12-01T06:16:00.000Z",
     "thumbnail_blurhash": "LpIq}vR-D%ax_4jZIUWC%NWBRioe"
+  },
+  {
+    "id": "https://vnexpress.net/hong-leong-viet-nam-co-tong-giam-doc-moi-5150936.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Hong Leong Việt Nam có tổng giám đốc mới",
+    "description": "Ngân hàng Hong Leong Việt Nam bổ nhiệm ông Soon Su Long, cựu lãnh đạo Maybank, làm tổng giám đốc từ ngày 26/11.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/01/mr-soon-su-long-jpeg-179609991-1237-6626-1796101384.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=WUqizY1FrkFPrQ_N6jDOmg",
+    "link": "https://vnexpress.net/hong-leong-viet-nam-co-tong-giam-doc-moi-5150936.html",
+    "published_at": "Tue, 01 Dec 2026 12:30:36 +0700",
+    "createAt": "2026-12-01T05:30:36.000Z",
+    "thumbnail_blurhash": "L7Au,D=x01Io}SoeAHWB0#R+^PxZ"
+  },
+  {
+    "id": "https://vnexpress.net/thu-thue-tu-thuong-mai-dien-tu-tang-42-5150914.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Thu thuế từ thương mại điện tử tăng 42%",
+    "description": "Thu thuế từ thương mại điện tử đạt 241.000 tỷ đồng trong 10 tháng, tăng 42% so với cùng kỳ, theo Bộ Tài chính.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/01/1796090146044-g100060507327583-7487-3583-1796105915.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=s4d5A_HywGEsSsobYxpiUA",
+    "link": "https://vnexpress.net/thu-thue-tu-thuong-mai-dien-tu-tang-42-5150914.html",
+    "published_at": "Tue, 01 Dec 2026 14:17:00 +0700",
+    "createAt": "2026-12-01T07:17:00.000Z",
+    "thumbnail_blurhash": "L%GIjQt:o#t7r|NGWCa~M}afafR-"
   }
 ]
