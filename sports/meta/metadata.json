@@ -1,5 +1,5 @@
 {
-  "total_articles": 3687,
+  "total_articles": 3688,
   "files": [
     "chunk_1.json",
     "chunk_2.json",
@@ -46,7 +46,7 @@
     "copyright": "",
     "logo_url": "https://s.vnecdn.net/vnexpress/i/v20/logos/vne_logo_rss.png",
     "link": "https://vnexpress.net/rss/the-thao.rss",
-    "last_updated": "Tue, 01 Dec 2026 10:10:56 +0700"
+    "last_updated": "Tue, 01 Dec 2026 12:20:59 +0700"
   },
-  "last_updated": "2026-12-01T05:20:59.822Z"
+  "last_updated": "2026-12-01T05:31:15.583Z"
 }
