@@ -440,5 +440,44 @@
     "published_at": "Tue, 01 Dec 2026 22:23:08 +0700",
     "createAt": "2026-12-01T15:23:08.000Z",
     "thumbnail_blurhash": "LAFiP+t7?9xY.T%Mx]xtV?x^sAM{"
+  },
+  {
+    "id": "https://vnexpress.net/huyet-ap-ha-roi-tang-vot-cu-lua-nguy-hiem-cua-ruou-bia-5150981.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Huyết áp hạ rồi tăng vọt - cú lừa nguy hiểm của rượu bia",
+    "description": "Chất cồn khiến huyết áp hạ nhẹ trong vài giờ đầu nhưng bật tăng mạnh sau đó, đồng thời làm tăng nguy cơ tăng huyết áp mạn tính và rung nhĩ nếu lạm dụng kéo dài.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/01/screenshot-at-1796106667-9433-1796106691.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=4XEhbHCVITTQZGeaXRTzdg",
+    "link": "https://vnexpress.net/huyet-ap-ha-roi-tang-vot-cu-lua-nguy-hiem-cua-ruou-bia-5150981.html",
+    "published_at": "Wed, 02 Dec 2026 00:03:00 +0700",
+    "createAt": "2026-12-01T17:03:00.000Z",
+    "thumbnail_blurhash": "LIG8=S4-00_N_MIV4ox^8_oh%hD%"
+  },
+  {
+    "id": "https://vnexpress.net/5-yeu-to-am-tham-lam-tang-mo-gan-o-nguoi-gay-5150599.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "5 yếu tố âm thầm làm tăng mỡ gan ở người gầy",
+    "description": "Người gầy vẫn có thể mắc gan nhiễm mỡ do tích tụ mỡ nội tạng, kháng insulin, ăn nhiều đường, ít vận động hoặc yếu tố di truyền.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/11/30/e324eb46b7bf36e16fae-179602687-8540-5730-1796027041.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=6nB2yW5KQpjoRtPRRa8Fmg",
+    "link": "https://vnexpress.net/5-yeu-to-am-tham-lam-tang-mo-gan-o-nguoi-gay-5150599.html",
+    "published_at": "Wed, 02 Dec 2026 00:03:00 +0700",
+    "createAt": "2026-12-01T17:03:00.000Z",
+    "thumbnail_blurhash": "LAGuKx]p4}lh_NcE$wvh03XRxnMg"
+  },
+  {
+    "id": "https://vnexpress.net/5-lam-tuong-ve-benh-than-man-tinh-5140734.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "5 lầm tưởng về bệnh thận mạn tính",
+    "description": "Người mắc bệnh thận mạn đều phải chạy thận, không có triệu chứng nghĩa là thận khỏe, uống nhiều nước giúp khỏi bệnh là những cách hiểu chưa đúng.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/11/05/nu-o-c-lo-c-jpeg-1793870632-3136-1793870800.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ss-bPtS_9DHDWs7LMBl3cw",
+    "link": "https://vnexpress.net/5-lam-tuong-ve-benh-than-man-tinh-5140734.html",
+    "published_at": "Wed, 02 Dec 2026 00:05:00 +0700",
+    "createAt": "2026-12-01T17:05:00.000Z",
+    "thumbnail_blurhash": "LMN^F~OZpJrW?wR4D%o#XTx]H?SO"
   }
 ]
