@@ -128,5 +128,44 @@
     "published_at": "Tue, 01 Dec 2026 09:40:31 +0700",
     "createAt": "2026-12-01T02:40:31.000Z",
     "thumbnail_blurhash": "LTCjU[az%MV@t:NHg3WB?aV@WCbb"
+  },
+  {
+    "id": "https://vnexpress.net/trieu-hoi-272-xe-skoda-tai-viet-nam-vi-loi-he-thong-lai-5149965.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Triệu hồi 272 xe Skoda tại Việt Nam vì lỗi hệ thống lái",
+    "description": "Skoda triệu hồi 272 xe Kodiaq và Karoq nhập khẩu do bu-lông cố định thước lái có nguy cơ gãy, ảnh hưởng khả năng điều khiển.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/11/28/skoda-kodiaq-premium-179584339-1237-7020-1795844151.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=iftooNERmJRvrvGy8tKDcQ",
+    "link": "https://vnexpress.net/trieu-hoi-272-xe-skoda-tai-viet-nam-vi-loi-he-thong-lai-5149965.html",
+    "published_at": "Sat, 28 Nov 2026 14:04:34 +0700",
+    "createAt": "2026-11-28T07:04:34.000Z",
+    "thumbnail_blurhash": "LzHod*R+xaxapyofWXWX%NkCWBfR"
+  },
+  {
+    "id": "https://vnexpress.net/cac-ung-vien-oto-cua-nam-2026-nhom-xe-sang-gam-cao-co-nho-5150765.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Các ứng viên Ôtô của năm 2026 nhóm xe sang gầm cao cỡ nhỏ",
+    "description": "Những cái tên tranh tài là hai xe Đức và một xe Anh, gồm GLC, Q5 và Evoque.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/01/xesangconhovnexpress-179608215-8921-2071-1796082340.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=mSjJXp2ezKbKBNOtdK7bxg",
+    "link": "https://vnexpress.net/cac-ung-vien-oto-cua-nam-2026-nhom-xe-sang-gam-cao-co-nho-5150765.html",
+    "published_at": "Tue, 01 Dec 2026 10:21:56 +0700",
+    "createAt": "2026-12-01T03:21:56.000Z",
+    "thumbnail_blurhash": "LqNT,vt7WBt7%Nj[ayfQ~qofWBj["
+  },
+  {
+    "id": "https://vnexpress.net/nguoi-di-xe-may-lao-vao-gam-xe-tai-dang-chuyen-huong-5150829.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Người đi xe máy lao vào gầm xe tải đang chuyển hướng",
+    "description": "Chiếc xe tải đang chuyển hướng ngang đường thì người đi xe máy phóng nhanh tới trượt ngã vào gầm, hôm 30/11 tại Đức Hòa.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/01/edde2f21f2ea48a0b57ea04e4e38c8-8364-2350-1796097862.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=sJNS2LDd2Yo2aRbs47b91g&t=image",
+    "link": "https://vnexpress.net/nguoi-di-xe-may-lao-vao-gam-xe-tai-dang-chuyen-huong-5150829.html",
+    "published_at": "Tue, 01 Dec 2026 11:05:22 +0700",
+    "createAt": "2026-12-01T04:05:22.000Z",
+    "thumbnail_blurhash": "L1D0Dj~q00?bNa00t6f400IA=;%2"
   }
 ]
