@@ -1,5 +1,5 @@
 {
-  "total_articles": 2900,
+  "total_articles": 2903,
   "files": [
     "chunk_1.json",
     "chunk_2.json",
@@ -29,7 +29,8 @@
     "chunk_26.json",
     "chunk_27.json",
     "chunk_28.json",
-    "chunk_29.json"
+    "chunk_29.json",
+    "chunk_30.json"
   ],
   "channel": {
     "title": "Kinh doanh - VnExpress RSS",
@@ -38,7 +39,7 @@
     "copyright": "",
     "logo_url": "https://s.vnecdn.net/vnexpress/i/v20/logos/vne_logo_rss.png",
     "link": "https://vnexpress.net/rss/kinh-doanh.rss",
-    "last_updated": "Wed, 02 Dec 2026 05:11:17 +0700"
+    "last_updated": "Wed, 02 Dec 2026 09:41:19 +0700"
   },
-  "last_updated": "2026-12-02T02:41:19.331Z"
+  "last_updated": "2026-12-02T02:51:26.639Z"
 }
