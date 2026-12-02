@@ -89,5 +89,31 @@
     "published_at": "Wed, 02 Dec 2026 10:19:16 +0700",
     "createAt": "2026-12-02T03:19:16.000Z",
     "thumbnail_blurhash": "LVGScMNfm-XT~DNgsqT0~LS7ozkE"
+  },
+  {
+    "id": "https://vnexpress.net/nu-runner-cao-1-14-m-chay-marathon-sub3-45-5151296.html",
+    "category_id": "sports",
+    "category_name": "Thể thao",
+    "source": "VnExpress",
+    "title": "Nữ runner cao 1,14 m chạy marathon sub3:45",
+    "description": "Sau hơn 10 năm nghỉ chạy để nuôi con, Juli Windsor rút ngắn kỷ lục cá nhân marathon hơn một giờ và chỉ còn cách chuẩn dự Boston Marathon nhóm tuổi 40-44 khoảng 7 phút.",
+    "thumbnail_url": "https://vcdn1-thethao.vnecdn.net/2026/12/02/vdv-1796177755-3376-1796177766.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=hkYda_QXn12TvV4ZEolfoA",
+    "link": "https://vnexpress.net/nu-runner-cao-1-14-m-chay-marathon-sub3-45-5151296.html",
+    "published_at": "Wed, 02 Dec 2026 10:17:00 +0700",
+    "createAt": "2026-12-02T03:17:00.000Z",
+    "thumbnail_blurhash": "L5Ci~;_M56lP00bp9rVtb}MfDjw}"
+  },
+  {
+    "id": "https://vnexpress.net/vo-si-mma-nhat-ban-qua-doi-sau-cu-quat-dap-dau-xuong-san-5151343.html",
+    "category_id": "sports",
+    "category_name": "Thể thao",
+    "source": "VnExpress",
+    "title": "Võ sĩ MMA Nhật Bản qua đời sau cú quật đập đầu xuống sàn",
+    "description": "Võ sĩ Sho Sekihara qua đời ở tuổi 33, sau khi hôn mê và trải qua hai ca phẫu thuật não vì chấn thương trong trận đấu Takumi Hamada tại sự kiện Rizin 55.",
+    "thumbnail_url": "https://vcdn1-thethao.vnecdn.net/2026/12/02/mma-1796181144-1747-1796181153.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=zqoLk_h_7FUxZ-xvomfzqw&t=image",
+    "link": "https://vnexpress.net/vo-si-mma-nhat-ban-qua-doi-sau-cu-quat-dap-dau-xuong-san-5151343.html",
+    "published_at": "Wed, 02 Dec 2026 10:31:49 +0700",
+    "createAt": "2026-12-02T03:31:49.000Z",
+    "thumbnail_blurhash": "L9ATcs_4I;_4008_InIT_4-=s:t7"
   }
 ]
