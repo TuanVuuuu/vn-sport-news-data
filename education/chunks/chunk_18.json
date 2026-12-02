@@ -414,5 +414,31 @@
     "published_at": "Wed, 02 Dec 2026 16:00:00 +0700",
     "createAt": "2026-12-02T09:00:00.000Z",
     "thumbnail_blurhash": "LpHpF,of-qt7?^bHn+ofNdafadWB"
+  },
+  {
+    "id": "https://vnexpress.net/cong-bo-top-30-du-an-sang-kien-sinh-vien-vao-vong-phan-bien-5151580.html",
+    "category_id": "education",
+    "category_name": "Giáo dục",
+    "source": "VnExpress",
+    "title": "Công bố top 30 dự án sáng kiến sinh viên vào vòng 'Phản biện'",
+    "description": "30 dự án thuộc các lĩnh vực văn hóa, công nghệ, giáo dục, môi trường và cộng đồng vào vòng phản biện cuộc thi online \"Sinh viên Thế hệ mới 2026\", tranh 5 suất nhận 15 triệu đồng.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/02/3dbf7f3c296548c5b960b8b26d0ff0-4048-2407-1796207241.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=v8T8iRGdjOs3fAAOAYcBXQ",
+    "link": "https://vnexpress.net/cong-bo-top-30-du-an-sang-kien-sinh-vien-vao-vong-phan-bien-5151580.html",
+    "published_at": "Wed, 02 Dec 2026 18:00:00 +0700",
+    "createAt": "2026-12-02T11:00:00.000Z",
+    "thumbnail_blurhash": "LMJj@[4T4n~px@o3M{k956WYWYRj"
+  },
+  {
+    "id": "https://vnexpress.net/du-kien-hoc-sinh-truong-tu-duoc-chuyen-sang-cong-lap-ngay-lop-10-5151592.html",
+    "category_id": "education",
+    "category_name": "Giáo dục",
+    "source": "VnExpress",
+    "title": "Dự kiến học sinh trường tư được chuyển sang công lập ngay lớp 10",
+    "description": "Học sinh trường tư có thể chuyển sang trường công ngay lớp 10 nếu đạt điểm chuẩn đầu vào hoặc chuyển nơi ở cùng cha mẹ, thay vì mỗi tỉnh một quy định như hiện nay.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/02/wm1-wm1-huy-copy-1796207560-2573-1796207632.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=6zszxH9lAKtOk0C2zwNDtg",
+    "link": "https://vnexpress.net/du-kien-hoc-sinh-truong-tu-duoc-chuyen-sang-cong-lap-ngay-lop-10-5151592.html",
+    "published_at": "Wed, 02 Dec 2026 18:09:03 +0700",
+    "createAt": "2026-12-02T11:09:03.000Z",
+    "thumbnail_blurhash": "LNLqb3WAt3%g_3NGo}ae~o%2RPt7"
   }
 ]
