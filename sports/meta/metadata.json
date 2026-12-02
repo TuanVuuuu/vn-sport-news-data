@@ -1,5 +1,5 @@
 {
-  "total_articles": 3700,
+  "total_articles": 3701,
   "files": [
     "chunk_1.json",
     "chunk_2.json",
@@ -37,7 +37,8 @@
     "chunk_34.json",
     "chunk_35.json",
     "chunk_36.json",
-    "chunk_37.json"
+    "chunk_37.json",
+    "chunk_38.json"
   ],
   "channel": {
     "title": "Thể thao - VnExpress RSS",
@@ -46,7 +47,7 @@
     "copyright": "",
     "logo_url": "https://s.vnecdn.net/vnexpress/i/v20/logos/vne_logo_rss.png",
     "link": "https://vnexpress.net/rss/the-thao.rss",
-    "last_updated": "Wed, 02 Dec 2026 04:41:01 +0700"
+    "last_updated": "Wed, 02 Dec 2026 07:21:01 +0700"
   },
-  "last_updated": "2026-12-02T00:21:01.582Z"
+  "last_updated": "2026-12-02T00:41:03.561Z"
 }
