@@ -570,5 +570,31 @@
     "published_at": "Wed, 02 Dec 2026 11:46:06 +0700",
     "createAt": "2026-12-02T04:46:06.000Z",
     "thumbnail_blurhash": "LRFFmYxuR*xZ~qt7baoLkqoJs.kC"
+  },
+  {
+    "id": "https://vnexpress.net/nhung-nhac-pham-bat-hu-in-dau-an-nha-tho-le-giang-5151383.html",
+    "category_id": "entertainment",
+    "category_name": "Giải trí",
+    "source": "VnExpress",
+    "title": "Những nhạc phẩm bất hủ in dấu ấn nhà thơ Lê Giang",
+    "description": "Sinh thời, nhà thơ Lê Giang ghi dấu với những ca khúc phổ thơ của bà, như \"Bài ca Đất phương Nam\", \"Ngày mai anh lên đường\", \"Hãy yên lòng mẹ ơi\".",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/02/nha-tho-le-giang-lu-nhat-vu-17-2586-4585-1796196993.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Z32TO74DpNKmWbKVi5R9WA",
+    "link": "https://vnexpress.net/nhung-nhac-pham-bat-hu-in-dau-an-nha-tho-le-giang-5151383.html",
+    "published_at": "Wed, 02 Dec 2026 15:27:49 +0700",
+    "createAt": "2026-12-02T08:27:49.000Z",
+    "thumbnail_blurhash": "L3B:vzIU00?b%M9F00~q9FM{?b-;"
+  },
+  {
+    "id": "https://vnexpress.net/hieu-thu-hai-lam-concert-o-my-la-giac-mo-thanh-hien-thuc-5151290.html",
+    "category_id": "entertainment",
+    "category_name": "Giải trí",
+    "source": "VnExpress",
+    "title": "Hiếu Thứ Hai: 'Làm concert ở Mỹ là giấc mơ thành hiện thực'",
+    "description": "Rapper Hiếu Thứ Hai nói hạnh phúc khi lần đầu thực hiện concert trước hàng nghìn khán giả nước ngoài sau sáu năm chờ đợi.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/02/concert-mat-nham-mat-mo-cua-hi-4308-1293-1796205473.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=0BWli6xmO4-h6uQfnuAw-A",
+    "link": "https://vnexpress.net/hieu-thu-hai-lam-concert-o-my-la-giac-mo-thanh-hien-thuc-5151290.html",
+    "published_at": "Wed, 02 Dec 2026 16:53:48 +0700",
+    "createAt": "2026-12-02T09:53:48.000Z",
+    "thumbnail_blurhash": "LD7:00-pOGGHETNGXTu5p{o~RjTd"
   }
 ]
