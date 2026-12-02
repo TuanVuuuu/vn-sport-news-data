@@ -154,5 +154,31 @@
     "published_at": "Wed, 02 Dec 2026 15:00:00 +0700",
     "createAt": "2026-12-02T08:00:00.000Z",
     "thumbnail_blurhash": "LYL;a6M{%Moe~qt7M{oMWU%MWBR%"
+  },
+  {
+    "id": "https://vnexpress.net/pnj-con-8-300-ty-dong-hang-ton-kho-de-xu-ly-thu-doi-5151493.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "PNJ còn 8.300 tỷ đồng hàng tồn kho để xử lý thu đổi",
+    "description": "Trong 14.300 tỷ đồng hàng tồn kho, khoảng 42% đã dùng bảo đảm khoản vay, nên PNJ chỉ còn 8.300 tỷ đồng cho chương trình thu đổi sản phẩm.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/02/wm1-wm1-20260721-1796197860-4443-1796198125.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=tr2D3T63hHyqe2kAQbLXCw",
+    "link": "https://vnexpress.net/pnj-con-8-300-ty-dong-hang-ton-kho-de-xu-ly-thu-doi-5151493.html",
+    "published_at": "Wed, 02 Dec 2026 15:19:35 +0700",
+    "createAt": "2026-12-02T08:19:35.000Z",
+    "thumbnail_blurhash": "LkHxTlR-XSxu~pt6tRt7tRxte.WB"
+  },
+  {
+    "id": "https://vnexpress.net/gia-usd-tang-nhanh-len-cao-nhat-3-thang-5151448.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Giá USD tăng nhanh, lên cao nhất 3 tháng",
+    "description": "Mỗi USD ngân hàng tăng 300 đồng trong hai ngày qua, tương đương hơn 1%, lên mức cao nhất kể từ cuối tháng 8.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/02/dsc-1796198579-5476-1796198667.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=_kjp3LmdFZOuJhq-iV6W9w",
+    "link": "https://vnexpress.net/gia-usd-tang-nhanh-len-cao-nhat-3-thang-5151448.html",
+    "published_at": "Wed, 02 Dec 2026 15:34:46 +0700",
+    "createAt": "2026-12-02T08:34:46.000Z",
+    "thumbnail_blurhash": "L5HeF3:|DlXWp31PFeJV008^x^8_"
   }
 ]
