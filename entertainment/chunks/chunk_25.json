@@ -648,5 +648,31 @@
     "published_at": "Wed, 02 Dec 2026 19:12:29 +0700",
     "createAt": "2026-12-02T12:12:29.000Z",
     "thumbnail_blurhash": "LBGkRf00E1~D00~DxbIn0x%MM|IU"
+  },
+  {
+    "id": "https://vnexpress.net/dan-nguoi-dep-du-be-mac-lhp-quoc-te-ha-noi-5151643.html",
+    "category_id": "entertainment",
+    "category_name": "Giải trí",
+    "source": "VnExpress",
+    "title": "Dàn người đẹp dự bế mạc LHP quốc tế Hà Nội",
+    "description": "Hoa hậu Tiểu Vy, Minh Hằng mặc lộng lẫy, dự bế mạc Liên hoan phim quốc tế Hà Nội, tối 2/12.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/02/wm1-huy-1796222884.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1FdGbDydEq3EWBk4fgH1ZA",
+    "link": "https://vnexpress.net/dan-nguoi-dep-du-be-mac-lhp-quoc-te-ha-noi-5151643.html",
+    "published_at": "Wed, 02 Dec 2026 21:48:44 +0700",
+    "createAt": "2026-12-02T14:48:44.000Z",
+    "thumbnail_blurhash": "LABMlN%K00bG00Rk_4s:k@R+iwNG"
+  },
+  {
+    "id": "https://vnexpress.net/pham-tuan-ngoc-khanh-nhu-quan-quyt-5151634.html",
+    "category_id": "entertainment",
+    "category_name": "Giải trí",
+    "source": "VnExpress",
+    "title": "Phạm Tuấn Ngọc, Khánh Như quấn quýt",
+    "description": "Nam vương Tuấn Ngọc, Á hậu Khánh Như tay trong tay khi từ Nhật Bản về nước, nhận lời chúc mừng của mọi người về chuyện tình cảm.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/02/KhnhNhtrvsauotthnhtchhuMissInt-5164-7370-1796223614.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=I52_JSnyJobpFThQiKAErA",
+    "link": "https://vnexpress.net/pham-tuan-ngoc-khanh-nhu-quan-quyt-5151634.html",
+    "published_at": "Wed, 02 Dec 2026 23:11:00 +0700",
+    "createAt": "2026-12-02T16:11:00.000Z",
+    "thumbnail_blurhash": "LEIX%D~p00DN00Di-oyD008_tSOY"
   }
 ]
