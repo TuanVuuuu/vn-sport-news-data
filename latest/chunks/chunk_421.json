@@ -713,5 +713,31 @@
     "published_at": "Thu, 03 Dec 2026 00:07:00 +0700",
     "createAt": "2026-12-02T17:07:00.000Z",
     "thumbnail_blurhash": "LEBM_d00_3nm00_NDit7odRkt7Ri"
+  },
+  {
+    "id": "https://vnexpress.net/uav-iran-tung-qua-mat-moi-bien-phap-canh-gioi-cua-my-o-trung-dong-5151573.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "UAV Iran 'từng qua mặt mọi biện pháp cảnh giới' của Mỹ ở Trung Đông",
+    "description": "Lưới cảnh giới của Mỹ không phát hiện được UAV Iran trước khi nó lao xuống trung tâm chỉ huy ở Kuwait, khiến 6 người thiệt mạng hồi tháng 3.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/02/5563187178137269339b-179620378-7899-3962-1796203880.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=nlclC2y9Bf9ZF3F8HrJjkw",
+    "link": "https://vnexpress.net/uav-iran-tung-qua-mat-moi-bien-phap-canh-gioi-cua-my-o-trung-dong-5151573.html",
+    "published_at": "Thu, 03 Dec 2026 01:00:00 +0700",
+    "createAt": "2026-12-02T18:00:00.000Z",
+    "thumbnail_blurhash": "LhI#_o%0jExt%%WCRPRP-;RkR+oe"
+  },
+  {
+    "id": "https://vnexpress.net/thoi-quen-giup-ngu-ngon-tuoi-trung-nien-5151039.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "Thói quen giúp ngủ ngon tuổi trung niên",
+    "description": "Duy trì giờ ngủ ổn định, hạn chế caffeine và tạo môi trường nghỉ ngơi phù hợp giúp người trung niên cải thiện chất lượng giấc ngủ.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/01/thuc-day-1796117949-2764-1796118182.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=hcNhZR28GrNGyXBt5_xZ0A",
+    "link": "https://vnexpress.net/thoi-quen-giup-ngu-ngon-tuoi-trung-nien-5151039.html",
+    "published_at": "Thu, 03 Dec 2026 01:00:00 +0700",
+    "createAt": "2026-12-02T18:00:00.000Z",
+    "thumbnail_blurhash": "LEF~Q?fA_1xW~qt7Inoe?vt7D%ay"
   }
 ]
