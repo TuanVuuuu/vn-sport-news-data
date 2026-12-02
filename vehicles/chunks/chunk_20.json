@@ -453,5 +453,31 @@
     "published_at": "Thu, 03 Dec 2026 05:00:00 +0700",
     "createAt": "2026-12-02T22:00:00.000Z",
     "thumbnail_blurhash": "LHHV0V.9NGRP~p_3ShM{~q?HWBIo"
+  },
+  {
+    "id": "https://vnexpress.net/oto-duoc-danh-gia-cao-nhat-thi-truong-viet-sap-lo-dien-5151529.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Ôtô được đánh giá cao nhất thị trường Việt sắp lộ diện",
+    "description": "Gala trao giải Ôtô của năm 2026 ngày 5/12 sẽ xướng tên các mẫu xe được hội đồng chuyên môn đánh giá cao nhất thị trường.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/02/mqp-jpg-1796205789-4971-1796227438.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ARmjBLttW54fFcmhViVDnQ",
+    "link": "https://vnexpress.net/oto-duoc-danh-gia-cao-nhat-thi-truong-viet-sap-lo-dien-5151529.html",
+    "published_at": "Thu, 03 Dec 2026 06:00:00 +0700",
+    "createAt": "2026-12-02T23:00:00.000Z",
+    "thumbnail_blurhash": "LGBgbm?w%NR-?@%OkEWq%g%Nxbxt"
+  },
+  {
+    "id": "https://vnexpress.net/icaur-v23-crossover-dien-off-road-lap-rap-o-viet-nam-co-gi-5150288.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "iCaur V23 - crossover điện off-road lắp ráp ở Việt Nam có gì?",
+    "description": "Mẫu xe gầm cao bản cao cấp nhất lắp hai môtơ điện, tổng công suất 449 mã lực, pin 80,16 kWh, phạm vi hoạt động 501 km và nhiều công nghệ.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/11/30/iCaur-V23-Laprap-2026-4823-1796036362.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=opcSoTIINQqwwAb9xXdnEg",
+    "link": "https://vnexpress.net/icaur-v23-crossover-dien-off-road-lap-rap-o-viet-nam-co-gi-5150288.html",
+    "published_at": "Thu, 03 Dec 2026 06:00:00 +0700",
+    "createAt": "2026-12-02T23:00:00.000Z",
+    "thumbnail_blurhash": "LeL4Qk%Nx]oz_4%NM{WV?wxuVssA"
   }
 ]
