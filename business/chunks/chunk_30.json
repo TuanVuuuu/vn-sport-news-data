@@ -505,5 +505,31 @@
     "published_at": "Thu, 03 Dec 2026 18:28:54 +0700",
     "createAt": "2026-12-03T11:28:54.000Z",
     "thumbnail_blurhash": "LZFP]AM{M|ay?JozR*s._NW=S2of"
+  },
+  {
+    "id": "https://vnexpress.net/bitcoin-lao-doc-xuong-day-hai-nam-5152072.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Bitcoin lao dốc xuống đáy hai năm",
+    "description": "Bitcoin có lúc về sát 52.100 USD trước lo ngại máy tính lượng tử phá vỡ hệ thống mã hóa và dòng vốn tiếp tục rút khỏi thị trường.",
+    "thumbnail_url": "https://i1-kinhdoanh.vnecdn.net/2026/12/03/qsu5zhry6bmlxhrivr6onsf2hm-179-2350-2012-1796295419.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Y93go_okVi8d1uXq4PcpOg",
+    "link": "https://vnexpress.net/bitcoin-lao-doc-xuong-day-hai-nam-5152072.html",
+    "published_at": "Thu, 03 Dec 2026 18:50:51 +0700",
+    "createAt": "2026-12-03T11:50:51.000Z",
+    "thumbnail_blurhash": "L57nL3Rj00-;-;Rj9Gt800og~pM_"
+  },
+  {
+    "id": "https://vnexpress.net/viet-nam-vay-adb-500-trieu-usd-de-phat-trien-kinh-te-tu-nhan-5152084.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Việt Nam vay ADB 500 triệu USD để phát triển kinh tế tư nhân",
+    "description": "ADB cấp khoản vay 500 triệu USD cho Việt Nam, nhằm thúc đẩy phát triển kinh tế tư nhân, đưa khu vực này thành động lực tăng trưởng chính trong dài hạn.",
+    "thumbnail_url": "https://i1-kinhdoanh.vnecdn.net/2026/12/03/233a9675-1796298633-4632-1796298703.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=vYVb0EkZjt4YcRI0TZGFQg",
+    "link": "https://vnexpress.net/viet-nam-vay-adb-500-trieu-usd-de-phat-trien-kinh-te-tu-nhan-5152084.html",
+    "published_at": "Thu, 03 Dec 2026 19:23:24 +0700",
+    "createAt": "2026-12-03T12:23:24.000Z",
+    "thumbnail_blurhash": "LHEo[P~8VBMh.Ak8W8kEJXNzNwNc"
   }
 ]
