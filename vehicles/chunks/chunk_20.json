@@ -596,5 +596,44 @@
     "published_at": "Thu, 03 Dec 2026 10:24:32 +0700",
     "createAt": "2026-12-03T03:24:32.000Z",
     "thumbnail_blurhash": "LYIXHeofRP%2~Bt6D*s:-UxtR,NG"
+  },
+  {
+    "id": "https://vnexpress.net/6-mau-oto-lan-dau-ra-mat-khach-viet-lai-thu-cuoi-tuan-nay-5151585.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "6 mẫu ôtô lần đầu ra mắt khách Việt, lái thử cuối tuần này",
+    "description": "TMT, VinFast, Zeekr và iCaur sẽ giới thiệu loạt xe mới tại Vietnam Mobility Show 2026, từ ôtô điện giá rẻ đến SUV, MPV cao cấp.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/03/25f2a49e1d824668a6e0062402a98d-6551-9459-1796268980.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=rT-gbREptn9bhWN7yHLZdA",
+    "link": "https://vnexpress.net/6-mau-oto-lan-dau-ra-mat-khach-viet-lai-thu-cuoi-tuan-nay-5151585.html",
+    "published_at": "Thu, 03 Dec 2026 09:55:59 +0700",
+    "createAt": "2026-12-03T02:55:59.000Z",
+    "thumbnail_blurhash": "LBF$Y8_Nx^IT~BMdxVI;9Frr%LXT"
+  },
+  {
+    "id": "https://vnexpress.net/vinfast-dua-8-oto-den-lai-thu-o-trien-lam-xe-cuoi-tuan-nay-5150963.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "VinFast đưa 8 ôtô đến lái thử ở triển lãm xe cuối tuần này",
+    "description": "Khách tham quan có thể trải nghiệm, tìm hiểu ưu đãi dịp cuối năm từ xe đô thị VF 3 đến SUV VF 8 thế hệ mới, MPV 7 và bán tải VF Wild, ngày 5-6/12.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/03/1-1796267450-3277-1796267969.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ssznT2iE4r5ZAJExOFt27Q",
+    "link": "https://vnexpress.net/vinfast-dua-8-oto-den-lai-thu-o-trien-lam-xe-cuoi-tuan-nay-5150963.html",
+    "published_at": "Thu, 03 Dec 2026 11:00:00 +0700",
+    "createAt": "2026-12-03T04:00:00.000Z",
+    "thumbnail_blurhash": "LdHenInz%3tR~pt6WBf+-ojsxuoe"
+  },
+  {
+    "id": "https://vnexpress.net/honda-alpha-crossover-dien-gia-tu-20-400-usd-5151660.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Honda Alpha - crossover điện giá từ 20.400 USD",
+    "description": "Mẫu xe gầm cao chạy điện mới, lắp một môtơ, pin LFP 51,3 kWh, phạm vi hoạt động 502 km, ba phiên bản, giá cao nhất 22.600 USD.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/03/HondaAlpha202710-1796263184-7039-1796263509.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=-r1OC5-MtbNI5epmMWmV5A",
+    "link": "https://vnexpress.net/honda-alpha-crossover-dien-gia-tu-20-400-usd-5151660.html",
+    "published_at": "Thu, 03 Dec 2026 11:00:04 +0700",
+    "createAt": "2026-12-03T04:00:04.000Z",
+    "thumbnail_blurhash": "LhF70mjs.8t7?wt8oejYk@t7aeWB"
   }
 ]
