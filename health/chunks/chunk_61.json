@@ -1129,5 +1129,44 @@
     "published_at": "Thu, 03 Dec 2026 08:31:39 +0700",
     "createAt": "2026-12-03T01:31:39.000Z",
     "thumbnail_blurhash": "LmH-lp}[xaS}ROs;ofof-=tRozf8"
+  },
+  {
+    "id": "https://vnexpress.net/hoi-chung-co-rua-co-phai-benh-than-kinh-5151718.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Hội chứng cổ rùa có phải bệnh thần kinh?",
+    "description": "Tôi thường cứng cổ, đau đầu kéo dài và được chẩn đoán mắc hội chứng cổ rùa do ngồi lâu trước máy tính. Đây có phải bệnh thần kinh không, điều trị thế nào? (Quang Sáng, 35 tuổi)",
+    "thumbnail_url": "https://i1-suckhoe.vnecdn.net/2026/12/03/bs-tung-tu-van-1796260315-2959-1796260399.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=k1eTHGipBqyYeeeMKh_iGA",
+    "link": "https://vnexpress.net/hoi-chung-co-rua-co-phai-benh-than-kinh-5151718.html",
+    "published_at": "Thu, 03 Dec 2026 09:00:00 +0700",
+    "createAt": "2026-12-03T02:00:00.000Z",
+    "thumbnail_blurhash": "L7M7cU000$~X0d00miHX039bDgVn"
+  },
+  {
+    "id": "https://vnexpress.net/bon-hieu-lam-thuong-gap-ve-mo-mau-5151701.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Bốn hiểu lầm thường gặp về mỡ máu",
+    "description": "Người gầy không bị mỡ máu, cần kiêng hoàn toàn chất béo, chủ động ngừng thuốc khi chỉ số trở về bình thường là những sai lầm thường gặp về bệnh.",
+    "thumbnail_url": "https://i1-suckhoe.vnecdn.net/2026/12/03/image001-1796258223-3882-1796258269.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Tc3cB2V2ejEsfAUa0P1NHw",
+    "link": "https://vnexpress.net/bon-hieu-lam-thuong-gap-ve-mo-mau-5151701.html",
+    "published_at": "Thu, 03 Dec 2026 09:00:00 +0700",
+    "createAt": "2026-12-03T02:00:00.000Z",
+    "thumbnail_blurhash": "LbRT[=$+y?%2-;tloztRtSk9aeaL"
+  },
+  {
+    "id": "https://vnexpress.net/mun-coc-o-long-ban-chan-be-gai-5151700.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Mụn cóc ở lòng bàn chân bé gái",
+    "description": "Ba nốt mụn cóc ở lòng bàn chân phải khiến Hiền (9 tuổi) đau nhức, được bác sĩ phẫu thuật cắt trọn trong một lần.",
+    "thumbnail_url": "https://i1-suckhoe.vnecdn.net/2026/12/03/image002-1796257670-7138-1796257781.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=AX2cjDP4ZH6LzxlXgBb9_Q",
+    "link": "https://vnexpress.net/mun-coc-o-long-ban-chan-be-gai-5151700.html",
+    "published_at": "Thu, 03 Dec 2026 09:00:00 +0700",
+    "createAt": "2026-12-03T02:00:00.000Z",
+    "thumbnail_blurhash": "LEF}fj5X03xC}QIT0#%M15tR=xs,"
   }
 ]
