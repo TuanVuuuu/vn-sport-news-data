@@ -1220,5 +1220,31 @@
     "published_at": "Thu, 03 Dec 2026 10:15:50 +0700",
     "createAt": "2026-12-03T03:15:50.000Z",
     "thumbnail_blurhash": "LHEf4t~pD%%1^+xuM{RP4nr?a$E1"
+  },
+  {
+    "id": "https://vnexpress.net/bac-si-chi-cach-phong-benh-ho-hap-khi-khong-khi-o-nhiem-5151792.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Bác sĩ chỉ cách phòng bệnh hô hấp khi không khí ô nhiễm",
+    "description": "Hạn chế ra ngoài, đeo khẩu trang phù hợp, ăn uống đủ chất có thể bảo vệ hệ hô hấp khi nồng độ bụi mịn và chất gây ô nhiễm tăng cao.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/03/image001-1796266374-6277-1796266494.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=4jg1A_x9_ezbAA_2l6oMPQ",
+    "link": "https://vnexpress.net/bac-si-chi-cach-phong-benh-ho-hap-khi-khong-khi-o-nhiem-5151792.html",
+    "published_at": "Thu, 03 Dec 2026 11:00:00 +0700",
+    "createAt": "2026-12-03T04:00:00.000Z",
+    "thumbnail_blurhash": "LbLzK[4?9F%O~AxTitRj$gR-o~nh"
+  },
+  {
+    "id": "https://vnexpress.net/robot-phau-thuat-u-ac-tinh-trong-nao-chang-trai-5151692.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Robot phẫu thuật u ác tính trong não chàng trai",
+    "description": "Phong, 18 tuổi, có u nằm sâu trong trung tâm não chèn ép nhiều cấu trúc quan trọng, được bác sĩ phẫu thuật bằng robot lấy trọn u.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/03/anh2-1796266577-6385-1796267363.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=swpRV-ZZEzef3VHrugskmQ",
+    "link": "https://vnexpress.net/robot-phau-thuat-u-ac-tinh-trong-nao-chang-trai-5151692.html",
+    "published_at": "Thu, 03 Dec 2026 11:00:00 +0700",
+    "createAt": "2026-12-03T04:00:00.000Z",
+    "thumbnail_blurhash": "LaKxVqxsIwxv~Nn,xpt5InkVs*Rk"
   }
 ]
