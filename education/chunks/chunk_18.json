@@ -479,5 +479,31 @@
     "published_at": "Thu, 03 Dec 2026 06:00:14 +0700",
     "createAt": "2026-12-02T23:00:14.000Z",
     "thumbnail_blurhash": "LXK-XrV@Io%2~o%Ms;of?bRjt7Rk"
+  },
+  {
+    "id": "https://vnexpress.net/thoi-dai-hoc-bat-ngo-cua-warren-buffett-5151468.html",
+    "category_id": "education",
+    "category_name": "Giáo dục",
+    "source": "VnExpress",
+    "title": "Thời đại học bất ngờ của Warren Buffett",
+    "description": "Từng muốn bỏ đại học và bị Harvard từ chối, Warren Buffett lại gặp những cơ duyên trên giảng đường, đặt nền tảng cho sự nghiệp đầu tư huyền thoại của ông sau này.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/02/buffet-1796211736-2539-1796213714.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=kgy8wz0T01qWYsnmEs1MrA",
+    "link": "https://vnexpress.net/thoi-dai-hoc-bat-ngo-cua-warren-buffett-5151468.html",
+    "published_at": "Thu, 03 Dec 2026 00:02:00 +0700",
+    "createAt": "2026-12-02T17:02:00.000Z",
+    "thumbnail_blurhash": "LaM@lw~qogWB~pM{RjxuofofayfQ"
+  },
+  {
+    "id": "https://vnexpress.net/loi-nguoc-dong-sau-khi-suyt-bo-hoc-vi-om-no-13-mon-5150734.html",
+    "category_id": "education",
+    "category_name": "Giáo dục",
+    "source": "VnExpress",
+    "title": "Lội ngược dòng sau khi suýt bỏ học vì 'ôm' nợ 13 môn",
+    "description": "Nản lòng và định bỏ học khi nợ đến 13 môn, Đình Khang \"cày\" ngày đêm, thậm chí xuyên Tết để hoàn thành 20 môn trong chưa đầy một năm, lấy bằng khá cùng điểm luận văn đạt 9/10.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/02/khang-1796212565-4382-1796213281.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=V-6-9M2cd9491mjClhnTkQ",
+    "link": "https://vnexpress.net/loi-nguoc-dong-sau-khi-suyt-bo-hoc-vi-om-no-13-mon-5150734.html",
+    "published_at": "Thu, 03 Dec 2026 07:00:28 +0700",
+    "createAt": "2026-12-03T00:00:28.000Z",
+    "thumbnail_blurhash": "LUHxHOVCnjtm?^NsbHt7ITx]f+aJ"
   }
 ]
