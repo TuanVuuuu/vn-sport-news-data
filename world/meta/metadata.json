@@ -1,5 +1,5 @@
 {
-  "total_articles": 4399,
+  "total_articles": 4402,
   "files": [
     "chunk_1.json",
     "chunk_2.json",
@@ -44,7 +44,8 @@
     "chunk_41.json",
     "chunk_42.json",
     "chunk_43.json",
-    "chunk_44.json"
+    "chunk_44.json",
+    "chunk_45.json"
   ],
   "channel": {
     "title": "Thế giới - VnExpress RSS",
@@ -53,7 +54,7 @@
     "copyright": "",
     "logo_url": "https://s.vnecdn.net/vnexpress/i/v20/logos/vne_logo_rss.png",
     "link": "https://vnexpress.net/rss/the-gioi.rss",
-    "last_updated": "Thu, 03 Dec 2026 09:10:59 +0700"
+    "last_updated": "Thu, 03 Dec 2026 10:50:57 +0700"
   },
-  "last_updated": "2026-12-03T04:01:28.127Z"
+  "last_updated": "2026-12-03T04:11:19.807Z"
 }
