@@ -479,5 +479,57 @@
     "published_at": "Thu, 03 Dec 2026 06:00:00 +0700",
     "createAt": "2026-12-02T23:00:00.000Z",
     "thumbnail_blurhash": "LeL4Qk%Nx]oz_4%NM{WV?wxuVssA"
+  },
+  {
+    "id": "https://vnexpress.net/honda-avancier-ra-mat-tai-thai-lan-gia-55-600-usd-5151345.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Honda Avancier ra mắt tại Thái Lan, giá 55.600 USD",
+    "description": "Tân binh gầm cao phân khúc D giới thiệu tại Auto Expo 2026, lắp hệ thống hybrid mới, nhiều tính năng và trang bị.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/02/AvancierThailan0-1796183552-9472-1796183782.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Rg1tfAJEE4yJH9k5IlJESA",
+    "link": "https://vnexpress.net/honda-avancier-ra-mat-tai-thai-lan-gia-55-600-usd-5151345.html",
+    "published_at": "Thu, 03 Dec 2026 07:30:00 +0700",
+    "createAt": "2026-12-03T00:30:00.000Z",
+    "thumbnail_blurhash": "LXIh%1x_t7kDyZohNGo#%iR%NHt8"
+  },
+  {
+    "id": "https://vnexpress.net/mercedes-dua-6-mau-xe-sang-den-vietnam-mobility-show-2026-5151703.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Mercedes đưa 6 mẫu xe sang đến Vietnam Mobility Show 2026",
+    "description": "Ba mẫu điện hóa CLA 200 electric, GLC 350 e 4Matic và E 350 e 4Matic là tâm điểm khu trưng bày, khách tham quan có thể lái thử 4 mẫu xe khác tại VnMS 2026.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/03/1-1796259225-5016-1796259265.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=099b316ZgRSbSPO9p_YsUA",
+    "link": "https://vnexpress.net/mercedes-dua-6-mau-xe-sang-den-vietnam-mobility-show-2026-5151703.html",
+    "published_at": "Thu, 03 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-03T01:00:00.000Z",
+    "thumbnail_blurhash": "LWIq7m-=xvx]x]a$XTt7?^OsX-of"
+  },
+  {
+    "id": "https://vnexpress.net/hyundai-mang-5-mau-xe-moi-nhat-den-vietnam-mobility-show-2026-5151691.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Hyundai mang 5 mẫu xe mới nhất đến Vietnam Mobility Show 2026",
+    "description": "Palisade Hybrid và Tucson Hybrid là tâm điểm khu trưng bày 300 m2 của Hyundai Thành Công, với hoạt động lái thử trong sa hình trong hai ngày 5-6/12 tại Hà Nội.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/03/layout-htv-1796257076-5696-1796257202.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=qSm0pt-i_ZrKvQA6-v7OBA",
+    "link": "https://vnexpress.net/hyundai-mang-5-mau-xe-moi-nhat-den-vietnam-mobility-show-2026-5151691.html",
+    "published_at": "Thu, 03 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-03T01:00:00.000Z",
+    "thumbnail_blurhash": "LeJldZx_xuj]T#bbadWXkZRPV?bI"
+  },
+  {
+    "id": "https://vnexpress.net/xiaomi-tang-gia-xe-sau-bao-cao-thua-lo-5151260.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Xiaomi tăng giá xe sau báo cáo thua lỗ",
+    "description": "Giá khởi điểm của Xiaomi YU7 GT sẽ tăng lên 61.200 USD từ đầu 2027, trong bối cảnh hãng vẫn lỗ hơn 5.000 USD mỗi chiếc bán ra.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/02/XiaomiYU7GT-1796178936-1897-1796179069.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=3M1OAF8ZuF_6m9Uv24MQwA",
+    "link": "https://vnexpress.net/xiaomi-tang-gia-xe-sau-bao-cao-thua-lo-5151260.html",
+    "published_at": "Thu, 03 Dec 2026 08:00:37 +0700",
+    "createAt": "2026-12-03T01:00:37.000Z",
+    "thumbnail_blurhash": "LSF$eO?E?b-;_4s7WEoz~qt5M|Rj"
   }
 ]
