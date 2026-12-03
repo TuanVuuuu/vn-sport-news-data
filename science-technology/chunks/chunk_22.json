@@ -89,5 +89,44 @@
     "published_at": "Thu, 03 Dec 2026 11:00:00 +0700",
     "createAt": "2026-12-03T04:00:00.000Z",
     "thumbnail_blurhash": "L7D0P^$$00r;3scEH=s:rCwc%g-;"
+  },
+  {
+    "id": "https://vnexpress.net/mui-khoan-mach-pcb-dau-truong-moi-cua-trung-quoc-thoi-ai-5151459.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Mũi khoan mạch PCB - 'đấu trường' mới của Trung Quốc thời AI",
+    "description": "Trung Quốc đang chạy đua chiếm ưu thế trên thị trường mũi khoan siêu nhỏ, khi độ phức tạp bo mạch PCB phục vụ chip AI tăng vọt.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/02/da-u-khoan-cnc-tre-n-ba-ng-ma-2959-5057-1796200528.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=oxLgBZBnqj5ihetYFmlH6g",
+    "link": "https://vnexpress.net/mui-khoan-mach-pcb-dau-truong-moi-cua-trung-quoc-thoi-ai-5151459.html",
+    "published_at": "Thu, 03 Dec 2026 12:00:00 +0700",
+    "createAt": "2026-12-03T05:00:00.000Z",
+    "thumbnail_blurhash": "LRHx$WP4#m%003$%OrEL|Mn6WAaK"
+  },
+  {
+    "id": "https://vnexpress.net/mo-hinh-openai-vuot-qua-bai-kiem-tra-mang-kho-nhat-cua-anh-5151823.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Mô hình OpenAI vượt qua bài kiểm tra mạng 'khó nhất' của Anh",
+    "description": "Mô hình GPT-6 Astra và GPT-6.2 Astra hoàn thành bài kiểm tra an ninh mạng Zero Energy với thời gian ngắn, chi phí thấp, không có con người tham gia.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/03/dsc00717jpg1-1796269065-9130-1796269478.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=9BC6sdbcRNuip18IozzIYw",
+    "link": "https://vnexpress.net/mo-hinh-openai-vuot-qua-bai-kiem-tra-mang-kho-nhat-cua-anh-5151823.html",
+    "published_at": "Thu, 03 Dec 2026 12:03:11 +0700",
+    "createAt": "2026-12-03T05:03:11.000Z",
+    "thumbnail_blurhash": "L4Bgxh4m00wf0t-S_#J%00nO~pob"
+  },
+  {
+    "id": "https://vnexpress.net/nhieu-doanh-nghiep-viet-than-trong-voi-ai-5151873.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "'Nhiều doanh nghiệp Việt thận trọng với AI'",
+    "description": "PGS Phan Thị Thục Anh cho biết, khảo sát hơn 1.500 doanh nghiệp trong năm 2026, phần lớn đang cân nhắc hoặc chưa có ý định dùng AI.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/03/a-nh-ma-n-hi-nh-lu-c-179627518-4201-7475-1796275200.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=ZzUem0BDNLRwuiQuIloo6g",
+    "link": "https://vnexpress.net/nhieu-doanh-nghiep-viet-than-trong-voi-ai-5151873.html",
+    "published_at": "Thu, 03 Dec 2026 12:20:54 +0700",
+    "createAt": "2026-12-03T05:20:54.000Z",
+    "thumbnail_blurhash": "L-Lz]k?w%NW=%3t8WUV?S5WXn~oJ"
   }
 ]
