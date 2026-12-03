@@ -700,5 +700,31 @@
     "published_at": "Thu, 03 Dec 2026 12:00:00 +0700",
     "createAt": "2026-12-03T05:00:00.000Z",
     "thumbnail_blurhash": "LAEf+,IB=.?wD~%ONGV?Uuk@T2V@"
+  },
+  {
+    "id": "https://vnexpress.net/nhung-cuoc-chay-tron-khoi-thanh-pho-sieu-bui-5151844.html",
+    "category_id": "life",
+    "category_name": "Đời sống",
+    "source": "VnExpress",
+    "title": "Những cuộc chạy trốn khỏi thành phố siêu bụi",
+    "description": "Ô nhiễm không khí nghiêm trọng buộc nhiều trí thức, doanh nhân tại thủ đô Ấn Độ bỏ việc, rời xa gia đình để tìm nơi sống mới trong lành hơn.",
+    "thumbnail_url": "https://vcdn1-giadinh.vnecdn.net/2026/12/03/a-nh-ma-n-hi-nh-lu-c-179627142-5122-9857-1796271437.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=9fSIMeZQhUbZ2z0DWw4WqA",
+    "link": "https://vnexpress.net/nhung-cuoc-chay-tron-khoi-thanh-pho-sieu-bui-5151844.html",
+    "published_at": "Thu, 03 Dec 2026 13:35:09 +0700",
+    "createAt": "2026-12-03T06:35:09.000Z",
+    "thumbnail_blurhash": "LGFY+C_3IUt8~qxZofofxuoekCoL"
+  },
+  {
+    "id": "https://vnexpress.net/tuoi-40-lan-dan-cua-mot-cuu-thu-khoa-5150476.html",
+    "category_id": "life",
+    "category_name": "Đời sống",
+    "source": "VnExpress",
+    "title": "Tuổi 40 lận đận của một cựu thủ khoa",
+    "description": "Thức khuya phát trực tiếp giảng bài suốt một tháng nhưng thu về 27 người theo dõi, cựu thủ khoa tỉnh Hồ Bắc Shi Song chật vật mưu sinh ở tuổi 40.",
+    "thumbnail_url": "https://vcdn1-giadinh.vnecdn.net/2026/11/30/a-nh-ma-n-hi-nh-lu-1796011474-8145-1796011926.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=bx_1vh1CZSZN0rNIF41Mpg",
+    "link": "https://vnexpress.net/tuoi-40-lan-dan-cua-mot-cuu-thu-khoa-5150476.html",
+    "published_at": "Thu, 03 Dec 2026 13:53:22 +0700",
+    "createAt": "2026-12-03T06:53:22.000Z",
+    "thumbnail_blurhash": "LCF4Zhc=C4=xLx^PsqofWtt6nmXS"
   }
 ]
