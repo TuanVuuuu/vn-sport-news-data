@@ -1259,5 +1259,44 @@
     "published_at": "Thu, 03 Dec 2026 14:00:00 +0700",
     "createAt": "2026-12-03T07:00:00.000Z",
     "thumbnail_blurhash": "LBG*=,E.uM0O5QNLNs-po#xa~BIo"
+  },
+  {
+    "id": "https://vnexpress.net/ty-le-tu-vong-vi-ung-thu-tai-viet-nam-cao-hon-muc-trung-binh-toan-cau-5151849.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Tỷ lệ tử vong vì ung thư tại Việt Nam cao hơn mức trung bình toàn cầu",
+    "description": "Việt Nam ghi nhận hơn 177.000 ca ung thư mới mỗi năm, song tỷ lệ tử vong trên số mắc lên tới 62%, cao hơn mức 49% toàn cầu, chủ yếu do nhiều bệnh nhân phát hiện bệnh ở giai đoạn muộn.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/03/233a9322-1796272511-9300-1796272594.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=WjjAh487zgNxYdC403qYvw",
+    "link": "https://vnexpress.net/ty-le-tu-vong-vi-ung-thu-tai-viet-nam-cao-hon-muc-trung-binh-toan-cau-5151849.html",
+    "published_at": "Thu, 03 Dec 2026 12:10:59 +0700",
+    "createAt": "2026-12-03T05:10:59.000Z",
+    "thumbnail_blurhash": "LOIOb2~q%hkDD%IVRkxu?aM{D%j]"
+  },
+  {
+    "id": "https://vnexpress.net/cuoc-song-bao-thanh-sau-7-nam-dong-ve-nha-di-con-5147653.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Cuộc sống Bảo Thanh sau 7 năm đóng 'Về nhà đi con'",
+    "description": "Bảo Thanh dành thời gian cho gia đình và sân khấu, trở thành trung úy tại Nhà hát Kịch Công an Nhân dân, sau 7 năm ngừng đóng phim.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/03/ba-o-thanh-jpeg-1796282299-6029-1796282318.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Wdw4SCIFpLmtS86inMynkw",
+    "link": "https://vnexpress.net/cuoc-song-bao-thanh-sau-7-nam-dong-ve-nha-di-con-5147653.html",
+    "published_at": "Thu, 03 Dec 2026 14:14:24 +0700",
+    "createAt": "2026-12-03T07:14:24.000Z",
+    "thumbnail_blurhash": "L3C=xN+c0001MuE3t9Mc5@oy}?=}"
+  },
+  {
+    "id": "https://vnexpress.net/xa-tri-den-23h-benh-vien-ung-buou-tp-hcm-van-qua-tai-5151943.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Xạ trị đến 23h, Bệnh viện Ung bướu TP HCM vẫn quá tải",
+    "description": "Bệnh viện Ung bướu TP HCM phải chia xạ trị thành ba ca liên tục từ 5h đến 23h, mở thêm khám cuối tuần, nhưng người bệnh vẫn chờ 3-4 tuần mới đến lượt mổ hoặc xạ trị.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/03/wm1-wm1-233a9636-1796284418-8733-1796284457.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=R1Y3h59tNTjlu6Esyvs6Ow",
+    "link": "https://vnexpress.net/xa-tri-den-23h-benh-vien-ung-buou-tp-hcm-van-qua-tai-5151943.html",
+    "published_at": "Thu, 03 Dec 2026 15:08:23 +0700",
+    "createAt": "2026-12-03T08:08:23.000Z",
+    "thumbnail_blurhash": "LlHL}N?wIUadx]j]Mxof-=ofjsoz"
   }
 ]
