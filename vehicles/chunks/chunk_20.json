@@ -713,5 +713,44 @@
     "published_at": "Thu, 03 Dec 2026 21:15:45 +0700",
     "createAt": "2026-12-03T14:15:45.000Z",
     "thumbnail_blurhash": "LAHenMRM00og00xy.ARg4-D$%N%M"
+  },
+  {
+    "id": "https://vnexpress.net/xe-ban-tai-hich-nguoi-di-xe-may-vao-gam-xe-ban-tai-nguoc-chieu-5151300.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Xe bán tải hích người đi xe máy vào gầm xe bán tải ngược chiều",
+    "description": "Xe bán tải đang chuyển hướng hất ngã người đi xe máy vào gầm một xe bán tải khác ở hướng ngược chiều 1/12 tại QL32 Hoài Đức.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/02/ezgif20c926a442b2c7de-17961787-7659-5848-1796178997.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=HhTOTxY91e6PRqV-KDCewA&t=image",
+    "link": "https://vnexpress.net/xe-ban-tai-hich-nguoi-di-xe-may-vao-gam-xe-ban-tai-nguoc-chieu-5151300.html",
+    "published_at": "Fri, 04 Dec 2026 05:00:00 +0700",
+    "createAt": "2026-12-03T22:00:00.000Z",
+    "thumbnail_blurhash": "LvI#rzt7D%WB~qj[M_WB-;ayWBay"
+  },
+  {
+    "id": "https://vnexpress.net/co-hoi-chiem-nguong-hang-tram-xe-the-thao-cuoi-tuan-nay-5151887.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Cơ hội chiêm ngưỡng hàng trăm xe thể thao cuối tuần này",
+    "description": "Khu vực Motorsport tại Vietnam Mobility Show 2026 sẽ quy tụ 300 xe thể thao, siêu xe, xe độ với sự góp mặt của các tay đua, biểu diễn drift và thi xe độ.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/03/nhngchicxedriftsnsngtrnhdintro-4085-8295-1796276025.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qW4Gu5O6mFVD9c95oaS2DA",
+    "link": "https://vnexpress.net/co-hoi-chiem-nguong-hang-tram-xe-the-thao-cuoi-tuan-nay-5151887.html",
+    "published_at": "Fri, 04 Dec 2026 05:32:00 +0700",
+    "createAt": "2026-12-03T22:32:00.000Z",
+    "thumbnail_blurhash": "L7E_~s*HyCzr0_rr4oOZ00VGM}Tc"
+  },
+  {
+    "id": "https://vnexpress.net/zeekr-dung-truc-thang-cau-oto-dien-bay-qua-cang-sydney-5151535.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Zeekr dùng trực thăng cẩu ôtô điện bay qua cảng Sydney",
+    "description": "Mẫu ôtô điện Zeekr 7GT được trực thăng cẩu bay lơ lửng trên bầu trời cảng Sydney nhằm thu hút sự chú ý trước khi mở bán.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/03/Zeekr7GT1-1796301197-1586-1796301215.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=-38RxmM4MzMqEvuhIrJeaw",
+    "link": "https://vnexpress.net/zeekr-dung-truc-thang-cau-oto-dien-bay-qua-cang-sydney-5151535.html",
+    "published_at": "Fri, 04 Dec 2026 06:00:00 +0700",
+    "createAt": "2026-12-03T23:00:00.000Z",
+    "thumbnail_blurhash": "LWGcM@xvWFof?wa#aybIM_WAROog"
   }
 ]
