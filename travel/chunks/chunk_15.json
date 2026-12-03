@@ -1168,5 +1168,31 @@
     "published_at": "Thu, 03 Dec 2026 10:03:16 +0700",
     "createAt": "2026-12-03T03:03:16.000Z",
     "thumbnail_blurhash": "LiIXv;Iof7xu~qxuRjt7o#%2fPRj"
+  },
+  {
+    "id": "https://vnexpress.net/khach-quoc-te-den-viet-nam-dat-ky-luc-moi-5151760.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "Khách quốc tế đến Việt Nam đạt kỷ lục mới",
+    "description": "Trong 11 tháng, Việt Nam đón 21,6 triệu lượt khách quốc tế, vượt tổng lượng khách cả năm 2025 và cao nhất từ trước tới nay.",
+    "thumbnail_url": "https://i1-dulich.vnecdn.net/2026/12/03/233a0605-1796268818-9931-1796268849.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=tWbC-40NuZDOoOlOiKS9Dw",
+    "link": "https://vnexpress.net/khach-quoc-te-den-viet-nam-dat-ky-luc-moi-5151760.html",
+    "published_at": "Thu, 03 Dec 2026 11:53:34 +0700",
+    "createAt": "2026-12-03T04:53:34.000Z",
+    "thumbnail_blurhash": "LTFYM^o$-=?b_4bcNI-;oGjDIAbI"
+  },
+  {
+    "id": "https://vnexpress.net/ngon-garden-gioi-thieu-trai-nghiem-am-thuc-dip-giang-sinh-5151568.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "Ngon Garden giới thiệu trải nghiệm ẩm thực dịp Giáng sinh",
+    "description": "Hưởng ứng mùa lễ hội cuối năm, Ngon Garden giới thiệu tiệc ẩm thực kết hợp rượu vang và âm nhạc trong không gian mang đậm sắc màu Giáng sinh.",
+    "thumbnail_url": "https://i1-dulich.vnecdn.net/2026/12/03/1796218286552-g7878191485252477602d5145f3715e6a4d4b960629d201-1796263054.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=vfIcb_eCraBC8gpayM7Z0A",
+    "link": "https://vnexpress.net/ngon-garden-gioi-thieu-trai-nghiem-am-thuc-dip-giang-sinh-5151568.html",
+    "published_at": "Thu, 03 Dec 2026 13:00:00 +0700",
+    "createAt": "2026-12-03T06:00:00.000Z",
+    "thumbnail_blurhash": "LHGH#N-n9Z-V~nEgE2V@-.-V-oWB"
   }
 ]
