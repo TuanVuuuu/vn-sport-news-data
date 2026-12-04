@@ -362,5 +362,44 @@
     "published_at": "Fri, 04 Dec 2026 16:30:00 +0700",
     "createAt": "2026-12-04T09:30:00.000Z",
     "thumbnail_blurhash": "LQG9m#.Tk@IV%itTo}j=Dht8ROjY"
+  },
+  {
+    "id": "https://vnexpress.net/jensen-huang-coi-hanh-vi-chung-cat-ai-la-canh-tranh-5152407.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Jensen Huang coi hành vi 'chưng cất' AI là cạnh tranh",
+    "description": "CEO Nvidia Jensen Huang cho rằng các công ty phát triển AI đều sẽ \"chưng cất\" mô hình sản phẩm đối thủ ở \"mức độ nào đó\".",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/04/AFP-20261203-D9E837E-v1-HighRe-4975-3235-1796371645.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=eY0DbLWMTgag0F4i5iERew",
+    "link": "https://vnexpress.net/jensen-huang-coi-hanh-vi-chung-cat-ai-la-canh-tranh-5152407.html",
+    "published_at": "Fri, 04 Dec 2026 18:00:00 +0700",
+    "createAt": "2026-12-04T11:00:00.000Z",
+    "thumbnail_blurhash": "L59%;x~V8_t2^kXU170e0JE1ROIo"
+  },
+  {
+    "id": "https://vnexpress.net/moi-nha-khoa-hoc-tre-nguoi-viet-ve-nuoc-duoc-ho-tro-1-5-trieu-usd-5152530.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Mỗi nhà khoa học trẻ người Việt về nước được hỗ trợ 1,5 triệu USD",
+    "description": "Đề án giữa Bộ Khoa học và Công nghệ và Vingroup dự kiến hỗ trợ tối đa 1,5 triệu USD mỗi nhà khoa học trong ba năm đầu, nhằm thu hút nhân tài người Việt trên toàn cầu về nước làm việc.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/04/ky-ket-1796386693-5822-1796386700.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=CcKjDQ2_j2zKySO6NvuO2g",
+    "link": "https://vnexpress.net/moi-nha-khoa-hoc-tre-nguoi-viet-ve-nuoc-duoc-ho-tro-1-5-trieu-usd-5152530.html",
+    "published_at": "Fri, 04 Dec 2026 18:50:21 +0700",
+    "createAt": "2026-12-04T11:50:21.000Z",
+    "thumbnail_blurhash": "LZBgGcohIVs:%jWZR+W=pJWVNGWV"
+  },
+  {
+    "id": "https://vnexpress.net/ba-huong-phat-trien-ban-dan-tu-thuc-tien-5152477.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Ba hướng phát triển bán dẫn từ thực tiễn",
+    "description": "Tổng giám đốc FPT Nguyễn Văn Khoa chia sẻ ba hướng phát triển bán dẫn là đưa sản phẩm ra thị trường, tạo chip chuyên dụng và tăng hợp tác quốc tế.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/04/ak-jpeg-1796384693-7434-1796385784.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=-alKGqsQO3W_r4TJFZqznw",
+    "link": "https://vnexpress.net/ba-huong-phat-trien-ban-dan-tu-thuc-tien-5152477.html",
+    "published_at": "Fri, 04 Dec 2026 19:03:23 +0700",
+    "createAt": "2026-12-04T12:03:23.000Z",
+    "thumbnail_blurhash": "LSIP-3%%KYG5KrIAo~x]0zr;t7xb"
   }
 ]
