@@ -427,5 +427,44 @@
     "published_at": "Fri, 04 Dec 2026 11:00:31 +0700",
     "createAt": "2026-12-04T04:00:31.000Z",
     "thumbnail_blurhash": "LTGuj+-=T1s:_1axNHad~URjahjY"
+  },
+  {
+    "id": "https://vnexpress.net/3-tieng-jensen-huang-bi-xa-luan-chien-tai-thuong-vien-my-5152152.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "3 tiếng Jensen Huang bị 'xa luân chiến' tại Thượng viện Mỹ",
+    "description": "Jensen Huang đến Đồi Capitol trên chiếc Mercedes-Maybach sang trọng, nhưng màn thể hiện của CEO Nvidia trong phiên điều trần trước Thượng viện lại không bóng bẩy như vậy.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/04/AFP-20261203-D9EN4HT-v1-HighRe-2104-6197-1796356880.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=mRMHWc9uoT9FU3BKrd4crw",
+    "link": "https://vnexpress.net/3-tieng-jensen-huang-bi-xa-luan-chien-tai-thuong-vien-my-5152152.html",
+    "published_at": "Fri, 04 Dec 2026 11:41:19 +0700",
+    "createAt": "2026-12-04T04:41:19.000Z",
+    "thumbnail_blurhash": "LGB{M%v}01}@-nR*EMxt5=Nbw]N_"
+  },
+  {
+    "id": "https://vnexpress.net/jensen-huang-toi-tu-chuc-ceo-nvidia-vi-ngoai-tinh-voi-cap-duoi-5152274.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Jensen Huang: Tôi từ chức CEO Nvidia vì ngoại tình với cấp dưới",
+    "description": "Jensen Huang thừa nhận đã ngoại tình với nhân viên tại Nvidia, nhấn mạnh đó là lý do ông từ chức và không liên quan trường hợp của Alice Huang.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/04/afp-d9e837e-v1-highre-17963594-1997-9984-1796359484.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=U64J9SoS7CX3N-xukef9Xw",
+    "link": "https://vnexpress.net/jensen-huang-toi-tu-chuc-ceo-nvidia-vi-ngoai-tinh-voi-cap-duoi-5152274.html",
+    "published_at": "Fri, 04 Dec 2026 11:43:16 +0700",
+    "createAt": "2026-12-04T04:43:16.000Z",
+    "thumbnail_blurhash": "L5AAdu~V4nxr~Cb_170L0JD*E0E1"
+  },
+  {
+    "id": "https://vnexpress.net/chuyen-tham-thien-tan-tai-hien-hanh-trinh-cha-ong-cua-lanh-dao-kim-jong-un-5152264.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Chuyến thăm Thiên Tân 'tái hiện hành trình cha ông' của lãnh đạo Kim Jong-un",
+    "description": "Lịch trình tại Thiên Tân của ông Kim Jong-un có nhiều điểm tương đồng với các chuyến thăm của cố lãnh đạo Kim Nhật Thành và Kim Jong-il.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/04/ap26336848552757-1796360072.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=6zrFYd42m6NcZleGTr4Sxw",
+    "link": "https://vnexpress.net/chuyen-tham-thien-tan-tai-hien-hanh-trinh-cha-ong-cua-lanh-dao-kim-jong-un-5152264.html",
+    "published_at": "Fri, 04 Dec 2026 12:01:28 +0700",
+    "createAt": "2026-12-04T05:01:28.000Z",
+    "thumbnail_blurhash": "LIJ%:=?C9Z.7D4$kOEI;~WS1JCOF"
   }
 ]
