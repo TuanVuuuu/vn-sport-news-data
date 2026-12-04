@@ -1,3 +1,43 @@
 {
-  "featured": []
+  "featured": [
+    {
+      "id": "https://vnexpress.net/su-kin-tieng-cua-ngoai-truong-my-trong-be-boi-jensen-huang-5151593.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Sự kín tiếng của Ngoại trưởng Mỹ trong bê bối Jensen Huang",
+      "description": "Trong khi loạt quan chức bị quốc hội chỉ trích, đòi điều trần liên quan đến vụ Jensen Huang, Ngoại trưởng Rubio vượt sóng gió bằng cách giữ im lặng, dù là người khơi mào sự việc.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/04/uklbibg5avl5jmjvtthdoxo5z4-179-3930-8729-1796354718.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=giy8ms5dRgqZkWu43_dVwA",
+      "link": "https://vnexpress.net/su-kin-tieng-cua-ngoai-truong-my-trong-be-boi-jensen-huang-5151593.html",
+      "published_at": "Fri, 04 Dec 2026 10:26:11 +0700",
+      "createAt": "2026-12-04T03:26:11.000Z",
+      "thumbnail_blurhash": "LcF}pC~W.7?H%LtRxvt7J8X9sos."
+    },
+    {
+      "id": "https://vnexpress.net/chiec-den-long-mang-500-nu-cuoi-cua-nguoi-hoi-an-5152085.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Chiếc đèn lồng mang 500 nụ cười của người Hội An",
+      "description": "Từ những gốc tre già, nghệ nhân Huỳnh Phương Đỏ cùng đội thợ dành 14 ngày chạm khắc, tạo nên chiếc đèn lồng nặng 800 kg với 500 gương mặt của người dân phố Hội.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/03/dsc06176-jpg-1796299369-3032-1796299458.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=dpfAQ7Is3-R5iYJRJV4AXg",
+      "link": "https://vnexpress.net/chiec-den-long-mang-500-nu-cuoi-cua-nguoi-hoi-an-5152085.html",
+      "published_at": "Fri, 04 Dec 2026 11:00:55 +0700",
+      "createAt": "2026-12-04T04:00:55.000Z",
+      "thumbnail_blurhash": "LZI}9U-;?w%g~qbI.8oL%gWAxuRj"
+    },
+    {
+      "id": "https://vnexpress.net/dieu-tra-vien-shark-thuy-thuc-nhan-tu-bi-hai-17-000-ty-dong-khong-phai-51-000-ty-5152272.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Điều tra viên: Shark Thủy thực nhận từ bị hại 17.000 tỷ đồng, không phải 51.000 tỷ",
+      "description": "Trước thắc mắc của nhiều bị hại về việc Shark Thủy \"tiêu gì hết 51.000 tỷ\", nghi vấn giấu tiền ở đâu đó, tòa mời điều tra viên làm rõ các con số thu chi trong vụ án.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/04/wm1-wm1-37d4875478c8f896a1d9-17963-4529-5233-1796356303.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=fCRqeldSKYtyXUjiL0kKHA",
+      "link": "https://vnexpress.net/dieu-tra-vien-shark-thuy-thuc-nhan-tu-bi-hai-17-000-ty-dong-khong-phai-51-000-ty-5152272.html",
+      "published_at": "Fri, 04 Dec 2026 11:03:01 +0700",
+      "createAt": "2026-12-04T04:03:01.000Z",
+      "thumbnail_blurhash": "L+J8Rxofxooy~Toft7odxujcjEof"
+    }
+  ]
 }
