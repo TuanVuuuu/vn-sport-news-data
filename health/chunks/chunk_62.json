@@ -440,5 +440,57 @@
     "published_at": "Fri, 04 Dec 2026 11:00:00 +0700",
     "createAt": "2026-12-04T04:00:00.000Z",
     "thumbnail_blurhash": "LKH3UUM{9G~U=;nx-koN-KNKN0%0"
+  },
+  {
+    "id": "https://vnexpress.net/nam-sinh-ca-mau-mac-nao-mo-cau-307-nguoi-phai-uong-khang-sinh-du-phong-5152281.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Nam sinh Cà Mau mắc não mô cầu, 307 người phải uống kháng sinh dự phòng",
+    "description": "Viện Pasteur TP HCM xét nghiệm xác định nam học sinh 10 tuổi ở Cà Mau mắc não mô cầu nhóm B, 307 người tiếp xúc với bệnh nhi phải uống kháng sinh dự phòng.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/04/233a5211-1796360241-9400-1796360262.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=fA0ByfCGo2s6jUS2KHbJnA",
+    "link": "https://vnexpress.net/nam-sinh-ca-mau-mac-nao-mo-cau-307-nguoi-phai-uong-khang-sinh-du-phong-5152281.html",
+    "published_at": "Fri, 04 Dec 2026 11:58:37 +0700",
+    "createAt": "2026-12-04T04:58:37.000Z",
+    "thumbnail_blurhash": "LeJ8Lxxaa%s;_NM|adkCkXxut7t7"
+  },
+  {
+    "id": "https://vnexpress.net/phu-nu-tu-35-tuoi-nen-kham-vo-sinh-sau-6-thang-chua-co-thai-5152195.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Phụ nữ từ 35 tuổi nên khám vô sinh sau 6 tháng chưa có thai",
+    "description": "Bộ Y tế khuyến cáo các cặp vợ chồng có quan hệ đều đặn, không tránh thai mà chưa có con sau 12 tháng nên đi khám vô sinh, riêng phụ nữ từ 35 tuổi trở lên chỉ cần chờ 6 tháng.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/04/anh-chup-man-hinh-luc-17963537-2720-7406-1796353744.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=1kWstQUQivYaed7AShrhaw",
+    "link": "https://vnexpress.net/phu-nu-tu-35-tuoi-nen-kham-vo-sinh-sau-6-thang-chua-co-thai-5152195.html",
+    "published_at": "Fri, 04 Dec 2026 12:00:00 +0700",
+    "createAt": "2026-12-04T05:00:00.000Z",
+    "thumbnail_blurhash": "LRHCWSImICNZ}?VtITaeyAWTj^oz"
+  },
+  {
+    "id": "https://vnexpress.net/cac-benh-xuong-khop-khien-tre-hay-vap-nga-chay-cham-5152330.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Các bệnh xương khớp khiến trẻ hay vấp ngã, chạy chậm",
+    "description": "Bàn chân bẹt, trật khớp háng, viêm khớp tự phát, còi xương và một số bệnh lý khác có thể khiến trẻ dễ vấp ngã, chạy chậm hơn bạn bè.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/04/bao-1796359527-4318-1796359878.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=0nY-vr4TCO2JGTnvHu_UNg",
+    "link": "https://vnexpress.net/cac-benh-xuong-khop-khien-tre-hay-vap-nga-chay-cham-5152330.html",
+    "published_at": "Fri, 04 Dec 2026 12:00:00 +0700",
+    "createAt": "2026-12-04T05:00:00.000Z",
+    "thumbnail_blurhash": "LcN11Mtmxv-p~p?cROIpITf,RjRj"
+  },
+  {
+    "id": "https://vnexpress.net/tiem-hoat-chat-chua-seo-loi-5152199.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Tiêm hoạt chất chữa sẹo lồi",
+    "description": "Bà Hường, 62 tuổi, có sẹo gồ lớn ở hai bên dái tai gây ngứa, tiêm hoạt chất triamcinolone giúp sẹo thu nhỏ và giảm ngứa.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/04/anh-1796350342-8429-1796350721.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=N4AtoMRGY_N6d1eD5PRduw",
+    "link": "https://vnexpress.net/tiem-hoat-chat-chua-seo-loi-5152199.html",
+    "published_at": "Fri, 04 Dec 2026 12:00:00 +0700",
+    "createAt": "2026-12-04T05:00:00.000Z",
+    "thumbnail_blurhash": "LaMkFo%M^*OG~UxCozWCFfRkv|aK"
   }
 ]
