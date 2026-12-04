@@ -856,5 +856,31 @@
     "published_at": "Fri, 04 Dec 2026 09:24:23 +0700",
     "createAt": "2026-12-04T02:24:23.000Z",
     "thumbnail_blurhash": "LdM@fq%gjbxu_4j[WCof_NV@WBay"
+  },
+  {
+    "id": "https://vnexpress.net/5-mau-xe-lynk-co-lai-thu-tai-trien-lam-vnms-cuoi-tuan-5152208.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "5 mẫu xe Lynk &amp; Co lái thử tại triển lãm VnMS cuối tuần",
+    "description": "Lynk &amp; Co chuẩn bị 5 mẫu xe đa dạng hệ truyền động, từ SUV đô thị đến flagship cao cấp Lynk &amp; Co 900, phục vụ khách đến triển lãm Vietnam Mobility Show 2026, ngày 5-6/12.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/04/1-1796350835-3244-1796351026.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Cln5ZULMDOiVQMbXZUv_BA",
+    "link": "https://vnexpress.net/5-mau-xe-lynk-co-lai-thu-tai-trien-lam-vnms-cuoi-tuan-5152208.html",
+    "published_at": "Fri, 04 Dec 2026 09:30:00 +0700",
+    "createAt": "2026-12-04T02:30:00.000Z",
+    "thumbnail_blurhash": "LQFZ1*IU9FRj~qt89FM{-;tRxuRj"
+  },
+  {
+    "id": "https://vnexpress.net/3-chiec-xe-may-dien-cho-tang-khach-may-man-tai-vietnam-mobility-show-2026-5151902.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "3 chiếc xe máy điện chờ tặng khách may mắn tại Vietnam Mobility Show 2026",
+    "description": "Khách tham dự triển lãm VnMS 2026 có cơ hội trúng xe máy điện Move hoặc Dat Bike khi tham dự chương trình bốc thăm may mắn.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/03/DatBike1-1796299439-6822-1796299603.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=QkpeUbMmBHP0fzI-9tttMg",
+    "link": "https://vnexpress.net/3-chiec-xe-may-dien-cho-tang-khach-may-man-tai-vietnam-mobility-show-2026-5151902.html",
+    "published_at": "Fri, 04 Dec 2026 10:28:23 +0700",
+    "createAt": "2026-12-04T03:28:23.000Z",
+    "thumbnail_blurhash": "L8EVc@_2?Hxu00WBt7^+~U4.9G0L"
   }
 ]
