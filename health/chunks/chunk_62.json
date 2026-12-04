@@ -271,5 +271,44 @@
     "published_at": "Fri, 04 Dec 2026 07:00:00 +0700",
     "createAt": "2026-12-04T00:00:00.000Z",
     "thumbnail_blurhash": "L9K]u@000@}8PBaecFs.#6t,rqSh"
+  },
+  {
+    "id": "https://vnexpress.net/tuong-dau-khop-hoa-ung-thu-tuyen-tien-liet-di-can-5152140.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Tưởng đau khớp hóa ung thư tuyến tiền liệt di căn",
+    "description": "Ông Tráng, 70 tuổi, đau khớp háng và đầu gối, tưởng thoái hóa khớp tái phát song bác sĩ chẩn đoán ung thư tuyến tiền liệt di căn xương.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/04/tienliet-1796345768-2536-1796345822.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=D5ziG6YuF8EAbg1avjrr3A",
+    "link": "https://vnexpress.net/tuong-dau-khop-hoa-ung-thu-tuyen-tien-liet-di-can-5152140.html",
+    "published_at": "Fri, 04 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-04T01:00:00.000Z",
+    "thumbnail_blurhash": "LCLqFY-=.T4o00-qvy4mx@4m4oDi"
+  },
+  {
+    "id": "https://vnexpress.net/het-chong-mat-sau-tap-phuc-hoi-chuc-nang-tien-dinh-5152026.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Hết chóng mặt sau tập phục hồi chức năng tiền đình",
+    "description": "Bà Lựu, 54 tuổi, chóng mặt do rối loạn tiền đình, được tái định vị sỏi tai bằng hệ thống tập phục hồi chức năng tiền đình TRV, giảm triệu chứng.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/03/2-1796289823-2565-1796289935.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=H2bXKJiBQpLpQUTMAGdZyw",
+    "link": "https://vnexpress.net/het-chong-mat-sau-tap-phuc-hoi-chuc-nang-tien-dinh-5152026.html",
+    "published_at": "Fri, 04 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-04T01:00:00.000Z",
+    "thumbnail_blurhash": "LeLN#|n#.8tk~qs:t7M{x[%gRPRP"
+  },
+  {
+    "id": "https://vnexpress.net/vien-soi-to-bang-qua-trung-ga-trong-mat-cu-ba-104-tuoi-5152022.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Viên sỏi to bằng quả trứng gà trong mật cụ bà 104 tuổi",
+    "description": "Cụ Hà, 104 tuổi, đau bụng âm ỉ, bác sĩ phát hiện sỏi mật gần 5 cm, to bằng quả trứng, gây hoại tử túi mật.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/04/1-1796346188-2392-1796346298.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=4_JScTyuoaA8DEMrNRLuEg",
+    "link": "https://vnexpress.net/vien-soi-to-bang-qua-trung-ga-trong-mat-cu-ba-104-tuoi-5152022.html",
+    "published_at": "Fri, 04 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-04T01:00:00.000Z",
+    "thumbnail_blurhash": "LoIs30xuxuof~mt7oKWYxTflj]fO"
   }
 ]

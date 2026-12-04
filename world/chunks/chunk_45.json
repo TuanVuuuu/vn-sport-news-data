@@ -284,5 +284,44 @@
     "published_at": "Fri, 04 Dec 2026 06:37:42 +0700",
     "createAt": "2026-12-03T23:37:42.000Z",
     "thumbnail_blurhash": "L78|R^^*0L01~A^jE30gOYt6s9Rj"
+  },
+  {
+    "id": "https://vnexpress.net/ong-kim-jong-un-len-tau-ve-trieu-tien-sau-chuyen-tham-trung-quoc-5152133.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Ông Kim Jong-un lên tàu về Triều Tiên sau chuyến thăm Trung Quốc",
+    "description": "Lãnh đạo Triều Tiên Kim Jong-un về nước bằng đoàn tàu bọc thép sau chuyến thăm \"mang tính lịch sử\" tới Trung Quốc.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/04/2-1796341900-6511-1796341909.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=9pso9zHerJk-PE7nq3Wwbw",
+    "link": "https://vnexpress.net/ong-kim-jong-un-len-tau-ve-trieu-tien-sau-chuyen-tham-trung-quoc-5152133.html",
+    "published_at": "Fri, 04 Dec 2026 07:13:48 +0700",
+    "createAt": "2026-12-04T00:13:48.000Z",
+    "thumbnail_blurhash": "LdFh;krra}t7?^NFs.WC_NR*Rks:"
+  },
+  {
+    "id": "https://vnexpress.net/ong-trump-tiep-tuc-chi-trich-na-uy-vi-giai-nobel-hoa-binh-5152138.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Ông Trump tiếp tục chỉ trích Na Uy vì giải Nobel Hòa bình",
+    "description": "Ông Trump cho rằng đảng cầm quyền Na Uy không tái bổ nhiệm Chủ tịch Ủy ban Nobel Hòa bình cho thấy giải thưởng \"bị chính trị chi phối\".",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/04/afp-v1-highres-presidenttrumps-3401-4905-1796342749.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ZgW6KtXDQP1mPtYpkT69aA",
+    "link": "https://vnexpress.net/ong-trump-tiep-tuc-chi-trich-na-uy-vi-giai-nobel-hoa-binh-5152138.html",
+    "published_at": "Fri, 04 Dec 2026 07:42:26 +0700",
+    "createAt": "2026-12-04T00:42:26.000Z",
+    "thumbnail_blurhash": "L79s}2~Q00^*=U?Z%%ROtkjXr=%M"
+  },
+  {
+    "id": "https://vnexpress.net/jesen-huang-lan-dau-cong-khai-thua-nhan-quan-he-voi-alice-huang-5152144.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Jesen Huang lần đầu công khai thừa nhận quan hệ với Alice Huang",
+    "description": "CEO Nvidia công khai xác nhận quan hệ tình ái với Alice Huang khi điều trần tại Thượng viện Mỹ, khẳng định không cung cấp thông tin nhạy cảm nào.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/04/20261115t112740z141698297rc213-1170-8570-1796344387.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=vTlOgi-ns9sxA9jCfc7gqA",
+    "link": "https://vnexpress.net/jesen-huang-lan-dau-cong-khai-thua-nhan-quan-he-voi-alice-huang-5152144.html",
+    "published_at": "Fri, 04 Dec 2026 07:59:53 +0700",
+    "createAt": "2026-12-04T00:59:53.000Z",
+    "thumbnail_blurhash": "LT5FS5ohW9kEp3WBf6kDo*fkflfl"
   }
 ]
