@@ -401,5 +401,44 @@
     "published_at": "Fri, 04 Dec 2026 09:50:40 +0700",
     "createAt": "2026-12-04T02:50:40.000Z",
     "thumbnail_blurhash": "L5G9sO~e00L7t}prRpPApN^B?HOk"
+  },
+  {
+    "id": "https://vnexpress.net/vi-sao-an-nhanh-de-day-bung-kho-tieu-5152218.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Vì sao ăn nhanh dễ đầy bụng, khó tiêu?",
+    "description": "Ăn nhanh khiến bạn nuốt nhiều khí và nạp lượng thức ăn lớn trong thời gian ngắn, dễ gây đầy hơi, nặng bụng.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/04/514059292-n-1796351949-3593-1796351982.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=c4RKUXO0DsEXhLpM55r3Iw",
+    "link": "https://vnexpress.net/vi-sao-an-nhanh-de-day-bung-kho-tieu-5152218.html",
+    "published_at": "Fri, 04 Dec 2026 11:00:00 +0700",
+    "createAt": "2026-12-04T04:00:00.000Z",
+    "thumbnail_blurhash": "LKG*[.%f.Axav|%LNaozXT%2aKX7"
+  },
+  {
+    "id": "https://vnexpress.net/o-ap-xe-mu-o-ben-be-gai-hai-thang-tuoi-5152147.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Ổ áp xe mủ ở bẹn bé gái hai tháng tuổi",
+    "description": "Bé Linh, hai tháng tuổi, sưng viêm vùng bẹn kéo dài do ổ áp xe chứa mủ dưới da.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/04/image001-1796343676-9818-1796343709.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=xWu6Wo15jEaUr9xajJuFmw",
+    "link": "https://vnexpress.net/o-ap-xe-mu-o-ben-be-gai-hai-thang-tuoi-5152147.html",
+    "published_at": "Fri, 04 Dec 2026 11:00:00 +0700",
+    "createAt": "2026-12-04T04:00:00.000Z",
+    "thumbnail_blurhash": "L9HDBq%j0UAL00VV.7%M~04UETyF"
+  },
+  {
+    "id": "https://vnexpress.net/thai-nhi-co-4-khoi-u-trong-tim-chao-doi-an-toan-5152023.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Thai nhi có 4 khối u trong tim chào đời an toàn",
+    "description": "Chị Minh, 30 tuổi, mang thai 32 tuần siêu âm phát hiện tim thai nhi có 4 khối u, bác sĩ theo dõi đến khi bé chào đời an toàn.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/03/image005-1796289403-5642-1796289640.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=fSx5T29S6aqIxayvMzTsow",
+    "link": "https://vnexpress.net/thai-nhi-co-4-khoi-u-trong-tim-chao-doi-an-toan-5152023.html",
+    "published_at": "Fri, 04 Dec 2026 11:00:00 +0700",
+    "createAt": "2026-12-04T04:00:00.000Z",
+    "thumbnail_blurhash": "LKH3UUM{9G~U=;nx-koN-KNKN0%0"
   }
 ]
