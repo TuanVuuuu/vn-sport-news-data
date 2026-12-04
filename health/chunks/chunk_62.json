@@ -583,5 +583,44 @@
     "published_at": "Fri, 04 Dec 2026 15:00:00 +0700",
     "createAt": "2026-12-04T08:00:00.000Z",
     "thumbnail_blurhash": "LlM%4h~W56$%?utRRjxtWUV@WBxu"
+  },
+  {
+    "id": "https://vnexpress.net/5-dau-hieu-canh-bao-mat-bat-dau-lao-thi-5152395.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "5 dấu hiệu cảnh báo mắt bắt đầu lão thị",
+    "description": "Thường xuyên đưa điện thoại ra xa, khó đọc chữ nhỏ, mỏi mắt hoặc đau đầu khi nhìn gần có thể là dấu hiệu lão thị, hay gặp sau tuổi 40.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/04/xem-dien-thoai3-1796368767-8442-1796368914.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=0f75-sCsvIB0ppH-7DP5zA",
+    "link": "https://vnexpress.net/5-dau-hieu-canh-bao-mat-bat-dau-lao-thi-5152395.html",
+    "published_at": "Fri, 04 Dec 2026 16:00:00 +0700",
+    "createAt": "2026-12-04T09:00:00.000Z",
+    "thumbnail_blurhash": "LRLD[J?c?vIB_M%fRQRjt6D%WE%M"
+  },
+  {
+    "id": "https://vnexpress.net/vi-sao-co-the-luon-them-an-du-khong-doi-5152285.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Vì sao cơ thể luôn thèm ăn dù không đói?",
+    "description": "Cảm giác thèm ăn dù vẫn no có thể liên quan đến thay đổi hormone điều hòa đói - no, căng thẳng, thiếu ngủ hoặc thường xuyên nghĩ đến thức ăn.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/04/sua-t-a-n-jpeg-1796356136-2369-1796356172.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=X1SSZ7qwa7u3UblU0qZw9g",
+    "link": "https://vnexpress.net/vi-sao-co-the-luon-them-an-du-khong-doi-5152285.html",
+    "published_at": "Fri, 04 Dec 2026 16:00:00 +0700",
+    "createAt": "2026-12-04T09:00:00.000Z",
+    "thumbnail_blurhash": "LNKw%w~VlB%O?bx_xu^jJCMcR4XT"
+  },
+  {
+    "id": "https://vnexpress.net/5-nhom-thuc-pham-thuc-vat-tot-cho-tim-nen-an-thuong-xuyen-5152160.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "5 nhóm thực phẩm thực vật tốt cho tim nên ăn thường xuyên",
+    "description": "Rau lá xanh đậm, các loại củ và đậu cung cấp chất xơ, vitamin cùng chất chống oxy hóa có lợi cho sức khỏe tim mạch.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/04/rau-ca-i-1796347105-1441-1796347335.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=4Xu7ZZUYBW48CfQl7sNU3A",
+    "link": "https://vnexpress.net/5-nhom-thuc-pham-thuc-vat-tot-cho-tim-nen-an-thuong-xuyen-5152160.html",
+    "published_at": "Fri, 04 Dec 2026 16:30:00 +0700",
+    "createAt": "2026-12-04T09:30:00.000Z",
+    "thumbnail_blurhash": "LIBXGB8|Quoy.hM|R9oeDk%LM|s:"
   }
 ]
