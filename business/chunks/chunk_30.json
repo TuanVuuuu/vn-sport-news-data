@@ -635,5 +635,31 @@
     "published_at": "Fri, 04 Dec 2026 07:44:05 +0700",
     "createAt": "2026-12-04T00:44:05.000Z",
     "thumbnail_blurhash": "L7D8]tz-K8Rj}l-Q?ENF9b%2E2o}"
+  },
+  {
+    "id": "https://vnexpress.net/moi-luong-vang-tang-1-5-trieu-dong-5152256.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Mỗi lượng vàng tăng 1,5 triệu đồng",
+    "description": "Giá bán vàng miếng lên 137,5 triệu đồng theo đà đi lên của thế giới, còn nhẫn trơn chênh lệch vài triệu mỗi lượng giữa các thương hiệu.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/04/wm1-wm1-233a0880-1796354609-7403-1796354819.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=rCliKViBRKEyV2gTz3p4Qg",
+    "link": "https://vnexpress.net/moi-luong-vang-tang-1-5-trieu-dong-5152256.html",
+    "published_at": "Fri, 04 Dec 2026 12:15:09 +0700",
+    "createAt": "2026-12-04T05:15:09.000Z",
+    "thumbnail_blurhash": "LYIO2#.TR=%0%%.8%KRk-;S$M{f6"
+  },
+  {
+    "id": "https://vnexpress.net/ghe-ceo-nvidia-cua-jensen-huang-co-nguy-co-lai-lung-lay-5152280.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Ghế CEO Nvidia của Jensen Huang có nguy cơ lại lung lay",
+    "description": "Các nghị sĩ Mỹ kêu gọi Jensen Huang từ chức và chỉ trích việc Nvidia không có người kế nhiệm, khiến ghế CEO của ông một lần nữa lung lay.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/04/Screenshot20261110083913-17963-7534-3588-1796361390.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=EY_hgVylXQQBHbNhI5EsYw",
+    "link": "https://vnexpress.net/ghe-ceo-nvidia-cua-jensen-huang-co-nguy-co-lai-lung-lay-5152280.html",
+    "published_at": "Fri, 04 Dec 2026 12:47:31 +0700",
+    "createAt": "2026-12-04T05:47:31.000Z",
+    "thumbnail_blurhash": "LQF=R5%MT0D%~W?cIURjKjxvRPWA"
   }
 ]
