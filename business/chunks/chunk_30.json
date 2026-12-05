@@ -856,5 +856,44 @@
     "published_at": "Sat, 05 Dec 2026 06:00:00 +0700",
     "createAt": "2026-12-04T23:00:00.000Z",
     "thumbnail_blurhash": "LoEWUXkDWVt7%%kCadofgjj[adWB"
+  },
+  {
+    "id": "https://vnexpress.net/gia-vang-the-gioi-tiep-tuc-tang-len-sat-3-800-usd-5152592.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Giá vàng thế giới tiếp tục tăng, lên sát 3.800 USD",
+    "description": "Giá vàng tăng phiên thứ 3 liên tiếp, khi báo cáo việc làm Mỹ yếu đi và tiền số toàn cầu vẫn bị bán tháo.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/05/goldbarsreuters-1796429976-3378-1796429986.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=mInnOtoe59mwG2IvQZS6vg",
+    "link": "https://vnexpress.net/gia-vang-the-gioi-tiep-tuc-tang-len-sat-3-800-usd-5152592.html",
+    "published_at": "Sat, 05 Dec 2026 07:27:05 +0700",
+    "createAt": "2026-12-05T00:27:05.000Z",
+    "thumbnail_blurhash": "LADuC$~90hRkIoaxt5s-07EOxYbH"
+  },
+  {
+    "id": "https://vnexpress.net/sony-viet-nam-nganh-dien-tu-tieu-dung-co-du-dia-dai-han-5128012.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Sony Việt Nam: 'Ngành điện tử tiêu dùng có dư địa dài hạn'",
+    "description": "GDP, thu nhập tăng nhanh, nhu cầu giải trí, sáng tạo của người trẻ tạo dư địa cho điện tử tiêu dùng, nhất là nhóm cao cấp, theo Tổng giám đốc Sony Electronics Việt Nam.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/04/2aoborguvyk1vpiaou9nltqwz8vojf-9595-6345-1796374943.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=f-Lw1E8y4U0DVihypHvnBA",
+    "link": "https://vnexpress.net/sony-viet-nam-nganh-dien-tu-tieu-dung-co-du-dia-dai-han-5128012.html",
+    "published_at": "Sat, 05 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-05T01:00:00.000Z",
+    "thumbnail_blurhash": "LVNAn=DjD%?b~V%Mt8azxujrxvRj"
+  },
+  {
+    "id": "https://vnexpress.net/jensen-huang-mat-10-ty-usd-sau-phien-dieu-tran-5152601.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Jensen Huang mất 10 tỷ USD sau phiên điều trần",
+    "description": "Tài sản của CEO Nvidia giảm 10 tỷ USD chỉ trong một phiên, do cổ phiếu hãng chip lao dốc sau phiên điều trần của Huang.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/05/ap26337552927634-1796432390-9255-1796432429.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=hihmvtuP32Dt9r8NoG1Zdg",
+    "link": "https://vnexpress.net/jensen-huang-mat-10-ty-usd-sau-phien-dieu-tran-5152601.html",
+    "published_at": "Sat, 05 Dec 2026 08:05:43 +0700",
+    "createAt": "2026-12-05T01:05:43.000Z",
+    "thumbnail_blurhash": "L697Cd$%00%h}j%3AxM_M{NGR-of"
   }
 ]
