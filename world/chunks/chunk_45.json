@@ -687,5 +687,31 @@
     "published_at": "Sat, 05 Dec 2026 05:00:00 +0700",
     "createAt": "2026-12-04T22:00:00.000Z",
     "thumbnail_blurhash": "LiE{^AWAtQs;~qayf9t7?bkBofof"
+  },
+  {
+    "id": "https://vnexpress.net/jensen-huang-sap-dieu-tran-truoc-uy-ban-tinh-bao-ha-vien-my-5152581.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Jensen Huang sắp điều trần trước Ủy ban Tình báo Hạ viện Mỹ",
+    "description": "Jensen Huang dự kiến điều trần kín trước Ủy ban Tình báo Hạ viện Mỹ vào ngày 10/12, với chủ đề chính là an ninh quốc gia.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/05/ap26337676279571-1796427648-8043-1796428026.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Q25OH5qYFU_GKDBNfcOnxw",
+    "link": "https://vnexpress.net/jensen-huang-sap-dieu-tran-truoc-uy-ban-tinh-bao-ha-vien-my-5152581.html",
+    "published_at": "Sat, 05 Dec 2026 06:59:50 +0700",
+    "createAt": "2026-12-04T23:59:50.000Z",
+    "thumbnail_blurhash": "L38M]hofDhAI~U%10M^jbvt7E2f4"
+  },
+  {
+    "id": "https://vnexpress.net/tiem-kich-f-16-my-roi-o-hormuz-co-kha-nang-bi-iran-ban-ha-5152586.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Tiêm kích F-16 Mỹ rơi ở Hormuz, có khả năng bị Iran bắn hạ",
+    "description": "Tiêm kích F-16 Mỹ rơi xuống eo biển Hormuz khi làm nhiệm vụ tuần tra mà chưa rõ nguyên nhân, phi công được giải cứu thành công.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/05/1-jpeg-1796429445-6024-1796429565.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=s6sLB7BS6oRocZI2BOLEcg",
+    "link": "https://vnexpress.net/tiem-kich-f-16-my-roi-o-hormuz-co-kha-nang-bi-iran-ban-ha-5152586.html",
+    "published_at": "Sat, 05 Dec 2026 07:33:03 +0700",
+    "createAt": "2026-12-05T00:33:03.000Z",
+    "thumbnail_blurhash": "LEHo%txv_Nx]?w%MIoae%hWVDiWB"
   }
 ]
