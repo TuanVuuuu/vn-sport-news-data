@@ -297,5 +297,31 @@
     "published_at": "Sat, 05 Dec 2026 21:57:13 +0700",
     "createAt": "2026-12-05T14:57:13.000Z",
     "thumbnail_blurhash": "LqDT;#ObtQOHcIR:ngSjRPobjDjZ"
+  },
+  {
+    "id": "https://vnexpress.net/hoc-sinh-vung-cao-lam-dong-co-thu-vien-200-m2-5152755.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Học sinh vùng cao Lâm Đồng có thư viện 200 m2",
+    "description": "Thay cho góc đọc sách chật hẹp rộng hơn 20 m2 ngăn đôi cùng phòng tin học, hơn 500 học sinh Trường Tiểu học Rô Men, xã Đam Rông 2 vừa tiếp nhận thư viện mới rộng 200 m2 tích hợp học liệu số.",
+    "thumbnail_url": "https://vcdn1-giadinh.vnecdn.net/2026/12/05/2kt-1796462169-8912-1796462181.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=FeL9Zcx7ykaCOmgdAM_D5w",
+    "link": "https://vnexpress.net/hoc-sinh-vung-cao-lam-dong-co-thu-vien-200-m2-5152755.html",
+    "published_at": "Sat, 05 Dec 2026 23:58:04 +0700",
+    "createAt": "2026-12-05T16:58:04.000Z",
+    "thumbnail_blurhash": "LjKnVdtQbvVrXoRnf9bd?^t6t6R$"
+  },
+  {
+    "id": "https://vnexpress.net/liet-si-tro-ve-sau-34-nam-bao-tu-5152307.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "'Liệt sĩ' trở về sau 34 năm báo tử",
+    "description": "34 năm sau ngày được xác định hy sinh ở chiến trường Campuchia, ông Phan Hữu Thao bất ngờ trở về quê, nơi gia đình đã lập bàn thờ lo hương khói.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/04/ong-phan-huu-thao-1796397097-8572-1796399513.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=cVgf7AN81j9z_pioOtkwaA",
+    "link": "https://vnexpress.net/liet-si-tro-ve-sau-34-nam-bao-tu-5152307.html",
+    "published_at": "Sun, 06 Dec 2026 00:00:00 +0700",
+    "createAt": "2026-12-05T17:00:00.000Z",
+    "thumbnail_blurhash": "LNEy3k9d9YR*~TR.IVjY9uoexbae"
   }
 ]
