@@ -1,3 +1,30 @@
 {
-  "featured": []
+  "featured": [
+    {
+      "id": "https://vnexpress.net/giai-ma-phong-cach-moi-cua-ong-jensen-huang-5152499.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Giải mã phong cách mới của ông Jensen Huang",
+      "description": "Việc ông Jensen Huang - CEO Nvidia - chọn mặc áo vải mềm thay cho áo da biểu tượng được cho là thể hiện tinh thần cầu thị, hòa nhập.",
+      "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/04/afp20261201d96q92cv1highresjen-4335-1156-1796382144.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Z5-l0oW59C_rZEQi4HpE2Q",
+      "link": "https://vnexpress.net/giai-ma-phong-cach-moi-cua-ong-jensen-huang-5152499.html",
+      "published_at": "Sat, 05 Dec 2026 00:00:36 +0700",
+      "createAt": "2026-12-04T17:00:36.000Z",
+      "thumbnail_blurhash": "LrHV3dWYtRbI~Wt8WVofxXaxV@Rj"
+    },
+    {
+      "id": "https://vnexpress.net/theo-lo-trinh-ban-nghi-huu-vao-nam-nao-5152675.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Theo lộ trình, bạn nghỉ hưu vào năm nào?",
+      "description": "Tuổi nghỉ hưu tăng dần đến năm 2028 với nam và 2035 với nữ, cách tính này giúp bạn xác định thòi gian nghỉ hưu.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/05/thumbnailngang5-1796442891-9507-1796443143.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=iI9NR4-YY5-0pnIj-ocChg",
+      "link": "https://vnexpress.net/theo-lo-trinh-ban-nghi-huu-vao-nam-nao-5152675.html",
+      "published_at": "Sat, 05 Dec 2026 11:08:14 +0700",
+      "createAt": "2026-12-05T04:08:14.000Z",
+      "thumbnail_blurhash": "L#MHAHt7xtt7~qofj[oMD%a|Rjaf"
+    }
+  ]
 }
