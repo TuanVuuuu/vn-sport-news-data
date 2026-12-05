@@ -1220,5 +1220,31 @@
     "published_at": "Sat, 05 Dec 2026 17:00:00 +0700",
     "createAt": "2026-12-05T10:00:00.000Z",
     "thumbnail_blurhash": "LiE54Co#Okkl.Aj_R.bco,kqr@nl"
+  },
+  {
+    "id": "https://vnexpress.net/khan-gia-mac-ao-co-do-sao-vang-di-xem-concert-loi-the-non-song-5152792.html",
+    "category_id": "entertainment",
+    "category_name": "Giải trí",
+    "source": "VnExpress",
+    "title": "Khán giả mặc áo cờ đỏ sao vàng đi xem concert 'Lời thề non sông'",
+    "description": "Hàng nghìn người mặc áo cờ đỏ sao vàng, mang quốc kỳ đến sân Mỹ Đình chuẩn bị thưởng thức chương trình nghệ thuật \"Lời thề non sông\", tối 5/12.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/05/wm1-non-song-1796475350.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=y9nBUTZSoP7grqp3VqJodA",
+    "link": "https://vnexpress.net/khan-gia-mac-ao-co-do-sao-vang-di-xem-concert-loi-the-non-song-5152792.html",
+    "published_at": "Sat, 05 Dec 2026 19:14:38 +0700",
+    "createAt": "2026-12-05T12:14:38.000Z",
+    "thumbnail_blurhash": "LhLyTRw^b^xZ.lV@oekCuOX8xaxt"
+  },
+  {
+    "id": "https://vnexpress.net/gioi-tre-dien-co-phuc-dieu-hanh-5152778.html",
+    "category_id": "entertainment",
+    "category_name": "Giải trí",
+    "source": "VnExpress",
+    "title": "Giới trẻ diện cổ phục diễu hành",
+    "description": "Nhiều bạn trẻ mặc cổ phục phỏng dựng từ các triều Lý, Trần, Lê, Nguyễn diễu hành qua đình An Khánh, các cao ốc, công viên khu đô thị Thủ Thiêm.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/05/233A6467-1796465494.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=7VZx3Oc5EPeocCEwrOXJZA",
+    "link": "https://vnexpress.net/gioi-tre-dien-co-phuc-dieu-hanh-5152778.html",
+    "published_at": "Sat, 05 Dec 2026 20:21:49 +0700",
+    "createAt": "2026-12-05T13:21:49.000Z",
+    "thumbnail_blurhash": "LuJ@zjrrxFsm_NkWbGkB?vW=bHWV"
   }
 ]
