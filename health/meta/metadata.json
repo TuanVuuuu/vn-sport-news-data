@@ -1,5 +1,5 @@
 {
-  "total_articles": 6168,
+  "total_articles": 6172,
   "files": [
     "chunk_1.json",
     "chunk_2.json",
@@ -71,7 +71,7 @@
     "copyright": "",
     "logo_url": "https://s.vnecdn.net/vnexpress/i/v20/logos/vne_logo_rss.png",
     "link": "https://vnexpress.net/rss/suc-khoe.rss",
-    "last_updated": "Sat, 05 Dec 2026 08:21:19 +0700"
+    "last_updated": "Sat, 05 Dec 2026 10:51:19 +0700"
   },
-  "last_updated": "2026-12-05T03:51:19.704Z"
+  "last_updated": "2026-12-05T04:01:50.910Z"
 }

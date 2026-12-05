@@ -882,5 +882,57 @@
     "published_at": "Sat, 05 Dec 2026 08:49:44 +0700",
     "createAt": "2026-12-05T01:49:44.000Z",
     "thumbnail_blurhash": "LhF$w}My.TpKx^tmtSt8tSaykDjE"
+  },
+  {
+    "id": "https://vnexpress.net/bac-si-chi-cach-bao-ve-xuong-khop-cho-phu-nu-man-kinh-5152610.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Bác sĩ chỉ cách bảo vệ xương khớp cho phụ nữ mãn kinh",
+    "description": "Bổ sung đủ canxi, vitamin D, protein, hạn chế đồ uống chứa caffeine và rượu bia giúp phụ nữ trung niên duy trì xương khớp chắc khỏe.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/05/vu-ng-den-1796432066-2239-1796432116.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=DndZ-H1XI2iFLb5A3FnTfw",
+    "link": "https://vnexpress.net/bac-si-chi-cach-bao-ve-xuong-khop-cho-phu-nu-man-kinh-5152610.html",
+    "published_at": "Sat, 05 Dec 2026 10:00:00 +0700",
+    "createAt": "2026-12-05T03:00:00.000Z",
+    "thumbnail_blurhash": "LHHBxc_3r=?H~qt8V@xa$*xbD%IU"
+  },
+  {
+    "id": "https://vnexpress.net/loi-khuan-ho-tro-dieu-tri-nhiem-hp-nhu-the-nao-5152602.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Lợi khuẩn hỗ trợ điều trị nhiễm HP như thế nào",
+    "description": "Tăng cường lợi khuẩn góp phần hạn chế hoạt động của vi khuẩn HP, tăng cường sức khỏe hệ tiêu hóa và hỗ trợ dung nạp thuốc tốt hơn.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/05/1793757787537a005412eeaefb685a-6942-5125-1796430901.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=5NFSZsmgk3jUSrhxfus73A",
+    "link": "https://vnexpress.net/loi-khuan-ho-tro-dieu-tri-nhiem-hp-nhu-the-nao-5152602.html",
+    "published_at": "Sat, 05 Dec 2026 10:00:00 +0700",
+    "createAt": "2026-12-05T03:00:00.000Z",
+    "thumbnail_blurhash": "LfL:.cDhRjof_4V@M_xv%NRPtRtR"
+  },
+  {
+    "id": "https://vnexpress.net/nhung-duong-chat-co-the-de-thieu-hut-5151474.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Những dưỡng chất cơ thể dễ thiếu hụt",
+    "description": "Chế độ ăn kém đa dạng hoặc khả năng hấp thu suy giảm có thể khiến cơ thể thiếu hụt dưỡng chất như sắt, canxi và vitamin D.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/02/sua-chua2-1796196103-7072-1796196114.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=2sjW1f4ctYtjWC_gkKCDCQ",
+    "link": "https://vnexpress.net/nhung-duong-chat-co-the-de-thieu-hut-5151474.html",
+    "published_at": "Sat, 05 Dec 2026 10:04:00 +0700",
+    "createAt": "2026-12-05T03:04:00.000Z",
+    "thumbnail_blurhash": "LRN0kx_3Xo%M?^aeM{WB9Ht7ocjY"
+  },
+  {
+    "id": "https://vnexpress.net/ba-phu-nu-ngat-khoi-sau-vu-no-sap-nha-nghi-do-khi-gas-o-tp-hcm-5152649.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Ba phụ nữ ngạt khói sau vụ nổ sập nhà nghi do khí gas ở TP HCM",
+    "description": "3 phụ nữ 20-78 tuổi đang được điều trị, theo dõi tại khoa hồi sức Bệnh viện Nhân dân Gia Định sau khi bị ngạt khói trong vụ nổ rạng sáng 5/12.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/05/ho-i-su-c-1796439999-8068-1796440262.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=e6PQVJYx7jqKcI1tVW3lLw",
+    "link": "https://vnexpress.net/ba-phu-nu-ngat-khoi-sau-vu-no-sap-nha-nghi-do-khi-gas-o-tp-hcm-5152649.html",
+    "published_at": "Sat, 05 Dec 2026 10:30:49 +0700",
+    "createAt": "2026-12-05T03:30:49.000Z",
+    "thumbnail_blurhash": "LRNT|A4;?w?vo$D,kY%M?a%1VroI"
   }
 ]
