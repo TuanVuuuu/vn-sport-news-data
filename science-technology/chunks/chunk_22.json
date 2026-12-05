@@ -622,5 +622,31 @@
     "published_at": "Sat, 05 Dec 2026 22:29:12 +0700",
     "createAt": "2026-12-05T15:29:12.000Z",
     "thumbnail_blurhash": "LoKoG?r:_N?w?cxuWAR+o#ozoIRj"
+  },
+  {
+    "id": "https://vnexpress.net/linh-robot-tac-chien-cung-bay-soi-may-5152521.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Lính robot tác chiến cùng bầy sói máy",
+    "description": "Mẫu lính robot của công ty Norinco (Trung Quốc) có thể thay con người trong những nhiệm vụ nguy hiểm với khả năng di chuyển và phối hợp hành động cùng robot 4 chân.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/04/VNERobot-1796381386-8663-1796381439.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=t6yq438sZ_n-dV7Ow87IfA",
+    "link": "https://vnexpress.net/linh-robot-tac-chien-cung-bay-soi-may-5152521.html",
+    "published_at": "Sun, 06 Dec 2026 00:00:00 +0700",
+    "createAt": "2026-12-05T17:00:00.000Z",
+    "thumbnail_blurhash": "L5Bpz+M~M|VV-Pt8Rkng~BV{IVtR"
+  },
+  {
+    "id": "https://vnexpress.net/ai-thoi-tiet-giup-trung-tam-du-lieu-trung-quoc-giam-chi-phi-dien-5151605.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "AI thời tiết giúp trung tâm dữ liệu Trung Quốc giảm chi phí điện",
+    "description": "Mô hình AI Tianji có thể đưa ra dự báo chính xác biến năng lượng gió thành nguồn điện giá rẻ dồi dào cho các trung tâm dữ liệu.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/02/VNEAI-1796208477-6101-1796208581.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=cKlV81VQRnE01yjujyTTWQ",
+    "link": "https://vnexpress.net/ai-thoi-tiet-giup-trung-tam-du-lieu-trung-quoc-giam-chi-phi-dien-5151605.html",
+    "published_at": "Sun, 06 Dec 2026 00:00:00 +0700",
+    "createAt": "2026-12-05T17:00:00.000Z",
+    "thumbnail_blurhash": "LW9u87tRROj]T}bcembHIqWBoKbH"
   }
 ]
