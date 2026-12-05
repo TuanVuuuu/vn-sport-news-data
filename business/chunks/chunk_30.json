@@ -908,5 +908,31 @@
     "published_at": "Sat, 05 Dec 2026 09:00:00 +0700",
     "createAt": "2026-12-05T02:00:00.000Z",
     "thumbnail_blurhash": "LKIf@]Xm00}Y5SE257oe0z=d^jAD"
+  },
+  {
+    "id": "https://vnexpress.net/moi-luong-vang-mieng-tang-2-5-trieu-dong-5152645.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Mỗi lượng vàng miếng tăng 2,5 triệu đồng",
+    "description": "Các thương hiệu tăng giá bán vàng miếng thêm 2,5 triệu đồng, lên 138 triệu đồng một lượng, theo đà đi lên của giá thế giới.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/05/233A0921-7034-1796439224.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=7mJWJfZ6n1hgyMReZ7Ez2A",
+    "link": "https://vnexpress.net/moi-luong-vang-mieng-tang-2-5-trieu-dong-5152645.html",
+    "published_at": "Sat, 05 Dec 2026 10:01:40 +0700",
+    "createAt": "2026-12-05T03:01:40.000Z",
+    "thumbnail_blurhash": "LXI;t;x^.9%MjF%hadV??wx]tSoz"
+  },
+  {
+    "id": "https://vnexpress.net/bitcoin-mat-gan-70-gia-tri-tu-dinh-lich-su-5152634.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Bitcoin mất gần 70% giá trị từ đỉnh lịch sử",
+    "description": "Bitcoin có thời điểm xuống dưới 42.000 USD, mất khoảng 67% so với mức giá kỷ lục hồi tháng 10/2025, nhưng vẫn chưa sâu bằng chu kỳ downtrend 2021-2022.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/05/3xw5eml6i5m2pp5ozutv66yx64-179-1752-8793-1796437241.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=N8NqFNUJoEbI4fazZEjg2A",
+    "link": "https://vnexpress.net/bitcoin-mat-gan-70-gia-tri-tu-dinh-lich-su-5152634.html",
+    "published_at": "Sat, 05 Dec 2026 10:12:18 +0700",
+    "createAt": "2026-12-05T03:12:18.000Z",
+    "thumbnail_blurhash": "LTHUtW00~qxC_39Fo#xZROtSM{oe"
   }
 ]
