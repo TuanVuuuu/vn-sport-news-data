@@ -817,5 +817,70 @@
     "published_at": "Sat, 05 Dec 2026 08:00:00 +0700",
     "createAt": "2026-12-05T01:00:00.000Z",
     "thumbnail_blurhash": "LIL#C3Ixx_?d~WN3%NWFE0nfxtt2"
+  },
+  {
+    "id": "https://vnexpress.net/noi-dau-mat-nguoi-than-co-the-giong-mot-con-nhoi-mau-co-tim-5150827.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Nỗi đau mất người thân có thể giống một cơn nhồi máu cơ tim",
+    "description": "Cú sốc mất đi người gắn bó khiến não bộ kích hoạt quá mức hệ thần kinh giao cảm, giải phóng ồ ạt hormone căng thẳng dẫn đến cơn hoảng loạn với biểu hiện giống hệt bệnh tim.",
+    "thumbnail_url": "https://i1-suckhoe.vnecdn.net/2026/12/01/screenshot-at-1796090374-1986-1796090394.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Sw-RCgUtqjiWPRZOAZ2T6w",
+    "link": "https://vnexpress.net/noi-dau-mat-nguoi-than-co-the-giong-mot-con-nhoi-mau-co-tim-5150827.html",
+    "published_at": "Sat, 05 Dec 2026 00:06:00 +0700",
+    "createAt": "2026-12-04T17:06:00.000Z",
+    "thumbnail_blurhash": "LpI#iY9Fj@?H~qRjay%M?aofxua|"
+  },
+  {
+    "id": "https://vnexpress.net/luong-y-mach-cach-dung-chanh-va-mat-ong-lam-diu-ho-mat-hong-5150939.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Lương y mách cách dùng chanh và mật ong làm dịu ho, mát họng",
+    "description": "Lương y Bùi Đắc Sáng nói chanh và mật ong có thể pha trực tiếp thành thức uống hoặc ngâm dùng dần, giúp làm dịu cổ họng, giảm cảm giác ngứa rát, hỗ trợ cải thiện triệu chứng ho nhẹ.",
+    "thumbnail_url": "https://i1-suckhoe.vnecdn.net/2026/12/01/nuoc-chanh-mat-ong-phunutoday-4438-2915-1796099888.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1AAHgtPE_550cyewWti3mA",
+    "link": "https://vnexpress.net/luong-y-mach-cach-dung-chanh-va-mat-ong-lam-diu-ho-mat-hong-5150939.html",
+    "published_at": "Sat, 05 Dec 2026 06:00:00 +0700",
+    "createAt": "2026-12-04T23:00:00.000Z",
+    "thumbnail_blurhash": "LAHKzhVU0uH]p2Dir_-h01NgRLt+"
+  },
+  {
+    "id": "https://vnexpress.net/8-loai-trai-cay-tot-cho-tim-mach-5152599.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "8 loại trái cây tốt cho tim mạch",
+    "description": "Trái cây có múi, chuối, bơ và dưa hấu chứa nhiều dưỡng chất tốt cho hệ tim mạch, nên được tăng cường trong thực đơn hàng ngày.",
+    "thumbnail_url": "https://i1-suckhoe.vnecdn.net/2026/12/05/image001-1796430332-3007-1796430393.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=P6AYaINn8cnvHMOH7eTlcQ",
+    "link": "https://vnexpress.net/8-loai-trai-cay-tot-cho-tim-mach-5152599.html",
+    "published_at": "Sat, 05 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-05T01:00:00.000Z",
+    "thumbnail_blurhash": "LBL;1}-;_MIAD4.9_2VCab8wo~%O"
+  },
+  {
+    "id": "https://vnexpress.net/tai-sao-khong-the-nho-gi-sau-khi-say-ruou-5152598.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Tại sao không thể nhớ gì sau khi say rượu?",
+    "description": "Mỗi lần uống rượu say, sáng hôm sau tôi thường không nhớ những chuyện đã xảy ra tối hôm trước. Vì sao lại có hiện tượng này? (Trung Hoàng, Hà Nội)",
+    "thumbnail_url": "https://i1-suckhoe.vnecdn.net/2026/12/05/ruou-1796430279-8469-1796430380.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=4XzWFtD2IAL2CBchxEpFHw",
+    "link": "https://vnexpress.net/tai-sao-khong-the-nho-gi-sau-khi-say-ruou-5152598.html",
+    "published_at": "Sat, 05 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-05T01:00:00.000Z",
+    "thumbnail_blurhash": "L8Ga?-8w0316_3%L4:tR_N%LZ~IU"
+  },
+  {
+    "id": "https://vnexpress.net/nhat-do-roi-o-cong-vien-nguoi-dan-ong-bi-ran-can-roi-loan-dong-mau-5152558.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Nhặt đồ rơi ở công viên, người đàn ông bị rắn cắn rối loạn đông máu",
+    "description": "Người đàn ông 37 tuổi bị rắn cắn vào ngón tay khi nhặt đồ trong lùm cây ở công viên TP HCM, vết thương không chảy máu nhưng xét nghiệm phát hiện rối loạn đông máu.",
+    "thumbnail_url": "https://i1-suckhoe.vnecdn.net/2026/12/04/screenshotc4ae6244e4f30b6a01ad-5016-4832-1796394685.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=LiuIVjPDKd5w_v352vh75A",
+    "link": "https://vnexpress.net/nhat-do-roi-o-cong-vien-nguoi-dan-ong-bi-ran-can-roi-loan-dong-mau-5152558.html",
+    "published_at": "Sat, 05 Dec 2026 08:49:44 +0700",
+    "createAt": "2026-12-05T01:49:44.000Z",
+    "thumbnail_blurhash": "LhF$w}My.TpKx^tmtSt8tSaykDjE"
   }
 ]
