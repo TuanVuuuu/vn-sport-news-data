@@ -1064,5 +1064,44 @@
     "published_at": "Sun, 06 Dec 2026 15:58:30 +0700",
     "createAt": "2026-12-06T08:58:30.000Z",
     "thumbnail_blurhash": "L984lcSuNORNp2IRsrou?dW9t9NH"
+  },
+  {
+    "id": "https://vnexpress.net/co-nen-bat-day-co-phieu-da-giam-50-5152403.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Có nên bắt đáy cổ phiếu đã giảm 50%?",
+    "description": "Cổ phiếu giảm sâu là cơ hội, nhưng cũng có thể tiếp tục lao dốc nếu doanh nghiệp gặp vấn đề, vậy bạn cần kiểm tra điều gì trước khi xuống tiền?",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/04/wm1-wm1-233a7722-1796369007-3778-1796369124.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=sGNAPPiufNeSp9t0kd7hXg",
+    "link": "https://vnexpress.net/co-nen-bat-day-co-phieu-da-giam-50-5152403.html",
+    "published_at": "Mon, 07 Dec 2026 02:53:24 +0700",
+    "createAt": "2026-12-06T19:53:24.000Z",
+    "thumbnail_blurhash": "L8C~bw02L}?H0M~UD*Md?wxE4mo#"
+  },
+  {
+    "id": "https://vnexpress.net/chuyen-gia-nghieng-ve-kich-ban-gia-vang-di-len-tuan-nay-5152923.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Chuyên gia nghiêng về kịch bản giá vàng đi lên tuần này",
+    "description": "Một số chuyên gia nhận định vàng có dấu hiệu tạo đáy, song cũng có ý kiến cho rằng đà phục hồi vẫn mong manh trước cuộc họp của Fed.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/06/2026t135021z-rc2caja8cr8m-rtrm-6537-4303-1796530344.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=YLqCw7Q55HI0pCDwjDvSEg",
+    "link": "https://vnexpress.net/chuyen-gia-nghieng-ve-kich-ban-gia-vang-di-len-tuan-nay-5152923.html",
+    "published_at": "Mon, 07 Dec 2026 03:26:27 +0700",
+    "createAt": "2026-12-06T20:26:27.000Z",
+    "thumbnail_blurhash": "LOGRx9_NT2-q?b%L%MxvS+oMxt%N"
+  },
+  {
+    "id": "https://vnexpress.net/vi-sao-chung-khoan-chua-bung-no-du-lai-suat-tiet-kiem-dan-ha-nhiet-5153059.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Vì sao chứng khoán chưa bùng nổ dù lãi suất tiết kiệm dần hạ nhiệt?",
+    "description": "Lãi suất tiết kiệm đang hạ nhiệt nhưng tốc độ chậm và chưa đồng đều, khiến chứng khoán chỉ hưng phấn vài phiên rồi trở lại trạng thái ảm đạm.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/wm1-wm1-td5-1796576589-3003-1796576667.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=VIjKDSgjHQRr-bWzoHQUpg",
+    "link": "https://vnexpress.net/vi-sao-chung-khoan-chua-bung-no-du-lai-suat-tiet-kiem-dan-ha-nhiet-5153059.html",
+    "published_at": "Mon, 07 Dec 2026 04:00:00 +0700",
+    "createAt": "2026-12-06T21:00:00.000Z",
+    "thumbnail_blurhash": "LHC6J,0f$s9Hf?nN-fIpR7xVXSbJ"
   }
 ]
