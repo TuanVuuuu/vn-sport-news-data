@@ -167,5 +167,44 @@
     "published_at": "Sun, 06 Dec 2026 11:00:00 +0700",
     "createAt": "2026-12-06T04:00:00.000Z",
     "thumbnail_blurhash": "LCB3$-9IEl-:%%NIt7xVSeo|W=xb"
+  },
+  {
+    "id": "https://vnexpress.net/gan-nhiem-mo-anh-huong-den-mat-the-nao-5152841.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Gan nhiễm mỡ ảnh hưởng đến mắt thế nào",
+    "description": "Gan nhiễm mỡ không chỉ liên quan đến rối loạn chuyển hóa mà còn có thể đi kèm những bất thường ở mạch máu võng mạc, ảnh hưởng đến chức năng thị giác.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/05/minh-ho-a-gan-kho-e-ma-nh-va-g-2218-4647-1796484876.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=xrkdT4RiV_4zNDZfU44ILQ",
+    "link": "https://vnexpress.net/gan-nhiem-mo-anh-huong-den-mat-the-nao-5152841.html",
+    "published_at": "Sun, 06 Dec 2026 12:00:00 +0700",
+    "createAt": "2026-12-06T05:00:00.000Z",
+    "thumbnail_blurhash": "LbSEaTsEXVwa?Gs:o~tR*0t2o}WZ"
+  },
+  {
+    "id": "https://vnexpress.net/khi-nao-nen-tam-soat-ung-thu-phu-khoa-5152825.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Khi nào nên tầm soát ung thư phụ khoa?",
+    "description": "Tôi hay đau rát khi đi tiểu, kinh nguyệt không đều. Khi nào tôi cần tầm soát ung thư phụ khoa? (Ngọc Như, TP HCM)",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/05/bstan-1796482140-9701-1796482271.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=0kPtA9Z14ja0Cj2tbit2hA",
+    "link": "https://vnexpress.net/khi-nao-nen-tam-soat-ung-thu-phu-khoa-5152825.html",
+    "published_at": "Sun, 06 Dec 2026 12:00:00 +0700",
+    "createAt": "2026-12-06T05:00:00.000Z",
+    "thumbnail_blurhash": "LcFj8LtOkZxa~VogxqjXxjWnt9WC"
+  },
+  {
+    "id": "https://vnexpress.net/an-gi-de-lam-tang-con-boc-hoa-o-phu-nu-5152762.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Ăn gì dễ làm tăng cơn bốc hỏa ở phụ nữ?",
+    "description": "Món ăn cay, cà phê, trà đặc và rượu bia có thể khiến cảm giác nóng bừng, đổ mồ hôi ở phụ nữ tiền mãn kinh trở nên khó chịu hơn.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/05/ca-phe-u-la-nh-thuy-ha-nh-1796-4971-4261-1796464175.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=51JNx0XUO8bHTOkq_zO0ug",
+    "link": "https://vnexpress.net/an-gi-de-lam-tang-con-boc-hoa-o-phu-nu-5152762.html",
+    "published_at": "Sun, 06 Dec 2026 12:00:00 +0700",
+    "createAt": "2026-12-06T05:00:00.000Z",
+    "thumbnail_blurhash": "LPI3~=OBa^rX~owvV@NGpInOM|WV"
   }
 ]
