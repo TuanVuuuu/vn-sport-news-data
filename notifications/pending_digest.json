@@ -1,3 +1,95 @@
 {
-  "featured": []
+  "featured": [
+    {
+      "id": "https://vnexpress.net/truyen-thong-quoc-te-ca-ngoi-nguoi-cuu-ban-thoat-chet-trong-gang-tac-5152749.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Truyền thông quốc tế ca ngợi người cứu bạn thoát chết trong gang tấc",
+      "description": "Video ông Thân Nhơn kéo bạn cũ khỏi đường ray ngay trước mũi tàu hỏa tại Đà Nẵng được nhiều tờ báo lớn quốc tế đăng tải và ca ngợi.",
+      "thumbnail_url": "https://vcdn1-giadinh.vnecdn.net/2026/12/05/a-nh-ma-n-hi-nh-lu-c-179646145-4128-7143-1796461624.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=dl33_HxQCKz7F_LWWN7tTw",
+      "link": "https://vnexpress.net/truyen-thong-quoc-te-ca-ngoi-nguoi-cuu-ban-thoat-chet-trong-gang-tac-5152749.html",
+      "published_at": "Sun, 06 Dec 2026 00:00:00 +0700",
+      "createAt": "2026-12-05T17:00:00.000Z",
+      "thumbnail_blurhash": "LHEV{W_MMwt90,D$Rpo#KS=|tSX8"
+    },
+    {
+      "id": "https://vnexpress.net/du-kien-giao-dia-phuong-xac-dinh-thoi-diem-dat-bo-hoang-de-tinh-thue-0-2-5152925.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Dự kiến giao địa phương xác định thời điểm đất bỏ hoang để tính thuế 0,2%",
+      "description": "Bộ Tài chính đề xuất giao địa phương xác định thời điểm, diện tích đất bỏ hoang trên thực tế để thu thuế 0,2% từ 1/7/2027.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/anh8-1796529688-7831-1796529773.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=XrtHF_RZIgiG8ldxnIeXIw",
+      "link": "https://vnexpress.net/du-kien-giao-dia-phuong-xac-dinh-thoi-diem-dat-bo-hoang-de-tinh-thue-0-2-5152925.html",
+      "published_at": "Sun, 06 Dec 2026 11:33:35 +0700",
+      "createAt": "2026-12-06T04:33:35.000Z",
+      "thumbnail_blurhash": "L1Bq9I0302~U0g?aH?4=-]%eQ{$P"
+    },
+    {
+      "id": "https://vnexpress.net/warren-buffett-mua-nha-la-mot-trong-nhung-khoan-dau-tu-tot-nhat-5152929.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Warren Buffett: Mua nhà là một trong những khoản đầu tư tốt nhất",
+      "description": "Tỷ phú đầu tư quá cố tin rằng sở hữu nhà là quyết định tài chính khôn ngoan, dù chưa chắc sinh lời nhiều nhất.",
+      "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/06/screenshot-1796531628-8994-1796531674.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=IeWOTanuQeHQufreZd0-dQ",
+      "link": "https://vnexpress.net/warren-buffett-mua-nha-la-mot-trong-nhung-khoan-dau-tu-tot-nhat-5152929.html",
+      "published_at": "Sun, 06 Dec 2026 11:55:49 +0700",
+      "createAt": "2026-12-06T04:55:49.000Z",
+      "thumbnail_blurhash": "LxFPg5%goeRi_4xvj?Ri.8tRf8Rj"
+    },
+    {
+      "id": "https://vnexpress.net/loat-cong-trinh-giao-thong-tp-hcm-sap-thong-xe-trong-thang-12-5152934.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Loạt công trình giao thông TP HCM sắp thông xe trong tháng 12",
+      "description": "Đoạn Vành đai 3 dài 17 km, quốc lộ 50 mở rộng cùng nhiều cầu vượt ở các cửa ngõ TP HCM dự kiến thông xe trong tháng 12.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/10JPG-1796531448-7786-1796531552.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=yDBOJYspWduOaek7ULXn0A",
+      "link": "https://vnexpress.net/loat-cong-trinh-giao-thong-tp-hcm-sap-thong-xe-trong-thang-12-5152934.html",
+      "published_at": "Sun, 06 Dec 2026 12:02:00 +0700",
+      "createAt": "2026-12-06T05:02:00.000Z",
+      "thumbnail_blurhash": "LvFsV@t7ofbc%%a#WCkCtTf*f6WB"
+    },
+    {
+      "id": "https://vnexpress.net/nguoi-cuu-ban-truoc-mui-tau-hoa-du-dinh-mua-gao-giup-xom-an-tet-5152902.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Người cứu bạn trước mũi tàu hỏa dự định mua gạo giúp xóm ăn Tết",
+      "description": "Ông Thân Nhơn, người cứu bạn thoát khỏi mũi tàu hỏa trong gang tấc, dự định trích một phần tiền khen thưởng mua gạo hỗ trợ hộ khó khăn trong thôn dịp Tết.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/137039-1796525416-8092-1796525431.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=aHhtMFWJKRRZrKmbTGNh3A",
+      "link": "https://vnexpress.net/nguoi-cuu-ban-truoc-mui-tau-hoa-du-dinh-mua-gao-giup-xom-an-tet-5152902.html",
+      "published_at": "Sun, 06 Dec 2026 12:09:17 +0700",
+      "createAt": "2026-12-06T05:09:17.000Z",
+      "thumbnail_blurhash": "LSGuXd_MM{IV-mNHD*WAtRniWBof"
+    },
+    {
+      "id": "https://vnexpress.net/tour-dem-bao-tang-chung-tich-chien-tranh-chay-ve-5152818.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Tour đêm Bảo tàng Chứng tích Chiến tranh 'cháy vé'",
+      "description": "Chưa đầy hai tuần sau khi ra mắt, tour đêm Bảo tàng Chứng tích Chiến tranh kín chỗ ba cuối tuần liên tiếp, với gần 2.000 vé được đặt mua.",
+      "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2026/12/05/932633364-n-1796481103-1467-1796481249.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=mklcbprAHizDPJKwHFdbrg",
+      "link": "https://vnexpress.net/tour-dem-bao-tang-chung-tich-chien-tranh-chay-ve-5152818.html",
+      "published_at": "Sun, 06 Dec 2026 12:10:43 +0700",
+      "createAt": "2026-12-06T05:10:43.000Z",
+      "thumbnail_blurhash": "LMDSq1~q%M-:-pog%2%LM{M{aKWB"
+    },
+    {
+      "id": "https://vnexpress.net/ap-thap-nhiet-doi-hinh-thanh-tren-bien-dong-5152938.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Áp thấp nhiệt đới hình thành trên Biển Đông",
+      "description": "Trưa 6/12, áp thấp nhiệt đới hình thành trên vùng biển phía nam đặc khu Hoàng Sa, dự báo di chuyển theo hướng bắc tây bắc rồi suy yếu thành vùng áp thấp.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/anh-chup-man-hinh-luc-17965334-9378-5603-1796533490.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Cj4FFgZyjWsIIfswkcbZrQ",
+      "link": "https://vnexpress.net/ap-thap-nhiet-doi-hinh-thanh-tren-bien-dong-5152938.html",
+      "published_at": "Sun, 06 Dec 2026 12:21:39 +0700",
+      "createAt": "2026-12-06T05:21:39.000Z",
+      "thumbnail_blurhash": "LO9S^jVAVetPt%fhVyjIk7kRj]ai"
+    }
+  ]
 }
