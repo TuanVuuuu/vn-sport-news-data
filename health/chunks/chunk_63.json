@@ -128,5 +128,44 @@
     "published_at": "Sun, 06 Dec 2026 10:00:00 +0700",
     "createAt": "2026-12-06T03:00:00.000Z",
     "thumbnail_blurhash": "LQEorG}[-UsS-:xuozS#JRJUS~bv"
+  },
+  {
+    "id": "https://vnexpress.net/5-thoi-quen-am-tham-khien-xuong-khop-xuong-cap-5152843.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "5 thói quen âm thầm khiến xương khớp xuống cấp",
+    "description": "Sụn khớp có nhiệm vụ giảm ma sát, hấp thụ lực giữa các đầu xương, nhưng có thể tổn thương do áp lực kéo dài, chấn thương hoặc ít vận động.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/05/di-bo3-1796486137-6702-1796486496.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=RXnFQQXBFwtGgiVCzt15bQ",
+    "link": "https://vnexpress.net/5-thoi-quen-am-tham-khien-xuong-khop-xuong-cap-5152843.html",
+    "published_at": "Sun, 06 Dec 2026 11:00:00 +0700",
+    "createAt": "2026-12-06T04:00:00.000Z",
+    "thumbnail_blurhash": "LGK1q6~q4.?b5RS}D$%L8_MwRQxu"
+  },
+  {
+    "id": "https://vnexpress.net/ba-cach-han-che-tang-duong-huyet-sau-an-tinh-bot-5152834.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Ba cách hạn chế tăng đường huyết sau ăn tinh bột",
+    "description": "Uống một cốc nước lọc và đi bộ sau bữa ăn giàu tinh bột góp phần hỗ trợ chuyển hóa, làm chậm quá trình đưa đường vào máu.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/05/4-1796483079-3182-1796483193.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=AA7Thr2M8PHgX430bLyNlA",
+    "link": "https://vnexpress.net/ba-cach-han-che-tang-duong-huyet-sau-an-tinh-bot-5152834.html",
+    "published_at": "Sun, 06 Dec 2026 11:00:00 +0700",
+    "createAt": "2026-12-06T04:00:00.000Z",
+    "thumbnail_blurhash": "LuPGsr%M-;IU_4ofofayITRjRjt7"
+  },
+  {
+    "id": "https://vnexpress.net/vi-sao-ung-thu-phoi-gay-dau-lung-5152832.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Vì sao ung thư phổi gây đau lưng?",
+    "description": "Ung thư phổi thường ảnh hưởng đến hô hấp gây ho, khó thở nhưng khi khối u di căn có thể dẫn đến đau lưng.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/05/432447392323199453708768879679-8636-5257-1796482911.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=38EeGBX4cnPyjSTiJnaTEA",
+    "link": "https://vnexpress.net/vi-sao-ung-thu-phoi-gay-dau-lung-5152832.html",
+    "published_at": "Sun, 06 Dec 2026 11:00:00 +0700",
+    "createAt": "2026-12-06T04:00:00.000Z",
+    "thumbnail_blurhash": "LCB3$-9IEl-:%%NIt7xVSeo|W=xb"
   }
 ]
