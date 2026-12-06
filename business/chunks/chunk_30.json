@@ -1038,5 +1038,31 @@
     "published_at": "Sun, 06 Dec 2026 13:30:00 +0700",
     "createAt": "2026-12-06T06:30:00.000Z",
     "thumbnail_blurhash": "LsMk69xuj]t7?wkBayofxaWBWBj["
+  },
+  {
+    "id": "https://vnexpress.net/mbs-lai-suat-tiet-kiem-kho-giam-sau-5152970.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "MBS: 'Lãi suất tiết kiệm khó giảm sâu'",
+    "description": "Tăng trưởng huy động vốn đã theo sát tín dụng, song MBS dự báo lãi suất tiền gửi vẫn khó giảm sâu trong năm tới.",
+    "thumbnail_url": "https://i1-kinhdoanh.vnecdn.net/2026/12/06/wm1-wm1-huy-1796543083-9630-1796543093.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=0an57jBL1x4ulSSB4so-zw",
+    "link": "https://vnexpress.net/mbs-lai-suat-tiet-kiem-kho-giam-sau-5152970.html",
+    "published_at": "Sun, 06 Dec 2026 15:42:07 +0700",
+    "createAt": "2026-12-06T08:42:07.000Z",
+    "thumbnail_blurhash": "LPM6|n-?Ocoz~0xv-.EAM_bwa~R:"
+  },
+  {
+    "id": "https://vnexpress.net/chung-khoan-my-sap-co-phien-dau-tien-giao-dich-23-gio-mot-ngay-5152985.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Chứng khoán Mỹ sắp có phiên đầu tiên giao dịch 23 giờ một ngày",
+    "description": "Từ ngày 6/12, Nasdaq và một số sở giao dịch lớn tại Mỹ sẽ kéo dài thời gian giao dịch từ 16 giờ lên 23 giờ mỗi ngày.",
+    "thumbnail_url": "https://i1-kinhdoanh.vnecdn.net/2026/12/06/Wallstreetreu1-1796546170-8320-1796546199.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=mCJZHaAWEMISX_APqewibQ",
+    "link": "https://vnexpress.net/chung-khoan-my-sap-co-phien-dau-tien-giao-dich-23-gio-mot-ngay-5152985.html",
+    "published_at": "Sun, 06 Dec 2026 15:58:30 +0700",
+    "createAt": "2026-12-06T08:58:30.000Z",
+    "thumbnail_blurhash": "L984lcSuNORNp2IRsrou?dW9t9NH"
   }
 ]
