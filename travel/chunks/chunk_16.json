@@ -115,5 +115,31 @@
     "published_at": "Sun, 06 Dec 2026 07:09:00 +0700",
     "createAt": "2026-12-06T00:09:00.000Z",
     "thumbnail_blurhash": "LAE-,N}@M|#+jV-StRRk0gI;V@ba"
+  },
+  {
+    "id": "https://vnexpress.net/hang-nghin-nguoi-do-den-khu-am-thuc-nguoi-hoa-o-cho-lon-5152835.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "Hàng nghìn người đổ đến khu ẩm thực người Hoa ở Chợ Lớn",
+    "description": "Lễ hội ẩm thực Chợ Lớn ở phường An Đông, TP HCM, thu hút hàng nghìn người dịp cuối tuần, nhiều gian hàng món Hoa kín khách, hết đồ ăn từ sớm.",
+    "thumbnail_url": "https://i1-dulich.vnecdn.net/2026/12/06/233a7091-1796490361.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ObQJbGmjL2SmftrkLtU2qA",
+    "link": "https://vnexpress.net/hang-nghin-nguoi-do-den-khu-am-thuc-nguoi-hoa-o-cho-lon-5152835.html",
+    "published_at": "Sun, 06 Dec 2026 00:20:32 +0700",
+    "createAt": "2026-12-05T17:20:32.000Z",
+    "thumbnail_blurhash": "LTDJ0F-:Nuo#~q%MogW??atQkCWX"
+  },
+  {
+    "id": "https://vnexpress.net/tour-dem-bao-tang-chung-tich-chien-tranh-chay-ve-5152818.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "Tour đêm Bảo tàng Chứng tích Chiến tranh 'cháy vé'",
+    "description": "Chưa đầy hai tuần sau khi ra mắt, tour đêm Bảo tàng Chứng tích Chiến tranh kín chỗ ba cuối tuần liên tiếp, với gần 2.000 vé được đặt mua.",
+    "thumbnail_url": "https://i1-dulich.vnecdn.net/2026/12/05/932633364-n-1796481103-1467-1796481249.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=mklcbprAHizDPJKwHFdbrg",
+    "link": "https://vnexpress.net/tour-dem-bao-tang-chung-tich-chien-tranh-chay-ve-5152818.html",
+    "published_at": "Sun, 06 Dec 2026 12:10:43 +0700",
+    "createAt": "2026-12-06T05:10:43.000Z",
+    "thumbnail_blurhash": "LMDJ6R~q%M-:-pog%2%LM{M{aKWB"
   }
 ]
