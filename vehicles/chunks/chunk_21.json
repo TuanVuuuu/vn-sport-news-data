@@ -102,5 +102,44 @@
     "published_at": "Sun, 06 Dec 2026 12:00:00 +0700",
     "createAt": "2026-12-06T05:00:00.000Z",
     "thumbnail_blurhash": "LpLD_fkVo}oM_No0i_R*?vaeRjbY"
+  },
+  {
+    "id": "https://vnexpress.net/nguoi-ha-noi-to-mo-kha-nang-van-hanh-cua-xe-dien-dat-bike-5152953.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Người Hà Nội tò mò khả năng vận hành của xe điện Dat Bike",
+    "description": "Nhiều người lái thử bất ngờ khả năng chứa đồ trong cốp của Dat Bike Era, khả năng vận hành nhẹ nhàng, trong khi Quantum S1 cho trải nghiệm tăng tốc thể thao.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/set-1796537675-1398-1796537743.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TA0bvEoHpi2dbsQ7nWNNQg",
+    "link": "https://vnexpress.net/nguoi-ha-noi-to-mo-kha-nang-van-hanh-cua-xe-dien-dat-bike-5152953.html",
+    "published_at": "Sun, 06 Dec 2026 00:00:00 +0700",
+    "createAt": "2026-12-05T17:00:00.000Z",
+    "thumbnail_blurhash": "L9BDTh_4D%oI9YxbR*M{t9NH?ct8"
+  },
+  {
+    "id": "https://vnexpress.net/hyundai-tucson-hybrid-hut-khach-lai-thu-tai-trien-lam-vnms-2026-5151987.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Hyundai Tucson Hybrid hút khách lái thử tại triển lãm VnMS 2026",
+    "description": "Mẫu hybrid cỡ C của Hyundai được vinh danh tại Mobility Awards, thu hút đông đảo người dân trải nghiệm nhờ khả năng vận hành, tiết kiệm nhiên liệu, ngày 5-6/12.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/set-1796534429-4891-1796535125.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=-zIvTxY3Ny39hyXfDkAkew",
+    "link": "https://vnexpress.net/hyundai-tucson-hybrid-hut-khach-lai-thu-tai-trien-lam-vnms-2026-5151987.html",
+    "published_at": "Sun, 06 Dec 2026 13:00:00 +0700",
+    "createAt": "2026-12-06T06:00:00.000Z",
+    "thumbnail_blurhash": "LDGb*Z4.sm~qx]M{D$t700t6xvD*"
+  },
+  {
+    "id": "https://vnexpress.net/cac-gia-dinh-trai-nghiem-hoat-dong-o-vietnam-mobility-show-2026-5152949.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Các gia đình trải nghiệm hoạt động ở Vietnam Mobility Show 2026",
+    "description": "Hàng chục nghìn người tiếp tục đổ về Vietnam Mobility Show 2026 trong ngày cuối tuần, tham gia giải chạy và các hoạt động tại các khu trưng bày xe.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/screenshot20261206at131145vnex-1235-7630-1796537548.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=rp9RP2EOA8yW631firDgXw",
+    "link": "https://vnexpress.net/cac-gia-dinh-trai-nghiem-hoat-dong-o-vietnam-mobility-show-2026-5152949.html",
+    "published_at": "Sun, 06 Dec 2026 13:12:52 +0700",
+    "createAt": "2026-12-06T06:12:52.000Z",
+    "thumbnail_blurhash": "LBCY{{^-E7v~^-%h%h%31%%N?HI["
   }
 ]
