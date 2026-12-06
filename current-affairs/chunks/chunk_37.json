@@ -414,5 +414,44 @@
     "published_at": "Sun, 06 Dec 2026 09:00:00 +0700",
     "createAt": "2026-12-06T02:00:00.000Z",
     "thumbnail_blurhash": "LKQw6I?bNY?a%%oNR-oHFeW,WYn#"
+  },
+  {
+    "id": "https://vnexpress.net/dong-nai-an-tang-230-hai-cot-liet-si-5152883.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Đồng Nai an táng 230 hài cốt liệt sĩ",
+    "description": "230 hài cốt liệt sĩ được tìm thấy tại Campuchia và khu vực Bình Phước cũ được truy điệu, an táng sáng 6/12.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/2aoborhwb4ftvmbnnexmjjld3m3hcu-2703-9242-1796525421.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=8zns-AZhMUffpow2oDMpSw",
+    "link": "https://vnexpress.net/dong-nai-an-tang-230-hai-cot-liet-si-5152883.html",
+    "published_at": "Sun, 06 Dec 2026 09:48:15 +0700",
+    "createAt": "2026-12-06T02:48:15.000Z",
+    "thumbnail_blurhash": "LJKK=,Mx~U-.9sI:o}E1%gR$IoWV"
+  },
+  {
+    "id": "https://vnexpress.net/da-nang-dinh-vi-thanh-dien-hai-la-khong-gian-di-san-song-5152910.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Đà Nẵng định vị thành Điện Hải là 'không gian di sản sống'",
+    "description": "Khánh thành dự án tu bổ sáng 6/12, lãnh đạo thành phố kỳ vọng thành Điện Hải trở thành \"không gian di sản sống\", khởi đầu trục ký ức lịch sử kết nối đến sông Hàn.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/dsc07294-jpg-1796527479-4836-1796527517.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=iltgpnKGt4KiIBNGdvSL9w",
+    "link": "https://vnexpress.net/da-nang-dinh-vi-thanh-dien-hai-la-khong-gian-di-san-song-5152910.html",
+    "published_at": "Sun, 06 Dec 2026 11:07:14 +0700",
+    "createAt": "2026-12-06T04:07:14.000Z",
+    "thumbnail_blurhash": "L5D[wp:}T1%%0d%yxDm,RObYIV#o"
+  },
+  {
+    "id": "https://vnexpress.net/mien-bac-don-khong-khi-lanh-tu-giua-tuan-toi-5152928.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Miền Bắc đón không khí lạnh từ giữa tuần tới",
+    "description": "Miền Bắc tiếp tục ít mưa, trời nắng trong những ngày đầu tuần, từ thứ năm (10/12) sẽ đón không khí lạnh khiến trời chuyển mưa, nhiệt độ giảm.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/dsc04050-1796530084-3544-1796530096.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ygur3HGyIusSHMub1a6S6Q",
+    "link": "https://vnexpress.net/mien-bac-don-khong-khi-lanh-tu-giua-tuan-toi-5152928.html",
+    "published_at": "Sun, 06 Dec 2026 11:27:08 +0700",
+    "createAt": "2026-12-06T04:27:08.000Z",
+    "thumbnail_blurhash": "L9GIiq?d4.57E0-pDiRj00xGxG-p"
   }
 ]
