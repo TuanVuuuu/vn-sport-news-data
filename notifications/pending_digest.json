@@ -1,3 +1,95 @@
 {
-  "featured": []
+  "featured": [
+    {
+      "id": "https://vnexpress.net/trai-cay-trung-quoc-doi-cach-chinh-phuc-nguoi-mua-viet-5150581.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Trái cây Trung Quốc đổi cách chinh phục người mua Việt",
+      "description": "Từ nho mẫu đơn đến đào vàng giống Nhật, hàng Trung Quốc ngày càng hút khách Việt nhờ chất lượng nâng cấp nhưng giá chỉ bằng một nửa hàng ngoại khác.",
+      "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/11/30/wm1-wm1-tao-1796026621-4701-1796026687.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Y4qjw9Xgx2uHdzzaieluYA",
+      "link": "https://vnexpress.net/trai-cay-trung-quoc-doi-cach-chinh-phuc-nguoi-mua-viet-5150581.html",
+      "published_at": "Sun, 06 Dec 2026 00:03:00 +0700",
+      "createAt": "2026-12-05T17:03:00.000Z",
+      "thumbnail_blurhash": "LVHw.3VZKH%N}sthNa%2mmt7XTV?"
+    },
+    {
+      "id": "https://vnexpress.net/chang-hoa-si-roi-ha-noi-theo-vo-len-nui-cam-ban-5152807.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Chàng họa sĩ rời Hà Nội theo vợ lên núi cắm bản",
+      "description": "Bỏ nghề vẽ đang có thu nhập tốt ở Hà Nội, anh Hà Quốc Vinh theo vợ lên Cao Bằng cắm bản, ban ngày đứng lớp, tối vẽ gương mặt học trò.",
+      "thumbnail_url": "https://vcdn1-giadinh.vnecdn.net/2026/12/05/00-1-1796475796-9897-1796475831.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=wyAPPU7vxF3ZT920PWDF1A",
+      "link": "https://vnexpress.net/chang-hoa-si-roi-ha-noi-theo-vo-len-nui-cam-ban-5152807.html",
+      "published_at": "Sun, 06 Dec 2026 06:00:00 +0700",
+      "createAt": "2026-12-05T23:00:00.000Z",
+      "thumbnail_blurhash": "LMH_0+Mw$RO?_MEMR*%2Nt-pNa$*"
+    },
+    {
+      "id": "https://vnexpress.net/man-city-mat-chien-thang-vi-ban-thua-kho-tin-truoc-brentford-5152861.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Man City mất chiến thắng vì bàn thua khó tin trước Brentford",
+      "description": "Sai lầm liên tiếp của hai trung vệ Marc Guehi và Ruben Dias khiến Man City hòa chủ nhà Brentford 1-1 ở vòng 14 Ngoại hạng Anh, lỡ cơ hội thu hẹp cách biệt với đỉnh bảng Arsenal.",
+      "thumbnail_url": "https://vcdn1-thethao.vnecdn.net/2026/12/06/afp-d9lx2bu-v1-midres-17965141-6444-9360-1796514355.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=pEmgY16hu0ouet6ky-0hoA",
+      "link": "https://vnexpress.net/man-city-mat-chien-thang-vi-ban-thua-kho-tin-truoc-brentford-5152861.html",
+      "published_at": "Sun, 06 Dec 2026 06:46:37 +0700",
+      "createAt": "2026-12-05T23:46:37.000Z",
+      "thumbnail_blurhash": "L7A^:B.R.Q_L05wNaNV{0dIBQ:IB"
+    },
+    {
+      "id": "https://vnexpress.net/an-nhanh-ngoi-nhieu-khien-viet-nam-gia-tang-beo-phi-5152793.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "'Ăn nhanh, ngồi nhiều' khiến Việt Nam gia tăng béo phì",
+      "description": "Ngồi nhiều, ít vận động, thường xuyên ăn thức ăn nhanh, thiếu ngủ và căng thẳng kéo dài đang góp phần làm gia tăng tình trạng thừa cân, béo phì và rối loạn chuyển hóa, đặc biệt ở người trẻ.",
+      "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/05/anh-chup-man-hinh-luc-17964713-9067-4572-1796471413.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=-ts9CCrRsUiymEYMWxldHA",
+      "link": "https://vnexpress.net/an-nhanh-ngoi-nhieu-khien-viet-nam-gia-tang-beo-phi-5152793.html",
+      "published_at": "Sun, 06 Dec 2026 06:55:12 +0700",
+      "createAt": "2026-12-05T23:55:12.000Z",
+      "thumbnail_blurhash": "LrI6fco|Iot7~pRiWoozt6R%s:jF"
+    },
+    {
+      "id": "https://vnexpress.net/man-dau-khau-tai-thuong-vien-bien-ty-phu-hang-khong-my-thanh-nguoi-hung-5152612.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Màn đấu khẩu tại Thượng viện biến tỷ phú hàng không Mỹ thành 'người hùng'",
+      "description": "Cách đáp trả gay gắt khi điều trần trước Thượng viện Mỹ năm 1947 đã giúp tỷ phú Howard Hughes đảo ngược thế cờ, biến ông thành \"người hùng\" của dư luận.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/05/anh4-1796444100-9693-1796444645.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=VVisKXhnkdjIxDmpbTDyRA",
+      "link": "https://vnexpress.net/man-dau-khau-tai-thuong-vien-bien-ty-phu-hang-khong-my-thanh-nguoi-hung-5152612.html",
+      "published_at": "Sun, 06 Dec 2026 07:01:09 +0700",
+      "createAt": "2026-12-06T00:01:09.000Z",
+      "thumbnail_blurhash": "LABg3uD%00~q00-;M{4nofM{%M%M"
+    },
+    {
+      "id": "https://vnexpress.net/nha-khoa-hoc-di-thuyen-khap-the-gioi-thu-40-trieu-gene-vi-sinh-vat-bien-5151086.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Nhà khoa học đi thuyền khắp thế giới thu 40 triệu gene vi sinh vật biển",
+      "description": "TS Éric Karsenti khởi xướng chuyến thám hiểm, lập danh mục hơn 40 triệu gene vi sinh vật, virus biển và tìm hiểu sự sống trong đại dương, đưa ông đến với giải thưởng chính VinFuture 2026.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/ts-e-ric-karsenti-1796513555-2370-1796514364.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=rJHrPiW2Rar7L-SszqEiAA",
+      "link": "https://vnexpress.net/nha-khoa-hoc-di-thuyen-khap-the-gioi-thu-40-trieu-gene-vi-sinh-vat-bien-5151086.html",
+      "published_at": "Sun, 06 Dec 2026 08:00:00 +0700",
+      "createAt": "2026-12-06T01:00:00.000Z",
+      "thumbnail_blurhash": "Lu9bGUobI$R?%OofM{WBt9j[V@WD"
+    },
+    {
+      "id": "https://vnexpress.net/tac-gia-buc-anh-nhieu-nguoi-xem-nhat-the-gioi-qua-doi-5152866.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Tác giả bức ảnh 'nhiều người xem nhất thế giới' qua đời",
+      "description": "Nhiếp ảnh gia Charles O'Rear, người chụp bức phong cảnh \"Bliss\" được dùng cho màn hình nền Windows XP, qua đời ở tuổi 85.",
+      "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/06/bliss-1796518892-7569-1796519076.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=K-_4j5cjkFO0rawydfdIGQ",
+      "link": "https://vnexpress.net/tac-gia-buc-anh-nhieu-nguoi-xem-nhat-the-gioi-qua-doi-5152866.html",
+      "published_at": "Sun, 06 Dec 2026 08:16:33 +0700",
+      "createAt": "2026-12-06T01:16:33.000Z",
+      "thumbnail_blurhash": "LYKK+w-Ts*%h~WWXNGt7xTa%R:ou"
+    }
+  ]
 }
