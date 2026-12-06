@@ -765,5 +765,44 @@
     "published_at": "Mon, 07 Dec 2026 03:26:27 +0700",
     "createAt": "2026-12-06T20:26:27.000Z",
     "thumbnail_blurhash": "LOGRx9_NT2-q?b%L%MxvS+oMxt%N"
+  },
+  {
+    "id": "https://vnexpress.net/vi-sao-chung-khoan-chua-bung-no-du-lai-suat-tiet-kiem-dan-ha-nhiet-5153059.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "Vì sao chứng khoán chưa bùng nổ dù lãi suất tiết kiệm dần hạ nhiệt?",
+    "description": "Lãi suất tiết kiệm đang hạ nhiệt nhưng tốc độ chậm và chưa đồng đều, khiến chứng khoán chỉ hưng phấn vài phiên rồi trở lại trạng thái ảm đạm.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/wm1-wm1-td5-1796576589-3003-1796576667.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=VIjKDSgjHQRr-bWzoHQUpg",
+    "link": "https://vnexpress.net/vi-sao-chung-khoan-chua-bung-no-du-lai-suat-tiet-kiem-dan-ha-nhiet-5153059.html",
+    "published_at": "Mon, 07 Dec 2026 04:00:00 +0700",
+    "createAt": "2026-12-06T21:00:00.000Z",
+    "thumbnail_blurhash": "LHC6J,0f$s9Hf?nN-fIpR7xVXSbJ"
+  },
+  {
+    "id": "https://vnexpress.net/bon-don-dep-loan-phim-ngan-ai-cua-trung-quoc-5153058.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "Bốn 'đòn' dẹp loạn phim ngắn AI của Trung Quốc",
+    "description": "Khi phim ngắn AI chiếm 94% thị trường, cuốn 850 triệu dân vào vòng xoáy nghiện xem, Trung Quốc tung bốn gọng kìm: bóp thuật toán, cắt mồi câu, chặn nguồn thu và siết kiểm duyệt.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/179657226874829054653333407889-4304-5148-1796572936.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=xHzDpPs5ft1PcuTQRS5qgg",
+    "link": "https://vnexpress.net/bon-don-dep-loan-phim-ngan-ai-cua-trung-quoc-5153058.html",
+    "published_at": "Mon, 07 Dec 2026 04:00:00 +0700",
+    "createAt": "2026-12-06T21:00:00.000Z",
+    "thumbnail_blurhash": "LEC$}[ozobj[Ska%V?sl~qjsIpM|"
+  },
+  {
+    "id": "https://vnexpress.net/nguoi-dan-se-lan-dau-trai-nghiem-lai-mig-21-tai-trien-lam-quoc-phong-5152890.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "Người dân sẽ lần đầu trải nghiệm 'lái' MiG-21 tại triển lãm quốc phòng",
+    "description": "Ngoài chiêm ngưỡng khí tài hiện đại của Quân đội Việt Nam và các nước, người dân còn được trải nghiệm thực tế ảo lái tiêm kích MiG-21, bắn súng mô phỏng tại triển lãm Quốc phòng quốc tế 2026.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/huy-1796547894.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=6_469c2X3qOipauKTRuV7Q",
+    "link": "https://vnexpress.net/nguoi-dan-se-lan-dau-trai-nghiem-lai-mig-21-tai-trien-lam-quoc-phong-5152890.html",
+    "published_at": "Mon, 07 Dec 2026 04:00:16 +0700",
+    "createAt": "2026-12-06T21:00:16.000Z",
+    "thumbnail_blurhash": "LFHxT+~q0|%gv0I.cEV?uNn.Mxtk"
   }
 ]
