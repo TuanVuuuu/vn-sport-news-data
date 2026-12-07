@@ -297,5 +297,44 @@
     "published_at": "Mon, 07 Dec 2026 11:18:07 +0700",
     "createAt": "2026-12-07T04:18:07.000Z",
     "thumbnail_blurhash": "LrH3R0tmShs,yZoyS6oJxbRQofj["
+  },
+  {
+    "id": "https://vnexpress.net/vinfast-nhan-vinh-danh-hang-xe-co-dich-vu-hau-mai-tot-nhat-5152981.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "VinFast nhận vinh danh 'Hãng xe có dịch vụ hậu mãi tốt nhất'",
+    "description": "Độc giả chọn VinFast ở ngôi vị cao nhất mảng dịch vụ hậu mãi, nhờ hệ thống gần 450 xưởng dịch vụ, cam kết thời gian sửa chữa, bảo hành đến 10 năm, tại Mobility Awards 2026.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/1796474471935-g549651225481856-2293-3988-1796629182.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=hZrOKC-767uo0pLHwt5I2A",
+    "link": "https://vnexpress.net/vinfast-nhan-vinh-danh-hang-xe-co-dich-vu-hau-mai-tot-nhat-5152981.html",
+    "published_at": "Mon, 07 Dec 2026 14:40:00 +0700",
+    "createAt": "2026-12-07T07:40:00.000Z",
+    "thumbnail_blurhash": "LXE;4IbuNcay?^bFtRWB9ZWV%MWB"
+  },
+  {
+    "id": "https://vnexpress.net/oto-va-xe-may-lao-vao-nhau-kieu-mac-ke-doi-phuong-5153216.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Ôtô và xe máy lao vào nhau kiểu 'mặc kệ đối phương'",
+    "description": "Ôtô đi thẳng không giảm tốc, xe máy rẽ trái không quan sát dẫn tới tai nạn, hôm 4/12 tại Đỗ Đức Dục.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/ezgif509993d02b4b43ff-17966163-6850-6750-1796616718.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=lCRqbktqL9C0pu2b-4rD6A&t=image",
+    "link": "https://vnexpress.net/oto-va-xe-may-lao-vao-nhau-kieu-mac-ke-doi-phuong-5153216.html",
+    "published_at": "Mon, 07 Dec 2026 14:51:11 +0700",
+    "createAt": "2026-12-07T07:51:11.000Z",
+    "thumbnail_blurhash": "LADJkx~X%gog:Ov}x]t7E1pI$koy"
+  },
+  {
+    "id": "https://vnexpress.net/khu-trung-bay-wuling-hut-khach-nho-dan-xe-doc-dao-tai-vnms-2026-5153344.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Khu trưng bày Wuling hút khách nhờ dàn xe độc đáo tại VnMS 2026",
+    "description": "Wuling mang đến triển lãm xe lớn nhất Việt Nam 2026 các mẫu Macaron, Bingo, Grango và Darion, cùng không gian trưng bày trẻ trung và hoạt động lái thử ba mẫu xe.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/3-1796630313-9827-1796630372.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=aRjXRLHqozm-5PCdBHpOkQ",
+    "link": "https://vnexpress.net/khu-trung-bay-wuling-hut-khach-nho-dan-xe-doc-dao-tai-vnms-2026-5153344.html",
+    "published_at": "Mon, 07 Dec 2026 15:00:00 +0700",
+    "createAt": "2026-12-07T08:00:00.000Z",
+    "thumbnail_blurhash": "LTFFy{?bIUt7.9ogRjog_N%MRPW."
   }
 ]
