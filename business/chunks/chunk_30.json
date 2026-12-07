@@ -1103,5 +1103,44 @@
     "published_at": "Mon, 07 Dec 2026 04:00:00 +0700",
     "createAt": "2026-12-06T21:00:00.000Z",
     "thumbnail_blurhash": "LHC6J,0f$s9Hf?nN-fIpR7xVXSbJ"
+  },
+  {
+    "id": "https://vnexpress.net/vcci-doanh-nghiep-lam-dung-huong-dan-van-bi-truy-thu-thue-chiu-phat-5153164.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "VCCI: Doanh nghiệp làm đúng hướng dẫn vẫn bị truy thu thuế, chịu phạt",
+    "description": "Cùng một quy định nhưng mỗi địa phương hiểu một kiểu khiến nhiều doanh nghiệp dù làm đúng hướng dẫn thuế vẫn bị truy thu, xử phạt, theo ông Đậu Anh Tuấn.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/wm28-wm28-202508061028128325-gen-h-1242-5659-1796618441.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=irROXw7H-ZSw9f2I5O-gOQ",
+    "link": "https://vnexpress.net/vcci-doanh-nghiep-lam-dung-huong-dan-van-bi-truy-thu-thue-chiu-phat-5153164.html",
+    "published_at": "Mon, 07 Dec 2026 11:40:41 +0700",
+    "createAt": "2026-12-07T04:40:41.000Z",
+    "thumbnail_blurhash": "LLKnJJVt?^?H~prqjKRj4mNGMyV?"
+  },
+  {
+    "id": "https://vnexpress.net/gia-usd-giam-manh-5153199.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Giá USD giảm mạnh",
+    "description": "Giá USD ngân hàng phiên thứ hai liên tiếp giảm mạnh xuống vùng 26.150 đồng sau khi tăng vọt vào tuần trước.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/wm1-wm1-huy-1796615738-8237-1796616163.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=shSgVyi7ysM8wgIGoYFKLg",
+    "link": "https://vnexpress.net/gia-usd-giam-manh-5153199.html",
+    "published_at": "Mon, 07 Dec 2026 12:04:31 +0700",
+    "createAt": "2026-12-07T05:04:31.000Z",
+    "thumbnail_blurhash": "LZLgnj#,^*ia~Ww|$yMxxv-;R*Rj"
+  },
+  {
+    "id": "https://vnexpress.net/nguoi-nhat-thay-ong-co-gia-tho-vao-lanh-dao-thien-long-5153222.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Người Nhật thay ông Cô Gia Thọ vào lãnh đạo Thiên Long",
+    "description": "Cả 5 ứng viên do Kokuyo (Nhật Bản) đề cử đều được bầu vào HĐQT Tập đoàn Thiên Long, thay thế gia đình nhà sáng lập Cô Gia Thọ.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/tl-cogiatho-jpg-1796616426-3719-1796616441.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=s6ZVaKuSd3_Sl8om24macQ",
+    "link": "https://vnexpress.net/nguoi-nhat-thay-ong-co-gia-tho-vao-lanh-dao-thien-long-5153222.html",
+    "published_at": "Mon, 07 Dec 2026 12:12:53 +0700",
+    "createAt": "2026-12-07T05:12:53.000Z",
+    "thumbnail_blurhash": "LGE2a@jE0KRj~qNaROIopJJVMdWB"
   }
 ]
