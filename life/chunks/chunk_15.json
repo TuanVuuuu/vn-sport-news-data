@@ -1012,5 +1012,31 @@
     "published_at": "Mon, 07 Dec 2026 08:51:40 +0700",
     "createAt": "2026-12-07T01:51:40.000Z",
     "thumbnail_blurhash": "LXLWnr~q%2xv~Wt6tSoekXM|tRoz"
+  },
+  {
+    "id": "https://vnexpress.net/noi-buon-cua-nguoi-cuoi-cung-giu-mo-tom-tren-song-gam-5150241.html",
+    "category_id": "life",
+    "category_name": "Đời sống",
+    "source": "VnExpress",
+    "title": "Nỗi buồn của người cuối cùng giữ mó tôm trên sông Gâm",
+    "description": "Từng thu hàng tạ tôm núi đá mỗi đêm từ mó gia truyền ba đời, ông Nông Văn Uyên nay nhìn kế sinh nhai chìm sâu dưới lòng hồ thủy điện.",
+    "thumbnail_url": "https://vcdn1-giadinh.vnecdn.net/2026/12/02/a-1796169574-6888-1796224908.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=U2DYOy4klnHkyDjo7Csfyw",
+    "link": "https://vnexpress.net/noi-buon-cua-nguoi-cuoi-cung-giu-mo-tom-tren-song-gam-5150241.html",
+    "published_at": "Mon, 07 Dec 2026 06:29:00 +0700",
+    "createAt": "2026-12-06T23:29:00.000Z",
+    "thumbnail_blurhash": "LUE{;54-M{RP~W8_ozkC_3IVRht8"
+  },
+  {
+    "id": "https://vnexpress.net/ly-do-nguoi-thuy-dien-khong-moi-khach-dung-bua-5153065.html",
+    "category_id": "life",
+    "category_name": "Đời sống",
+    "source": "VnExpress",
+    "title": "Lý do người Thụy Điển không mời khách dùng bữa",
+    "description": "Câu chuyện một đứa trẻ phải chờ trong phòng khi gia đình bạn dùng bữa từng gây tranh cãi về văn hóa hiếu khách tại Thụy Điển.",
+    "thumbnail_url": "https://vcdn1-giadinh.vnecdn.net/2026/12/07/pexels-tima-miroshnichenko-179-6825-3057-1796586035.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=CXnyzeRdiheq3K8YeQdTAw",
+    "link": "https://vnexpress.net/ly-do-nguoi-thuy-dien-khong-moi-khach-dung-bua-5153065.html",
+    "published_at": "Mon, 07 Dec 2026 10:10:05 +0700",
+    "createAt": "2026-12-07T03:10:05.000Z",
+    "thumbnail_blurhash": "L8Hnc[~oV@VXGv$fR4IA%L00IqkX"
   }
 ]
