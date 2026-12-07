@@ -1259,5 +1259,31 @@
     "published_at": "Mon, 07 Dec 2026 07:36:08 +0700",
     "createAt": "2026-12-07T00:36:08.000Z",
     "thumbnail_blurhash": "L6A1}0tnXB%i_3xWofWD5_xVs6IU"
+  },
+  {
+    "id": "https://vnexpress.net/tu-lenh-ukraine-tien-tuyen-da-on-dinh-khong-can-nhuong-bo-nga-5153074.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Tư lệnh Ukraine: Tiền tuyến đã ổn định, không cần nhượng bộ Nga",
+    "description": "Tổng tư lệnh quân đội Drapaty tuyên bố tình hình tiền tuyến \"đã ổn định\", Ukraine không bắt buộc đàm phán hay đưa ra nhượng bộ đối với Nga.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/5563187178137269615a-179660219-9990-1723-1796602301.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=SqoRrgd_CIPxy3hNKhhiJg",
+    "link": "https://vnexpress.net/tu-lenh-ukraine-tien-tuyen-da-on-dinh-khong-can-nhuong-bo-nga-5153074.html",
+    "published_at": "Mon, 07 Dec 2026 08:37:34 +0700",
+    "createAt": "2026-12-07T01:37:34.000Z",
+    "thumbnail_blurhash": "LNFr^r?c-;%M%M.8M_WA_N.8M{Mx"
+  },
+  {
+    "id": "https://vnexpress.net/fbi-dieu-tra-nghi-van-alice-huang-lam-dac-vu-nuoc-ngoai-5153100.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "FBI 'điều tra nghi vấn Alice Huang làm đặc vụ nước ngoài'",
+    "description": "Truyền thông Mỹ đưa tin FBI đang điều tra Alice Huang, từng là tình nhân của CEO Nvidia Jensen Huang, với nghi vấn làm đặc vụ nước ngoài trái phép.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/alice-huang-1796608289-8790-1796608383.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=YLDN4aBHlixGimc5RKfP9w",
+    "link": "https://vnexpress.net/fbi-dieu-tra-nghi-van-alice-huang-lam-dac-vu-nuoc-ngoai-5153100.html",
+    "published_at": "Mon, 07 Dec 2026 09:22:30 +0700",
+    "createAt": "2026-12-07T02:22:30.000Z",
+    "thumbnail_blurhash": "LnM?btaJ~p-p.7s:ofX9s:bHaxo0"
   }
 ]
