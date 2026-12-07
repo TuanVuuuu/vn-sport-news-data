@@ -167,5 +167,44 @@
     "published_at": "Mon, 07 Dec 2026 09:39:21 +0700",
     "createAt": "2026-12-07T02:39:21.000Z",
     "thumbnail_blurhash": "LNIEe8.8_N?a~V%ho}%LRP-;Mxj?"
+  },
+  {
+    "id": "https://vnexpress.net/giai-tri/phim/thu-vien-phim/midnight-diner-tokyo-stories-944",
+    "category_id": "entertainment",
+    "category_name": "Giải trí",
+    "source": "VnExpress",
+    "title": "'Midnight Diner', chuyện đời ở quán ăn đêm",
+    "description": "Đôi khi điều một người cần không phải lời khuyên mà là nơi để ngồi xuống, không phải ai đó giải quyết vấn đề mà là người sẵn lòng lắng nghe.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/07/1623-1796615625-5662-1796615683.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=NDxbxUc7LGtVueQ-9JLxtA",
+    "link": "https://vnexpress.net/giai-tri/phim/thu-vien-phim/midnight-diner-tokyo-stories-944",
+    "published_at": "Mon, 07 Dec 2026 10:51:42 +0700",
+    "createAt": "2026-12-07T03:51:42.000Z",
+    "thumbnail_blurhash": "LHCP9G~AW-oI=^?FtQba}n-QS2tR"
+  },
+  {
+    "id": "https://vnexpress.net/phim-cua-lee-chang-dong-thang-lon-truoc-them-oscar-5153188.html",
+    "category_id": "entertainment",
+    "category_name": "Giải trí",
+    "source": "VnExpress",
+    "title": "Phim của Lee Chang Dong thắng lớn trước thềm Oscar",
+    "description": "\"Possible Love\" của đạo diễn Lee Chang Dong thắng bảy giải tại ba tổ chức phê bình điện ảnh Mỹ, là ứng viên nặng ký ở Oscar 2027.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/07/ga-neung-hansa-rang-webp-17966-4944-5677-1796614355.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=2Q_1FsCA9gZdPI0HnHKLyQ",
+    "link": "https://vnexpress.net/phim-cua-lee-chang-dong-thang-lon-truoc-them-oscar-5153188.html",
+    "published_at": "Mon, 07 Dec 2026 10:55:07 +0700",
+    "createAt": "2026-12-07T03:55:07.000Z",
+    "thumbnail_blurhash": "L7C%5A-ho}_3009vslMx~q^+Rh%M"
+  },
+  {
+    "id": "https://vnexpress.net/taylor-swift-mac-vay-bo-lo-vong-eo-5153138.html",
+    "category_id": "entertainment",
+    "category_name": "Giải trí",
+    "source": "VnExpress",
+    "title": "Taylor Swift mặc váy bó lộ vòng eo",
+    "description": "Ca sĩ Taylor Swift để lộ vòng eo lớn khi diện bộ đầm đen ôm dáng tới sự kiện điện ảnh, khiến nhiều khán giả đồn đoán cô mang thai.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/07/taylorswift-1796615578-2000-1796615800.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=lVCcg_NqUl6_DMjmfFcYVw",
+    "link": "https://vnexpress.net/taylor-swift-mac-vay-bo-lo-vong-eo-5153138.html",
+    "published_at": "Mon, 07 Dec 2026 11:56:15 +0700",
+    "createAt": "2026-12-07T04:56:15.000Z",
+    "thumbnail_blurhash": "L7FFKa~p?v~U9GD*4:Rjt7%2%1NH"
   }
 ]
