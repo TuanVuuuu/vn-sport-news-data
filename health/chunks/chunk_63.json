@@ -778,5 +778,44 @@
     "published_at": "Tue, 08 Dec 2026 06:00:00 +0700",
     "createAt": "2026-12-07T23:00:00.000Z",
     "thumbnail_blurhash": "LiJtVI?]XSv|%dxoxZoyVsM{X5xZ"
+  },
+  {
+    "id": "https://vnexpress.net/bac-si-canh-bao-rui-ro-an-mot-bua-moi-ngay-siet-can-don-tet-5153201.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Bác sĩ cảnh báo rủi ro ăn một bữa mỗi ngày siết cân đón Tết",
+    "description": "Nhiều người áp dụng chế độ ăn một bữa mỗi ngày để giảm cân cấp tốc đón Tết, song cách này có thể khiến cơ thể thiếu năng lượng, rối loạn chuyển hóa, suy giảm thể lực và tiềm ẩn nhiều nguy cơ sức khỏe.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/07/492412924-n-1796633450-5190-1796633580.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=lXm1bdprpsVwr4PeT91TdQ",
+    "link": "https://vnexpress.net/bac-si-canh-bao-rui-ro-an-mot-bua-moi-ngay-siet-can-don-tet-5153201.html",
+    "published_at": "Tue, 08 Dec 2026 07:00:00 +0700",
+    "createAt": "2026-12-08T00:00:00.000Z",
+    "thumbnail_blurhash": "LIHUa.~W[1=}^StlNt#X#?WXS#oz"
+  },
+  {
+    "id": "https://vnexpress.net/truyen-thuoc-sinh-hoc-the-he-moi-chua-lupus-ban-do-5153468.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Truyền thuốc sinh học thế hệ mới chữa lupus ban đỏ",
+    "description": "Chị Hằng, 43 tuổi, mắc lupus ban đỏ hệ thống, được truyền thuốc sinh học thế hệ mới Anifrolumab giúp lui bệnh sau 6 chu kỳ.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/07/hang-truyen-thuoc-1796653487-6556-1796654089.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=C9q0Zcrc8qFgdjaJDzTm1Q",
+    "link": "https://vnexpress.net/truyen-thuoc-sinh-hoc-the-he-moi-chua-lupus-ban-do-5153468.html",
+    "published_at": "Tue, 08 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-08T01:00:00.000Z",
+    "thumbnail_blurhash": "LcK_F7sk~q?H%NjXx]jYbHniofRi"
+  },
+  {
+    "id": "https://vnexpress.net/ro-dong-tinh-mach-nao-sau-4-nam-can-thiep-5153085.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Rò động tĩnh mạch não sau 4 năm can thiệp",
+    "description": "Bà Đào, 80 tuổi, đau đầu, chóng mặt, bác sĩ phát hiện rò động tĩnh mạch màng cứng kèm tĩnh mạch não tắc nghẽn sau 4 năm can thiệp.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/08/vne-1796687185-1643-1796687256.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=brCniUJsAFUxPoQDsDqzMQ",
+    "link": "https://vnexpress.net/ro-dong-tinh-mach-nao-sau-4-nam-can-thiep-5153085.html",
+    "published_at": "Tue, 08 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-08T01:00:00.000Z",
+    "thumbnail_blurhash": "LnH3R9?wMxbI-2%KW?oKx^ROe-t8"
   }
 ]
