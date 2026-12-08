@@ -258,5 +258,31 @@
     "published_at": "Mon, 07 Dec 2026 22:30:04 +0700",
     "createAt": "2026-12-07T15:30:04.000Z",
     "thumbnail_blurhash": "LSGRSR$*~Cn3^NoKrq%1E2NeIoR*"
+  },
+  {
+    "id": "https://vnexpress.net/canh-bac-gio-chot-cua-cuu-tuong-israel-de-lat-ghe-ong-netanyahu-5153329.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Canh bạc giờ chót của cựu tướng Israel để lật ghế ông Netanyahu",
+    "description": "Cựu tư lệnh quân đội Eisenkot thông báo lập được chính phủ thiểu số vào những giờ cuối cùng, trong nỗ lực lật ghế Thủ tướng Netanyahu bằng mọi giá.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/afp-d8kz93e-v1-highres-israelp-8620-4997-1796636086.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=uvKuAPO46wItl5hV_GTfOA",
+    "link": "https://vnexpress.net/canh-bac-gio-chot-cua-cuu-tuong-israel-de-lat-ghe-ong-netanyahu-5153329.html",
+    "published_at": "Tue, 08 Dec 2026 05:00:00 +0700",
+    "createAt": "2026-12-07T22:00:00.000Z",
+    "thumbnail_blurhash": "LKDuYs9^E0t8}?WCNGj]ozjYM|t7"
+  },
+  {
+    "id": "https://vnexpress.net/iran-noi-4-tau-dau-boc-chay-o-eo-bien-hormuz-5153499.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Iran nói 4 tàu dầu bốc cháy ở eo biển Hormuz",
+    "description": "Iran tuyên bố 4 tàu chở dầu đã đâm trúng thủy lôi và bốc cháy khi di chuyển qua các tuyến đường \"không được cấp phép\" tại eo biển Hormuz.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/ap26341187105638-1796687201-1918-1796687343.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=9YQwuQXDSwZQT-876fuFAQ",
+    "link": "https://vnexpress.net/iran-noi-4-tau-dau-boc-chay-o-eo-bien-hormuz-5153499.html",
+    "published_at": "Tue, 08 Dec 2026 06:57:17 +0700",
+    "createAt": "2026-12-07T23:57:17.000Z",
+    "thumbnail_blurhash": "LJNdBq%2bF-p~pt6WBj[bcj]ayWB"
   }
 ]

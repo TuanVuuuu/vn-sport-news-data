@@ -1,5 +1,5 @@
 {
-  "total_articles": 1600,
+  "total_articles": 1601,
   "files": [
     "chunk_1.json",
     "chunk_2.json",
@@ -16,7 +16,8 @@
     "chunk_13.json",
     "chunk_14.json",
     "chunk_15.json",
-    "chunk_16.json"
+    "chunk_16.json",
+    "chunk_17.json"
   ],
   "channel": {
     "title": "Bất động sản - VnExpress RSS",
@@ -25,7 +26,7 @@
     "copyright": "",
     "logo_url": "https://s.vnecdn.net/vnexpress/i/v20/logos/vne_logo_rss.png",
     "link": "https://vnexpress.net/rss/bat-dong-san.rss",
-    "last_updated": "Tue, 08 Dec 2026 05:41:21 +0700"
+    "last_updated": "Tue, 08 Dec 2026 06:51:09 +0700"
   },
-  "last_updated": "2026-12-08T00:02:02.346Z"
+  "last_updated": "2026-12-08T00:11:13.491Z"
 }
