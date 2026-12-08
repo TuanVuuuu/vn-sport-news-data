@@ -544,5 +544,31 @@
     "published_at": "Wed, 09 Dec 2026 00:00:00 +0700",
     "createAt": "2026-12-08T17:00:00.000Z",
     "thumbnail_blurhash": "L2E:Yy068^z=0XzU~nysn0I85Qxv"
+  },
+  {
+    "id": "https://vnexpress.net/kia-carens-clavis-la-oto-cua-nam-2026-phan-khuc-mpv-co-nho-5153639.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Kia Carens Clavis là Ôtô của năm 2026 phân khúc MPV cỡ nhỏ",
+    "description": "Mẫu ôtô thương hiệu Hàn Quốc được chấm điểm cao nhất trong nhóm xe đa dụng cỡ nhỏ.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/kiacarensclavisminhquan56-1796-7783-5950-1796716964.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=4Sv8MW2Gc6VnIEf5jZUP0w",
+    "link": "https://vnexpress.net/kia-carens-clavis-la-oto-cua-nam-2026-phan-khuc-mpv-co-nho-5153639.html",
+    "published_at": "Wed, 09 Dec 2026 05:00:00 +0700",
+    "createAt": "2026-12-08T22:00:00.000Z",
+    "thumbnail_blurhash": "L4A_01.l00-W[xr?TaaP7?NZu-M}"
+  },
+  {
+    "id": "https://vnexpress.net/nhung-phu-kien-chong-nang-co-the-gay-hoa-khi-di-xe-may-5153720.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Những phụ kiện chống nắng có thể gây họa khi đi xe máy",
+    "description": "Áo chống nắng quá dài, khẩu trang kín mặt, kính râm quá tối có thể gây vướng víu, hạn chế tầm nhìn, tiềm ẩn nguy cơ tai nạn.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/dscf8084-webp-1796709065-3532-1796709204.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=MqtgQ_XiTPMOzTv7TQ5dhA",
+    "link": "https://vnexpress.net/nhung-phu-kien-chong-nang-co-the-gay-hoa-khi-di-xe-may-5153720.html",
+    "published_at": "Wed, 09 Dec 2026 06:00:00 +0700",
+    "createAt": "2026-12-08T23:00:00.000Z",
+    "thumbnail_blurhash": "LIHCWQyFxt~A?tRjS$M_?wt7kCMx"
   }
 ]
