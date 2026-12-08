@@ -1,3 +1,82 @@
 {
-  "featured": []
+  "featured": [
+    {
+      "id": "https://vnexpress.net/cu-ba-97-tuoi-danh-ca-doi-giu-nghe-ve-sap-ong-tren-vai-lanh-5151200.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Cụ bà 97 tuổi dành cả đời giữ nghề vẽ sáp ong trên vải lanh",
+      "description": "Suốt 84 năm gắn bó với nghề, mỗi sáng cụ bà Sùng Thị Cở lại ngồi bên bếp sáp ong, tỉ mỉ vẽ hoa văn lên từng tấm vải lanh.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/01/Sequence0400000000Still001-179-7107-8006-1796136164.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=8nUs-zTx0ZSJgjLzPTg9yQ",
+      "link": "https://vnexpress.net/cu-ba-97-tuoi-danh-ca-doi-giu-nghe-ve-sap-ong-tren-vai-lanh-5151200.html",
+      "published_at": "Tue, 08 Dec 2026 11:43:00 +0700",
+      "createAt": "2026-12-08T04:43:00.000Z",
+      "thumbnail_blurhash": "LMHoB*k?In~p?GR5wHxs-:IoNGM{"
+    },
+    {
+      "id": "https://vnexpress.net/nasa-cong-bo-loat-anh-dau-tien-tu-kinh-vien-vong-4-3-ty-usd-5153698.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "NASA công bố loạt ảnh đầu tiên từ kính viễn vọng 4,3 tỷ USD",
+      "description": "Loạt ảnh chụp các thiên hà và tinh vân của kính viễn vọng không gian Nancy Grace Roman khiến giới nghiên cứu phải kinh ngạc vì độ chi tiết chưa từng có.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/VNERomanTop-1796705672-8741-1796705899.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=_oAOpGC-E6CnU3w3_aOnyA",
+      "link": "https://vnexpress.net/nasa-cong-bo-loat-anh-dau-tien-tu-kinh-vien-vong-4-3-ty-usd-5153698.html",
+      "published_at": "Tue, 08 Dec 2026 16:00:00 +0700",
+      "createAt": "2026-12-08T09:00:00.000Z",
+      "thumbnail_blurhash": "L99jo^XV%h?wNzgPVXMw4.oIDhM{"
+    },
+    {
+      "id": "https://vnexpress.net/ba-noi-lien-tiep-dap-danh-chau-trai-2-tuoi-5153800.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Bà nội liên tiếp đạp, đánh cháu trai 2 tuổi",
+      "description": "Trong lúc tắm cho cháu 2 tuổi, bà nội nhiều lần đánh khiến bé liên tục khóc thét.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/2aOboRI3Q9LxjnSf8ud0wcOJbWglqJ-9991-8416-1796718131.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Pk-_rQBk8RJwyn6AhznI7w",
+      "link": "https://vnexpress.net/ba-noi-lien-tiep-dap-danh-chau-trai-2-tuoi-5153800.html",
+      "published_at": "Tue, 08 Dec 2026 16:16:01 +0700",
+      "createAt": "2026-12-08T09:16:01.000Z",
+      "thumbnail_blurhash": "L7H2Ai00GY?=0E00icxv0cy6VrIV"
+    },
+    {
+      "id": "https://vnexpress.net/cong-trinh-nha-hang-o-trung-tam-pleiku-chay-ngun-ngut-5153836.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Công trình nhà hàng ở trung tâm Pleiku cháy ngùn ngụt",
+      "description": "Đám cháy tại công trình nhà hàng rộng hàng trăm mét vuông trên đường bờ kè suối Hội Phú tạo cột khói cao hàng chục mét, chiều 8/12.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/chaynhahang-1796722840-1831-1796723094.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=X34L5zSeA-6zQq9jFM5wIg&t=image",
+      "link": "https://vnexpress.net/cong-trinh-nha-hang-o-trung-tam-pleiku-chay-ngun-ngut-5153836.html",
+      "published_at": "Tue, 08 Dec 2026 16:54:45 +0700",
+      "createAt": "2026-12-08T09:54:45.000Z",
+      "thumbnail_blurhash": "LrJj^t$xE3%L~o$yV[kCogR*s.WB"
+    },
+    {
+      "id": "https://vnexpress.net/dong-cua-15-trung-tam-anh-ngu-ames-5153837.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Đóng cửa 15 trung tâm Anh ngữ AMES",
+      "description": "15 cơ sở Anh ngữ AMES tại Hà Nội, Nghệ An, Đà Nẵng đã và sẽ đóng cửa, do gánh nặng chi phí, không cân đối được dòng tiền.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/wm1-wm1-1796719701968-ad45b18140ff-8068-9890-1796722945.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=XUKUxIklO_ayrzvjFg29wA",
+      "link": "https://vnexpress.net/dong-cua-15-trung-tam-anh-ngu-ames-5153837.html",
+      "published_at": "Tue, 08 Dec 2026 17:00:19 +0700",
+      "createAt": "2026-12-08T10:00:19.000Z",
+      "thumbnail_blurhash": "LoAxlzRi$vWrysadn#j[t+n%t9j?"
+    },
+    {
+      "id": "https://vnexpress.net/luat-su-khong-the-de-nguoi-the-chap-nha-ganh-hau-qua-tu-khoan-vay-cua-shark-thuy-5153787.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Luật sư: Không thể để người thế chấp nhà gánh hậu quả từ khoản vay của Shark Thủy",
+      "description": "Tưởng chỉ cho Shark Thủy \"mượn\" nhà 1-2 năm để hưởng lãi, nhiều nhà đầu tư nay đối diện nguy cơ mất nhà vì tài sản đã bị công ty đem thế chấp vay tiền.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/wm1-wm1-9427c6d83944b91ae0556-1796-3520-1311-1796721926.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=odpWf-Q3OvIVG3Qo6EdPzw",
+      "link": "https://vnexpress.net/luat-su-khong-the-de-nguoi-the-chap-nha-ganh-hau-qua-tu-khoan-vay-cua-shark-thuy-5153787.html",
+      "published_at": "Tue, 08 Dec 2026 17:12:57 +0700",
+      "createAt": "2026-12-08T10:12:57.000Z",
+      "thumbnail_blurhash": "LtHxydocotRk~Tt7kBkCxuoLs,xb"
+    }
+  ]
 }
