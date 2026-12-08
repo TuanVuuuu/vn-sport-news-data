@@ -388,5 +388,31 @@
     "published_at": "Tue, 08 Dec 2026 11:03:16 +0700",
     "createAt": "2026-12-08T04:03:16.000Z",
     "thumbnail_blurhash": "L58zlgDNt.9ZITIVRjxv01~qMwEN"
+  },
+  {
+    "id": "https://vnexpress.net/tom-cruise-duoc-de-cu-qua-cau-vang-sau-5-nam-tra-lai-cup-5153612.html",
+    "category_id": "entertainment",
+    "category_name": "Giải trí",
+    "source": "VnExpress",
+    "title": "Tom Cruise được đề cử Quả Cầu Vàng sau 5 năm trả lại cúp",
+    "description": "Tom Cruise nhận đề cử Quả Cầu Vàng 2027 với phim \"Digger\", 5 năm sau khi anh trả lại giải thưởng giữa những tranh cãi về đơn vị tổ chức.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/08/afp-c8zz8uf-v1-highres-britain-8652-8691-1796699463.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TRsE115kVbA2cUgjPIvV4g",
+    "link": "https://vnexpress.net/tom-cruise-duoc-de-cu-qua-cau-vang-sau-5-nam-tra-lai-cup-5153612.html",
+    "published_at": "Tue, 08 Dec 2026 11:34:15 +0700",
+    "createAt": "2026-12-08T04:34:15.000Z",
+    "thumbnail_blurhash": "L8B{.u%44rN3}_t7SxRk9Xk9%fax"
+  },
+  {
+    "id": "https://vnexpress.net/ao-khoac-michael-jackson-o-mv-thriller-hon-13-trieu-usd-5153549.html",
+    "category_id": "entertainment",
+    "category_name": "Giải trí",
+    "source": "VnExpress",
+    "title": "Áo khoác Michael Jackson ở MV 'Thriller' hơn 13 triệu USD",
+    "description": "Áo khoác da của Michael Jackson được gõ búa với mức 13,3 triệu USD, lập kỷ lục trang phục từng xuất hiện trong MV đắt nhất lịch sử đấu giá.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/08/michaeljacksonthrillervideo102-2281-6128-1796701716.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=nOe4bn76rMdTcIMPRjcpnw",
+    "link": "https://vnexpress.net/ao-khoac-michael-jackson-o-mv-thriller-hon-13-trieu-usd-5153549.html",
+    "published_at": "Tue, 08 Dec 2026 11:41:38 +0700",
+    "createAt": "2026-12-08T04:41:38.000Z",
+    "thumbnail_blurhash": "L6A[=m-C0}}]3AOXM{Ee4TadSeD$"
   }
 ]
