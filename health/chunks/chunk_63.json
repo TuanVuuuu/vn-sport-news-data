@@ -1064,5 +1064,44 @@
     "published_at": "Tue, 08 Dec 2026 15:00:00 +0700",
     "createAt": "2026-12-08T08:00:00.000Z",
     "thumbnail_blurhash": "LHJQyU4myDIU~Wf5niMx.Sofs:%L"
+  },
+  {
+    "id": "https://vnexpress.net/mo-noi-soi-khac-vi-phau-thoat-vi-dia-dem-the-nao-5153770.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Mổ nội soi khác vi phẫu thoát vị đĩa đệm thế nào",
+    "description": "Phẫu thuật nội soi và vi phẫu thoát vị đĩa đệm giúp giải ép, bảo tồn chức năng thần kinh nhưng phương tiện quan sát và kỹ thuật tiếp cận tổn thương khác nhau.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/08/nghia-1796717426-1964-1796718100.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=UOY-ttq4W2Y7Z302ERhP3A",
+    "link": "https://vnexpress.net/mo-noi-soi-khac-vi-phau-thoat-vi-dia-dem-the-nao-5153770.html",
+    "published_at": "Tue, 08 Dec 2026 16:00:00 +0700",
+    "createAt": "2026-12-08T09:00:00.000Z",
+    "thumbnail_blurhash": "LIG]zP-:tTS*}}NMt2s,^%%1R4s+"
+  },
+  {
+    "id": "https://vnexpress.net/tieu-ra-mau-canh-bao-benh-gi-5153761.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Tiểu ra máu cảnh báo bệnh gì?",
+    "description": "Tiểu ra máu nhưng không đau, không buốt có thể là dấu hiệu của ung thư bàng quang, ung thư thận hoặc các bệnh lý cầu thận.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/08/hinh-pr-1796714386-4440-1796714430.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=YFJSP0TcPy90DNO32Z8C8A",
+    "link": "https://vnexpress.net/tieu-ra-mau-canh-bao-benh-gi-5153761.html",
+    "published_at": "Tue, 08 Dec 2026 16:00:00 +0700",
+    "createAt": "2026-12-08T09:00:00.000Z",
+    "thumbnail_blurhash": "LZN,[34o4TM|~qRPt7WBi^IUX9WE"
+  },
+  {
+    "id": "https://vnexpress.net/say-thai-lien-tiep-do-bien-the-gene-5153604.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Sảy thai liên tiếp do biến thể gene",
+    "description": "Chị Hạnh, 31 tuổi, mang biến thể gene PAI-1, hai lần sảy thai liên tiếp, được bác sĩ phối hợp đa chuyên khoa thụ tinh ống nghiệm và giữ thai thành công.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/08/anh-1796699326-4146-1796699365.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=VctXnrZ11ZOs9yvadVJs-A",
+    "link": "https://vnexpress.net/say-thai-lien-tiep-do-bien-the-gene-5153604.html",
+    "published_at": "Tue, 08 Dec 2026 16:00:00 +0700",
+    "createAt": "2026-12-08T09:00:00.000Z",
+    "thumbnail_blurhash": "LGHCf@kD0hWA~nM_=]IU^YM|Iqof"
   }
 ]
