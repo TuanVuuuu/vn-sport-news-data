@@ -1246,5 +1246,31 @@
     "published_at": "Tue, 08 Dec 2026 16:20:30 +0700",
     "createAt": "2026-12-08T09:20:30.000Z",
     "thumbnail_blurhash": "L8EL~F005T}@0zxC-Vbw5,?GVs9v"
+  },
+  {
+    "id": "https://vnexpress.net/chay-nha-hang-dang-xay-o-trung-tam-pleiku-5153836.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Cháy nhà hàng đang xây ở trung tâm Pleiku",
+    "description": "Đám cháy tại công trình nhà hàng rộng hàng trăm mét vuông trên đường bờ kè suối Hội Phú, tạo cột khói cao hàng chục mét, chiều 8/12.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/chaynhahang-1796722840-1831-1796723094.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=X34L5zSeA-6zQq9jFM5wIg&t=image",
+    "link": "https://vnexpress.net/chay-nha-hang-dang-xay-o-trung-tam-pleiku-5153836.html",
+    "published_at": "Tue, 08 Dec 2026 16:54:45 +0700",
+    "createAt": "2026-12-08T09:54:45.000Z",
+    "thumbnail_blurhash": "LrJj^t$xE3%L~o$yV[kCogR*s.WB"
+  },
+  {
+    "id": "https://vnexpress.net/ba-tau-hai-quan-nga-sap-tham-da-nang-5153849.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Ba tàu Hải quân Nga sắp thăm Đà Nẵng",
+    "description": "Biên đội ba tàu thuộc Hạm đội Thái Bình Dương của Hải quân Liên bang Nga với 779 sĩ quan, thủy thủ sẽ thăm xã giao thành phố trong bốn ngày, từ 10 đến 13/12.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/screenshot-at-1796723360-4986-1796723602.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=nk_k-ACpt192oRrXgrib1w",
+    "link": "https://vnexpress.net/ba-tau-hai-quan-nga-sap-tham-da-nang-5153849.html",
+    "published_at": "Tue, 08 Dec 2026 17:03:00 +0700",
+    "createAt": "2026-12-08T10:03:00.000Z",
+    "thumbnail_blurhash": "L{Kn}Jj?j]tR_Nofj]ofXTs;ayWB"
   }
 ]
