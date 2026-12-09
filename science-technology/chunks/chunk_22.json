@@ -1246,5 +1246,18 @@
     "published_at": "Wed, 09 Dec 2026 08:05:00 +0700",
     "createAt": "2026-12-09T01:05:00.000Z",
     "thumbnail_blurhash": "LLMG*RIUqGIp~V%Mo$xuRh%g.TtR"
+  },
+  {
+    "id": "https://vnexpress.net/ben-trong-trung-tam-du-lieu-ai-cua-viettel-5153935.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Bên trong trung tâm dữ liệu AI của Viettel",
+    "description": "AI Data Center, vừa được Viettel khai trương, chứa hệ thống máy chủ công suất cao, dàn mát tương đương hàng nghìn tấn lạnh, phục vụ xử lý dữ liệu và huấn luyện trí tuệ nhân tạo.",
+    "thumbnail_url": "https://i1-vnexpress.vnecdn.net/2026/12/09/wm1-lq-1796751769.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=w9Zn0QLPrC7khHsYQJBWqw",
+    "link": "https://vnexpress.net/ben-trong-trung-tam-du-lieu-ai-cua-viettel-5153935.html",
+    "published_at": "Wed, 09 Dec 2026 05:30:00 +0700",
+    "createAt": "2026-12-08T22:30:00.000Z",
+    "thumbnail_blurhash": "L6B|a2DNnMIn0NS2t6M|H;?wIoo4"
   }
 ]
