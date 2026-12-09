@@ -1,5 +1,5 @@
 {
-  "total_articles": 2200,
+  "total_articles": 2201,
   "files": [
     "chunk_1.json",
     "chunk_2.json",
@@ -22,7 +22,8 @@
     "chunk_19.json",
     "chunk_20.json",
     "chunk_21.json",
-    "chunk_22.json"
+    "chunk_22.json",
+    "chunk_23.json"
   ],
   "channel": {
     "title": "Khoa học công nghệ - VnExpress RSS",
@@ -31,7 +32,7 @@
     "copyright": "",
     "logo_url": "https://s.vnecdn.net/vnexpress/i/v20/logos/vne_logo_rss.png",
     "link": "https://vnexpress.net/rss/khoa-hoc-cong-nghe.rss",
-    "last_updated": "Wed, 09 Dec 2026 13:41:10 +0700"
+    "last_updated": "Wed, 09 Dec 2026 15:51:31 +0700"
   },
-  "last_updated": "2026-12-09T08:51:30.186Z"
+  "last_updated": "2026-12-09T09:01:43.284Z"
 }
