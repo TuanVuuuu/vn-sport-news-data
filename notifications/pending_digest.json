@@ -1,3 +1,56 @@
 {
-  "featured": []
+  "featured": [
+    {
+      "id": "https://vnexpress.net/noi-an-nghi-cua-cha-vua-gia-long-5153178.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Nơi an nghỉ của cha vua Gia Long",
+      "description": "Lăng Cơ Thánh nằm sát sông Hương, là nơi an nghỉ của Hưng Tổ Hiếu Khang Hoàng đế Nguyễn Phúc Luân (1733-1765), cha của vua Gia Long.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/wm1-07-1796613458-1796613541.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=pGbrFdc8a5RAHk32fmFDvg",
+      "link": "https://vnexpress.net/noi-an-nghi-cua-cha-vua-gia-long-5153178.html",
+      "published_at": "Wed, 09 Dec 2026 00:00:00 +0700",
+      "createAt": "2026-12-08T17:00:00.000Z",
+      "thumbnail_blurhash": "L4C%m4JN00~WG%vr.O5g5O%0=$KH"
+    },
+    {
+      "id": "https://vnexpress.net/thach-thuc-neu-ha-noi-mien-phi-xe-buyt-toan-thanh-pho-5153566.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Thách thức nếu Hà Nội miễn phí xe buýt toàn thành phố",
+      "description": "Miễn phí vé xe buýt 3-5 năm có thể giúp tăng hành khách, giảm xe cá nhân, nhưng Hà Nội cần mở rộng mạng lưới, nâng chất lượng dịch vụ và bảo đảm kinh phí.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/wm1-wm1-xe-cha-y-xa-ng-die-n-o-phu-8326-9701-1796778358.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=A5W_BvohEg3wPIhgXoCHnQ",
+      "link": "https://vnexpress.net/thach-thuc-neu-ha-noi-mien-phi-xe-buyt-toan-thanh-pho-5153566.html",
+      "published_at": "Wed, 09 Dec 2026 04:00:00 +0700",
+      "createAt": "2026-12-08T21:00:00.000Z",
+      "thumbnail_blurhash": "L5Csy@_L00?cNE-:9X9ZMfr^559Y"
+    },
+    {
+      "id": "https://vnexpress.net/de-xuat-lap-quy-hoach-san-bay-cao-bang-cong-suat-2-trieu-hanh-khach-5153974.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Đề xuất lập quy hoạch sân bay Cao Bằng công suất 2 triệu hành khách",
+      "description": "Cảng hàng không quốc tế Cao Bằng được đề xuất lập quy hoạch chi tiết với định hướng công suất 2 triệu khách mỗi năm vào năm 2050, trên diện tích khoảng 500 ha.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/dsc08731-hdr-pano-1796776796-9701-1796776865.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=JBBzS_vzCprfWanlDzpWwQ",
+      "link": "https://vnexpress.net/de-xuat-lap-quy-hoach-san-bay-cao-bang-cong-suat-2-trieu-hanh-khach-5153974.html",
+      "published_at": "Wed, 09 Dec 2026 10:56:12 +0700",
+      "createAt": "2026-12-09T03:56:12.000Z",
+      "thumbnail_blurhash": "LuE|3mxa%2ay_4xtx]ay-?xYofj["
+    },
+    {
+      "id": "https://vnexpress.net/ky-thu-11-tuoi-doat-hc-vang-dai-hoi-the-thao-toan-quoc-5154089.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Kỳ thủ 11 tuổi đoạt HC vàng Đại hội Thể thao Toàn quốc",
+      "description": "Kỳ thủ 11 tuổi Nguyễn Thị Phương Anh cùng đồng đội Nguyễn Anh Bảo Thy bất ngờ giúp cờ vua Nghệ An giành HC vàng cờ nhanh đôi nữ tại Đại hội Thể thao toàn quốc 2026.",
+      "thumbnail_url": "https://vcdn1-thethao.vnecdn.net/2026/12/09/phu-o-ng-anh-1796786723-2028-1796786913.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=WOXtbyoaNfDIo65su2lIUw",
+      "link": "https://vnexpress.net/ky-thu-11-tuoi-doat-hc-vang-dai-hoi-the-thao-toan-quoc-5154089.html",
+      "published_at": "Wed, 09 Dec 2026 11:31:41 +0700",
+      "createAt": "2026-12-09T04:31:41.000Z",
+      "thumbnail_blurhash": "LLLCkx_2M}V@qFrrW=%K?cRPR:%L"
+    }
+  ]
 }
