@@ -271,5 +271,31 @@
     "published_at": "Wed, 09 Dec 2026 13:43:47 +0700",
     "createAt": "2026-12-09T06:43:47.000Z",
     "thumbnail_blurhash": "LzK-|Qe,yDx]?wogkDozofj@RjWB"
+  },
+  {
+    "id": "https://vnexpress.net/vn-index-tang-gan-30-diem-5154286.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "VN-Index tăng gần 30 điểm",
+    "description": "Thông tin Việt Nam - Mỹ hoàn tất đàm phán Hiệp định Thương mại đối ứng kích hoạt nhịp tăng 29 điểm, cắt chuỗi giảm hai phiên liên tiếp.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/09/233A8061-9301-1796804706.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=nyljzGzCHkChIhJoixUzNg",
+    "link": "https://vnexpress.net/vn-index-tang-gan-30-diem-5154286.html",
+    "published_at": "Wed, 09 Dec 2026 15:39:16 +0700",
+    "createAt": "2026-12-09T08:39:16.000Z",
+    "thumbnail_blurhash": "LPDTF$N3XSoy0K%LR$t7_4IUM^k7"
+  },
+  {
+    "id": "https://vnexpress.net/tp-hcm-de-lai-gan-1-400-ty-dong-co-tuc-cho-becamex-5153886.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "TP HCM để lại gần 1.400 tỷ đồng cổ tức cho Becamex",
+    "description": "TP HCM bổ sung gần 1.400 tỷ đồng vốn nhà nước cho Becamex từ nguồn cổ tức bằng cổ phiếu, tạo nguồn lực cho doanh nghiệp đầu tư cao tốc TP HCM - Thủ Dầu Một - Chơn Thành và Vành đai 4.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/cao-toc-tp-hcm-chon-thanh-1796-7460-4326-1796802751.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TT-AUX1uJxXDqcEWVvYZlw",
+    "link": "https://vnexpress.net/tp-hcm-de-lai-gan-1-400-ty-dong-co-tuc-cho-becamex-5153886.html",
+    "published_at": "Wed, 09 Dec 2026 16:17:45 +0700",
+    "createAt": "2026-12-09T09:17:45.000Z",
+    "thumbnail_blurhash": "LCCGPufBxsNE~pbHWAWF%3oNWBRQ"
   }
 ]
