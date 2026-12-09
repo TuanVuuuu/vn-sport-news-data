@@ -1,3 +1,17 @@
 {
-  "featured": []
+  "featured": [
+    {
+      "id": "https://vnexpress.net/vi-sao-thai-lan-lo-viet-nam-vuot-ve-du-lich-5153482.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Vì sao Thái Lan lo Việt Nam vượt về du lịch?",
+      "description": "Khoảng cách khách quốc tế giữa Việt Nam và Thái Lan thu hẹp từ gần 22 triệu lượt năm 2019 xuống còn 6,7 triệu lượt sau 11 tháng năm 2026, khiến giới du lịch Thái Lan lo ngại.",
+      "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2026/12/08/233a0389-1796663653-9209-1796663783.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=XQRBd_n6nv-KnYlOoTPWlQ",
+      "link": "https://vnexpress.net/vi-sao-thai-lan-lo-viet-nam-vuot-ve-du-lich-5153482.html",
+      "published_at": "Wed, 09 Dec 2026 07:06:32 +0700",
+      "createAt": "2026-12-09T00:06:32.000Z",
+      "thumbnail_blurhash": "LIHTm[^6$i~B^Sr=sXxbs?Rk$kxv"
+    }
+  ]
 }
