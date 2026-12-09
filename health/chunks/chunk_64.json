@@ -440,5 +440,31 @@
     "published_at": "Wed, 09 Dec 2026 17:00:00 +0700",
     "createAt": "2026-12-09T10:00:00.000Z",
     "thumbnail_blurhash": "LSKU7q^,T1tP_N-=WYV@-=Rh9YjI"
+  },
+  {
+    "id": "https://vnexpress.net/90-trieu-nguoi-dan-viet-nam-da-kham-suc-khoe-dinh-ky-mien-phi-5154331.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "90 triệu người dân Việt Nam đã khám sức khỏe định kỳ miễn phí",
+    "description": "Khoảng 90 triệu người đã khám sức khỏe định kỳ, sàng lọc bệnh miễn phí, Bộ Y tế đặt mục tiêu nâng tỷ lệ bao phủ lên 95% vào cuối năm 2026.",
+    "thumbnail_url": "https://i1-suckhoe.vnecdn.net/2026/12/09/233a5157-1796815606-2824-1796815611.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1KWTxX3Xg3twUNvoTCaRHw",
+    "link": "https://vnexpress.net/90-trieu-nguoi-dan-viet-nam-da-kham-suc-khoe-dinh-ky-mien-phi-5154331.html",
+    "published_at": "Wed, 09 Dec 2026 18:26:51 +0700",
+    "createAt": "2026-12-09T11:26:51.000Z",
+    "thumbnail_blurhash": "LGGH@_-;m*o}~q~VNHRPS~x]OZnk"
+  },
+  {
+    "id": "https://vnexpress.net/benh-nhan-ung-thu-giam-thoi-gian-dieu-tri-nho-thuoc-tiem-duoi-da-5154357.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Bệnh nhân ung thư giảm thời gian điều trị nhờ thuốc tiêm dưới da",
+    "description": "Thay vì truyền thuốc qua đường tĩnh mạch kéo dài, một số bệnh nhân ung thư có thể được tiêm kháng thể đơn dòng dưới da trong khoảng 7 phút, sau đó theo dõi và về nhà trong ngày.",
+    "thumbnail_url": "https://i1-suckhoe.vnecdn.net/2026/12/09/233a3259-1796814176-6857-1796814247.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=FiLBTSor_jD1RQW5SbpKVw",
+    "link": "https://vnexpress.net/benh-nhan-ung-thu-giam-thoi-gian-dieu-tri-nho-thuoc-tiem-duoi-da-5154357.html",
+    "published_at": "Wed, 09 Dec 2026 18:27:18 +0700",
+    "createAt": "2026-12-09T11:27:18.000Z",
+    "thumbnail_blurhash": "LZHxmQxst7%N_4%NoIt8xutSRiof"
   }
 ]
