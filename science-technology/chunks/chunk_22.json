@@ -1259,5 +1259,44 @@
     "published_at": "Wed, 09 Dec 2026 05:30:00 +0700",
     "createAt": "2026-12-08T22:30:00.000Z",
     "thumbnail_blurhash": "L6B|a2DNnMIn0NS2t6M|H;?wIoo4"
+  },
+  {
+    "id": "https://vnexpress.net/chu-tich-microsoft-ai-dang-dan-vuot-tam-kiem-soat-cua-chung-ta-5154057.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Chủ tịch Microsoft: 'AI đang dần vượt tầm kiểm soát của chúng ta'",
+    "description": "Chủ tịch Microsoft Brad Smith cho rằng con người có thể sớm mất kiểm soát AI và kêu gọi ban hành các quy định về an toàn ngay năm sau.",
+    "thumbnail_url": "https://i1-vnexpress.vnecdn.net/2026/12/09/1817Summit20191008DD1260x840-1-2662-2842-1796788733.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=H33bsQ2IEr7oATL0Z427-w",
+    "link": "https://vnexpress.net/chu-tich-microsoft-ai-dang-dan-vuot-tam-kiem-soat-cua-chung-ta-5154057.html",
+    "published_at": "Wed, 09 Dec 2026 12:00:00 +0700",
+    "createAt": "2026-12-09T05:00:00.000Z",
+    "thumbnail_blurhash": "LXLNld-o?c?v_4xuE1WY9FkCR5n%"
+  },
+  {
+    "id": "https://vnexpress.net/fpt-telecom-international-bat-dau-phan-phoi-internet-ve-tinh-starlink-5154110.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "FPT Telecom International bắt đầu phân phối Internet vệ tinh Starlink",
+    "description": "FPT Telecom International (FTI) giới thiệu Internet vệ tinh Starlink cho doanh nghiệp Việt với cơ chế phân bổ dung lượng còn dư sang kỳ tiếp theo, dùng chung dung lượng cho nhiều điểm kết nối.",
+    "thumbnail_url": "https://i1-vnexpress.vnecdn.net/2026/12/09/oahhh-1796790827-9350-1796790838.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=RTkDMwfazGJF5MbxZw300Q",
+    "link": "https://vnexpress.net/fpt-telecom-international-bat-dau-phan-phoi-internet-ve-tinh-starlink-5154110.html",
+    "published_at": "Wed, 09 Dec 2026 12:00:00 +0700",
+    "createAt": "2026-12-09T05:00:00.000Z",
+    "thumbnail_blurhash": "LGAv;2D*-oM|~VNGoyWC%0WCR*kC"
+  },
+  {
+    "id": "https://vnexpress.net/mo-hinh-giup-robot-hinh-nguoi-nem-bong-ro-chinh-xac-100-5153631.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Mô hình giúp robot hình người ném bóng rổ chính xác 100%",
+    "description": "AnyShot cho phép robot hình người ném bóng rổ với độ chính xác 100% trong 50 cú ném liên tiếp từ vị trí khác nhau trên sân.",
+    "thumbnail_url": "https://i1-vnexpress.vnecdn.net/2026/12/08/robot-1796708137-1170-1796708229.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=j35o0q_F2Ck4ZcxFtNQPFw&t=image",
+    "link": "https://vnexpress.net/mo-hinh-giup-robot-hinh-nguoi-nem-bong-ro-chinh-xac-100-5153631.html",
+    "published_at": "Wed, 09 Dec 2026 13:00:00 +0700",
+    "createAt": "2026-12-09T06:00:00.000Z",
+    "thumbnail_blurhash": "LKKnVY~p%M-pt7%MWBM|00xtofR*"
   }
 ]
