@@ -167,5 +167,44 @@
     "published_at": "Wed, 09 Dec 2026 10:18:30 +0700",
     "createAt": "2026-12-09T03:18:30.000Z",
     "thumbnail_blurhash": "LEGb9lMI8{kq~p9FkCt79]XSozjb"
+  },
+  {
+    "id": "https://vnexpress.net/nhung-ba-me-hoc-cach-uu-tien-ban-than-5154082.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Những bà mẹ học cách ưu tiên bản thân",
+    "description": "Nhiều năm dành phần lớn thời gian cho con cái, công việc và gia đình, một số phụ nữ sau tuổi 35 bắt đầu đưa việc chăm sóc bản thân trở lại danh sách ưu tiên.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/09/medium-vecteezy-working-mom-wo-1267-8044-1796787034.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=F0JG7uJKfjAZKSSpuD2ISg",
+    "link": "https://vnexpress.net/nhung-ba-me-hoc-cach-uu-tien-ban-than-5154082.html",
+    "published_at": "Wed, 09 Dec 2026 10:00:00 +0700",
+    "createAt": "2026-12-09T03:00:00.000Z",
+    "thumbnail_blurhash": "LEGuwN00%1_4~B56-=xDRjIot8V@"
+  },
+  {
+    "id": "https://vnexpress.net/ai-de-xo-vua-dong-mach-5154021.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Ai dễ xơ vữa động mạch?",
+    "description": "Ngoài người cao tuổi, xơ vữa động mạch cũng có thể xảy ra ở người trẻ có chỉ số cholesterol cao, hút thuốc, béo phì, tăng huyết áp hoặc đái tháo đường.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/09/image003-1796781857-8707-1796781873.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=RPIB2CxnbKbnBikHwRBUzA",
+    "link": "https://vnexpress.net/ai-de-xo-vua-dong-mach-5154021.html",
+    "published_at": "Wed, 09 Dec 2026 11:00:00 +0700",
+    "createAt": "2026-12-09T04:00:00.000Z",
+    "thumbnail_blurhash": "LFNv_M-6T09G_M9vr:jIMv?b%KDh"
+  },
+  {
+    "id": "https://vnexpress.net/du-hoc-sinh-roi-loan-tam-than-o-tuoi-25-5153963.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Du học sinh rối loạn tâm thần ở tuổi 25",
+    "description": "Sau một tháng sang nước ngoài du học, Nam, 25 tuổi, thường xuyên nghe có tiếng nói lạ bên trong tai, hoang tưởng, phải về nước điều trị rối loạn tâm thần.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/09/nam-1796779633-9291-1796779917.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=R4kjWRe8LbNnG0lYd4paDg",
+    "link": "https://vnexpress.net/du-hoc-sinh-roi-loan-tam-than-o-tuoi-25-5153963.html",
+    "published_at": "Wed, 09 Dec 2026 11:00:00 +0700",
+    "createAt": "2026-12-09T04:00:00.000Z",
+    "thumbnail_blurhash": "LXK-a@~X%M9F_MR%f6aeI9xVofW="
   }
 ]
