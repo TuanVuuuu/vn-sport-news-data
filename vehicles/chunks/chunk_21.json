@@ -674,5 +674,31 @@
     "published_at": "Wed, 09 Dec 2026 14:56:21 +0700",
     "createAt": "2026-12-09T07:56:21.000Z",
     "thumbnail_blurhash": "LGD17#.S?uRR?]x^t8D*?v%MtRV["
+  },
+  {
+    "id": "https://vnexpress.net/dau-an-he-sinh-thai-di-chuyen-cua-tmt-group-tai-vnms-2026-5154268.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Dấu ấn hệ sinh thái di chuyển của TMT Group tại VnMS 2026",
+    "description": "Xe máy điện, ôtô điện, xe van chở hàng, trạm sạc và mạng lưới dịch vụ là những điểm nhấn của TMT Group tại triển lãm Vietnam Mobility Show 2026.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/3-1796804096-8032-1796804229.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=i_WOPYCqJX5wETc8q5qIAA",
+    "link": "https://vnexpress.net/dau-an-he-sinh-thai-di-chuyen-cua-tmt-group-tai-vnms-2026-5154268.html",
+    "published_at": "Wed, 09 Dec 2026 15:30:00 +0700",
+    "createAt": "2026-12-09T08:30:00.000Z",
+    "thumbnail_blurhash": "LbGl@-^%o3xu.A?GtQWW_4$~oct7"
+  },
+  {
+    "id": "https://vnexpress.net/tien-ich-cong-nghe-tren-vinfast-vf-8-the-he-moi-5154189.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Tiện ích công nghệ trên VinFast VF 8 thế hệ mới",
+    "description": "Trợ lý ảo tiếng Việt, quản lý xe từ xa, khả năng cập nhật phần mềm không dây trên VF 8 thế hệ mới hứa hẹn mang đến sự thuận tiện trong quá trình sử dụng.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/1-1796801121-2494-1796801162.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=3UvaTpKc7KFinZYWP7-WQA",
+    "link": "https://vnexpress.net/tien-ich-cong-nghe-tren-vinfast-vf-8-the-he-moi-5154189.html",
+    "published_at": "Wed, 09 Dec 2026 15:30:00 +0700",
+    "createAt": "2026-12-09T08:30:00.000Z",
+    "thumbnail_blurhash": "LUFYZ4~V-:%L%fozR*j[%fxtM{Rj"
   }
 ]
