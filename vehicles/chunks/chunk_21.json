@@ -622,5 +622,57 @@
     "published_at": "Wed, 09 Dec 2026 12:14:01 +0700",
     "createAt": "2026-12-09T05:14:01.000Z",
     "thumbnail_blurhash": "LED9;p01NH_2tR%MbIt600~ptQ9Z"
+  },
+  {
+    "id": "https://vnexpress.net/ceo-ferrari-thua-nhan-chon-sai-mau-cho-sieu-xe-dien-5153972.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "CEO Ferrari thừa nhận chọn sai màu cho siêu xe điện",
+    "description": "CEO Benedetto Vigna cho rằng tông màu xanh nhạt không phù hợp thị hiếu châu Âu, nhưng vẫn bảo vệ thiết kế gây tranh cãi của Ferrari Luce.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/FerrariLuce1-1796781586-2088-1796781661.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=eJiV5w5Te0slHiRln1D6Iw",
+    "link": "https://vnexpress.net/ceo-ferrari-thua-nhan-chon-sai-mau-cho-sieu-xe-dien-5153972.html",
+    "published_at": "Wed, 09 Dec 2026 13:48:46 +0700",
+    "createAt": "2026-12-09T06:48:46.000Z",
+    "thumbnail_blurhash": "L9Bfz@}[:h$*0eI;9ut6{HaJPCNa"
+  },
+  {
+    "id": "https://vnexpress.net/suzuki-hut-khach-voi-nhieu-hoat-dong-tai-vietnam-mobility-show-2026-5154194.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Suzuki hút khách với nhiều hoạt động tại Vietnam Mobility Show 2026",
+    "description": "Hàng nghìn lượt khách tham quan và hàng trăm lượt lái thử được ghi nhận tại khu vực của Suzuki trong hai ngày diễn ra triển lãm Vietnam Mobility Show 2026.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/3-1796801340-2291-1796801428.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=2JPlxdPIJ0MlCSTzT0kclQ",
+    "link": "https://vnexpress.net/suzuki-hut-khach-voi-nhieu-hoat-dong-tai-vietnam-mobility-show-2026-5154194.html",
+    "published_at": "Wed, 09 Dec 2026 14:30:00 +0700",
+    "createAt": "2026-12-09T07:30:00.000Z",
+    "thumbnail_blurhash": "LaF6RfxVV[S%~qr=V@NHxwnhobX8"
+  },
+  {
+    "id": "https://vnexpress.net/doi-sang-oto-dien-gia-dinh-tiet-kiem-chi-phi-the-nao-5154188.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Đổi sang ôtô điện, gia đình tiết kiệm chi phí thế nào?",
+    "description": "Tiết kiệm chi phí năng lượng, giảm các hạng mục bảo dưỡng cùng ưu đãi khi mua xe là lợi thế của ôtô điện VinFast cho gia đình.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/2-1796800885-4749-1796801020.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=TUOZuVSj621xdN0pIUuo1g",
+    "link": "https://vnexpress.net/doi-sang-oto-dien-gia-dinh-tiet-kiem-chi-phi-the-nao-5154188.html",
+    "published_at": "Wed, 09 Dec 2026 14:30:00 +0700",
+    "createAt": "2026-12-09T07:30:00.000Z",
+    "thumbnail_blurhash": "LcI#_YxwxBxt_N%MRPWAtoxrxbWY"
+  },
+  {
+    "id": "https://vnexpress.net/nhan-vien-thu-phi-do-xe-duoc-quyen-giam-gia-5153982.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "'Nhân viên thu phí đỗ xe được quyền giảm giá?'",
+    "description": "Đỗ xe hơn hai tiếng mất 150.000 đồng, nhưng nhân viên có quyền giảm 30.000 đồng và nhận tiền qua tài khoản cá nhân.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/img34822-1796801429-3957-1796802743.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=lYY_zP_MC1puu-BLEBvqAA",
+    "link": "https://vnexpress.net/nhan-vien-thu-phi-do-xe-duoc-quyen-giam-gia-5153982.html",
+    "published_at": "Wed, 09 Dec 2026 14:56:21 +0700",
+    "createAt": "2026-12-09T07:56:21.000Z",
+    "thumbnail_blurhash": "LGD17#.S?uRR?]x^t8D*?v%MtRV["
   }
 ]
