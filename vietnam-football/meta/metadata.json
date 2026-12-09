@@ -1,5 +1,5 @@
 {
-  "total_articles": 6100,
+  "total_articles": 6101,
   "files": [
     "chunk_1.json",
     "chunk_2.json",
@@ -61,7 +61,8 @@
     "chunk_58.json",
     "chunk_59.json",
     "chunk_60.json",
-    "chunk_61.json"
+    "chunk_61.json",
+    "chunk_62.json"
   ],
   "channel": {
     "title": "Bóng đá Việt Nam",
@@ -70,7 +71,7 @@
     "copyright": "Thể thao 247",
     "logo_url": "https://thethao247.vn/frontend/images/logo.png",
     "link": "https://thethao247.vn",
-    "last_updated": "Wed, 09 Dec 2026 22:21:01 +0700"
+    "last_updated": "Wed, 09 Dec 2026 22:31:24 +0700"
   },
-  "last_updated": "2026-12-09T15:21:01.728Z"
+  "last_updated": "2026-12-09T15:31:25.892Z"
 }
