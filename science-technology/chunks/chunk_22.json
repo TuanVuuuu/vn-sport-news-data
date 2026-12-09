@@ -1233,5 +1233,18 @@
     "published_at": "Wed, 09 Dec 2026 07:00:00 +0700",
     "createAt": "2026-12-09T00:00:00.000Z",
     "thumbnail_blurhash": "LIAvwr4ooc%L~W9GSKt5%3Rks:s,"
+  },
+  {
+    "id": "https://vnexpress.net/tai-sao-go-aa-lai-thanh-a-5153076.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Tại sao gõ 'aa' lại thành 'â'?",
+    "description": "Gõ \"aa\" thành \"â\" là một phần của kiểu gõ Telex quen thuộc với người Việt, nhưng quy tắc này vốn không sinh ra cho máy tính hay điện thoại.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/Thumb-Telex-1796602193.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=b9BMWJoPNZA1PmZaDLYQEA",
+    "link": "https://vnexpress.net/tai-sao-go-aa-lai-thanh-a-5153076.html",
+    "published_at": "Wed, 09 Dec 2026 08:05:00 +0700",
+    "createAt": "2026-12-09T01:05:00.000Z",
+    "thumbnail_blurhash": "LLMG*RIUqGIp~V%Mo$xuRh%g.TtR"
   }
 ]
