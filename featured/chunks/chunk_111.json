@@ -752,5 +752,70 @@
     "published_at": "Thu, 10 Dec 2026 16:42:06 +0700",
     "createAt": "2026-12-10T09:42:06.000Z",
     "thumbnail_blurhash": "LhC@X2j?azM{?wt6a}M{-;oebIRj"
+  },
+  {
+    "id": "https://vnexpress.net/khanh-hoa-du-kien-lap-phuong-van-phong-5154745.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Khánh Hòa dự kiến lập phường Vân Phong",
+    "description": "Phường Vân Phong dự kiến hình thành từ 6 xã, phường và một phần diện tích, dân số của hai đơn vị hành chính cấp xã, với quy mô dân số gần 240.000 người.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/10/vanphong12-1796894235-2165-1796894267.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=NiQ178gyRTVYrVWRn-I0sg",
+    "link": "https://vnexpress.net/khanh-hoa-du-kien-lap-phuong-van-phong-5154745.html",
+    "published_at": "Thu, 10 Dec 2026 16:43:01 +0700",
+    "createAt": "2026-12-10T09:43:01.000Z",
+    "thumbnail_blurhash": "L*GS_x%0a}of.At6oJof%2flj?j["
+  },
+  {
+    "id": "https://vnexpress.net/viet-nam-se-thao-go-vuong-mac-ve-thue-cho-kieu-bao-ve-an-tet-5154744.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Việt Nam sẽ tháo gỡ vướng mắc về thuế cho kiều bào về ăn Tết",
+    "description": "Bộ Ngoại giao cho hay cơ quan chức năng Việt Nam sẽ hỗ trợ, xử lý các vướng mắc về thuế, tạo thuận lợi cho kiều bào về nước đón Tết.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/10/25412-1796895926-1166-1796895982.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=WeW0Gqh5unaG4HzMcl5znw",
+    "link": "https://vnexpress.net/viet-nam-se-thao-go-vuong-mac-ve-thue-cho-kieu-bao-ve-an-tet-5154744.html",
+    "published_at": "Thu, 10 Dec 2026 17:10:17 +0700",
+    "createAt": "2026-12-10T10:10:17.000Z",
+    "thumbnail_blurhash": "LnN99PxcK-JGx^rws.KjN$jXn#tL"
+  },
+  {
+    "id": "https://vnexpress.net/dien-mao-cau-hinh-la-dua-tren-song-sai-gon-khi-len-den-5154383.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Diện mạo cầu hình lá dừa trên sông Sài Gòn khi lên đèn",
+    "description": "Cầu đi bộ hình lá dừa nối bến Bạch Đằng với Thủ Thiêm, đang lắp đặt lan can, trải nhựa, thử chiếu sáng mỹ thuật... để đưa vào hoạt động Tết Nguyên đán 2027.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/10/collage-maker-1796879881.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=UqVgPpdJm5aGt--awLsO7Q",
+    "link": "https://vnexpress.net/dien-mao-cau-hinh-la-dua-tren-song-sai-gon-khi-len-den-5154383.html",
+    "published_at": "Thu, 10 Dec 2026 18:00:00 +0700",
+    "createAt": "2026-12-10T11:00:00.000Z",
+    "thumbnail_blurhash": "LBBWG3CzK4X5~UOnS}XRD*rFbFWC"
+  },
+  {
+    "id": "https://vnexpress.net/man-utd-dong-y-sang-viet-nam-thi-dau-he-2027-5154779.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Man Utd đồng ý sang Việt Nam thi đấu hè 2027",
+    "description": "Man Utd đạt thỏa thuận sang Việt Nam du đấu hè 2027, trong đó có trận gặp PSG, tại sân mới ở Hà Nội với sức chứa dự kiến 135.000 chỗ.",
+    "thumbnail_url": "https://vcdn1-thethao.vnecdn.net/2026/12/10/man-utd-da-i-tha-ng-1796901941-7905-1796902065.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=53honD58WJlN0lkisAnVbw",
+    "link": "https://vnexpress.net/man-utd-dong-y-sang-viet-nam-thi-dau-he-2027-5154779.html",
+    "published_at": "Thu, 10 Dec 2026 18:33:27 +0700",
+    "createAt": "2026-12-10T11:33:27.000Z",
+    "thumbnail_blurhash": "LIEwI6V[5+}Y0|SgjFN[65S1$jS3"
+  },
+  {
+    "id": "https://vnexpress.net/ba-anh-em-khai-tu-8-nguoi-than-chiem-nha-77-ty-dong-bi-tuyen-an-nang-5154773.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Ba anh em khai tử 8 người thân, chiếm nhà 77 tỷ đồng bị tuyên án nặng",
+    "description": "Ông Võ Doãn Tấn lĩnh án chung thân, hai em gái mỗi người 30 năm tù vì làm giả giấy tờ, tìm cách tuyên bố 8 người thân đã chết để chiếm đoạt căn nhà thừa kế trị giá 77 tỷ đồng.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/10/2aoborixhf08ygs7rq6jpzofgbpxiv-1136-6215-1796901744.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=cCPyKSXB3IvHKPvK9tl7hg",
+    "link": "https://vnexpress.net/ba-anh-em-khai-tu-8-nguoi-than-chiem-nha-77-ty-dong-bi-tuyen-an-nang-5154773.html",
+    "published_at": "Thu, 10 Dec 2026 18:34:55 +0700",
+    "createAt": "2026-12-10T11:34:55.000Z",
+    "thumbnail_blurhash": "LHCPr5EF4p^],7xSt7IbVVoY%LE5"
   }
 ]
