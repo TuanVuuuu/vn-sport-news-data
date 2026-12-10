@@ -609,5 +609,31 @@
     "published_at": "Thu, 10 Dec 2026 14:00:00 +0700",
     "createAt": "2026-12-10T07:00:00.000Z",
     "thumbnail_blurhash": "LKG[NC~ptS%gI:xaM|odJBxtM{NG"
+  },
+  {
+    "id": "https://vnexpress.net/viet-nam-vuot-thai-lan-ve-luong-khach-trung-quoc-5154193.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "Việt Nam vượt Thái Lan về lượng khách Trung Quốc",
+    "description": "Trong 11 tháng, Việt Nam đón 4,82 triệu lượt khách Trung Quốc, vượt Thái Lan, nơi lượng khách này chững lại vì lo ngại an toàn và thiếu chuyến bay.",
+    "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2026/12/09/8b6db3e5-b3ecb23febe0043887e-c-5645-4678-1796804088.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=X0_FLRDpHGh6PX604VYXSA",
+    "link": "https://vnexpress.net/viet-nam-vuot-thai-lan-ve-luong-khach-trung-quoc-5154193.html",
+    "published_at": "Thu, 10 Dec 2026 00:00:00 +0700",
+    "createAt": "2026-12-09T17:00:00.000Z",
+    "thumbnail_blurhash": "LAAvqZyDR.n+~XT0jcIo%$T0$*t7"
+  },
+  {
+    "id": "https://vnexpress.net/hat-karaoke-tren-tau-ha-noi-hai-phong-5154649.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "Hát karaoke trên tàu Hà Nội - Hải Phòng",
+    "description": "Tuyến Hà Nội - Hải Phòng được trang bị thêm hai toa có quầy bar, tủ sách, góc check in và màn hình karaoke cho khách hát miễn phí.",
+    "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2026/12/10/1796887347094bb69a3e9d92f1a4dd-8944-4579-1796887816.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=PDkWjByiZ4G3_vGomaksPA",
+    "link": "https://vnexpress.net/hat-karaoke-tren-tau-ha-noi-hai-phong-5154649.html",
+    "published_at": "Thu, 10 Dec 2026 16:09:06 +0700",
+    "createAt": "2026-12-10T09:09:06.000Z",
+    "thumbnail_blurhash": "L8HUOh0067AX=epcq]}sD4-;i_M|"
   }
 ]
