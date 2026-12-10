@@ -1064,5 +1064,57 @@
     "published_at": "Thu, 10 Dec 2026 07:13:08 +0700",
     "createAt": "2026-12-10T00:13:08.000Z",
     "thumbnail_blurhash": "L78zor$xIoxa~WoGV?bJtSRixWj?"
+  },
+  {
+    "id": "https://vnexpress.net/bieu-tinh-truoc-quoc-hoi-israel-phan-doi-lat-ghe-ong-netanyahu-5154422.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Biểu tình trước quốc hội Israel phản đối lật ghế ông Netanyahu",
+    "description": "Hàng trăm người ủng hộ Thủ tướng Benjamin Netanyahu biểu tình bên ngoài quốc hội Israel trong đêm 9/12, phản đối liên minh của Gadi Eisenkot.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/10/netanyahu-jpeg-1796861079-6354-1796861238.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=MLruLPYkHtBhjXguCML-ng",
+    "link": "https://vnexpress.net/bieu-tinh-truoc-quoc-hoi-israel-phan-doi-lat-ghe-ong-netanyahu-5154422.html",
+    "published_at": "Thu, 10 Dec 2026 07:48:26 +0700",
+    "createAt": "2026-12-10T00:48:26.000Z",
+    "thumbnail_blurhash": "L58g]aDOr:-=j2?b-?xa.Aiw?cIU"
+  },
+  {
+    "id": "https://vnexpress.net/be-gai-gui-thu-cho-ong-trump-tu-trai-giam-cua-ice-5154395.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Bé gái gửi thư cho ông Trump từ trại giam của ICE",
+    "description": "Charlotte và mẹ được trả tự do sau khi thu hút sự chú ý vì gửi thư cho ông Trump từ trại giam di trú ở Texas.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/charlotte-jpeg-1796830382-6150-1796830547.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=d4ewQCO0UoYkOqqoDho50A",
+    "link": "https://vnexpress.net/be-gai-gui-thu-cho-ong-trump-tu-trai-giam-cua-ice-5154395.html",
+    "published_at": "Thu, 10 Dec 2026 08:05:58 +0700",
+    "createAt": "2026-12-10T01:05:58.000Z",
+    "thumbnail_blurhash": "LDHTm*TcG=bCCmRRRBwOC*ROxWRh"
+  },
+  {
+    "id": "https://vnexpress.net/nvidia-giam-luong-jensen-huang-con-1-usd-sau-be-boi-tinh-ai-5154450.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Nvidia giảm lương Jensen Huang còn 1 USD sau bê bối tình ái",
+    "description": "Nvidia cắt giảm mức lương cơ bản của CEO Jensen Huang xuống còn 1 USD khi ông được khôi phục chức vụ sau bê bối tình ái.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/10/afp20261203baileynvidiace26120-2421-7598-1796866617.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=j99sDCquyDRfaJC1MJBQCA",
+    "link": "https://vnexpress.net/nvidia-giam-luong-jensen-huang-con-1-usd-sau-be-boi-tinh-ai-5154450.html",
+    "published_at": "Thu, 10 Dec 2026 08:39:10 +0700",
+    "createAt": "2026-12-10T01:39:10.000Z",
+    "thumbnail_blurhash": "L6AcYskV00~V=[E10gs:1On$=EX8"
+  },
+  {
+    "id": "https://vnexpress.net/tong-tu-lenh-campuchia-cam-to-chuc-dam-cuoi-trong-can-cu-quan-su-5154435.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Tổng tư lệnh Campuchia cấm tổ chức đám cưới trong căn cứ quân sự",
+    "description": "Tướng Vong Pisen ban hành lệnh cấm tổ chức đám cưới và sự kiện tư nhân tại mọi căn cứ quân sự Campuchia, siết chặt an ninh doanh trại.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/10/vong-pisen-1796863553-7601-1796863715.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ZqRtMK0iPLZeeLHa3Ji1eA",
+    "link": "https://vnexpress.net/tong-tu-lenh-campuchia-cam-to-chuc-dam-cuoi-trong-can-cu-quan-su-5154435.html",
+    "published_at": "Thu, 10 Dec 2026 08:53:43 +0700",
+    "createAt": "2026-12-10T01:53:43.000Z",
+    "thumbnail_blurhash": "LTG[Zd0M9@XT.mR4IVtQxujYNGWY"
   }
 ]
