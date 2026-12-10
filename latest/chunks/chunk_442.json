@@ -752,5 +752,57 @@
     "published_at": "Fri, 11 Dec 2026 01:00:00 +0700",
     "createAt": "2026-12-10T18:00:00.000Z",
     "thumbnail_blurhash": "LOKxF[xu?b%M?vRjWBoz~qofD%Rk"
+  },
+  {
+    "id": "https://vnexpress.net/nhung-thuc-pham-giup-xuong-chac-khoe-5154265.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "Những thực phẩm giúp xương chắc khỏe",
+    "description": "Ăn đậu phụ, sữa, sữa chua giúp bổ sung canxi cùng các dưỡng chất góp phần duy trì mật độ xương, giảm nguy cơ suy yếu xương khi tuổi tác tăng lên.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/09/dau-den-1796803386.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=o0pTfupSUPyk9G6Fxs-lXg",
+    "link": "https://vnexpress.net/nhung-thuc-pham-giup-xuong-chac-khoe-5154265.html",
+    "published_at": "Fri, 11 Dec 2026 02:00:00 +0700",
+    "createAt": "2026-12-10T19:00:00.000Z",
+    "thumbnail_blurhash": "LgM~:;-;_M-p$$tRofxt~VV@9vNG"
+  },
+  {
+    "id": "https://vnexpress.net/chung-cu-song-ca-ty-phan-thiet-co-gia-ban-cao-nhat-gan-29-trieu-dong-mot-m2-5154801.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "Chung cư Sông Cà Ty Phan Thiết có giá bán cao nhất gần 29 triệu đồng một m2",
+    "description": "Tỉnh Lâm Đồng phê duyệt giá bán căn hộ tái định cư tại chung cư Sông Cà Ty Phan Thiết, cao nhất gần 28,85 triệu đồng mỗi m2; còn giá thuê từ 42.344 đồng.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/10/chung-cu-song-ca-ty-1796909875-4085-1796910705.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=uJyNRpIsEq2PAWdjZMh3hw",
+    "link": "https://vnexpress.net/chung-cu-song-ca-ty-phan-thiet-co-gia-ban-cao-nhat-gan-29-trieu-dong-mot-m2-5154801.html",
+    "published_at": "Fri, 11 Dec 2026 02:30:27 +0700",
+    "createAt": "2026-12-10T19:30:27.000Z",
+    "thumbnail_blurhash": "LqDn03t7M_o#%%f7o#fkS+kDogad"
+  },
+  {
+    "id": "https://vnexpress.net/biet-thu-thiet-ke-phan-nhanh-theo-dia-hinh-vuon-cay-5154579.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "Biệt thự thiết kế 'phân nhánh' theo địa hình vườn cây",
+    "description": "Từ nơi nghỉ dưỡng cuối tuần, căn biệt thự được cải tạo thành không gian sống lâu dài với hệ mái vòm đa sắc, bể bơi và vườn cây ăn quả.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/10/1-1796876289.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=7e8k81AwWHCh7s81TBt_lA",
+    "link": "https://vnexpress.net/biet-thu-thiet-ke-phan-nhanh-theo-dia-hinh-vuon-cay-5154579.html",
+    "published_at": "Fri, 11 Dec 2026 02:46:35 +0700",
+    "createAt": "2026-12-10T19:46:35.000Z",
+    "thumbnail_blurhash": "LLH^@T~B0hIqxZWBxZ%0EMRk$%-U"
+  },
+  {
+    "id": "https://vnexpress.net/wgc-gia-vang-kho-giam-manh-nam-toi-tru-khi-co-cu-soc-lon-5154729.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "WGC: 'Giá vàng khó giảm mạnh năm tới, trừ khi có cú sốc lớn'",
+    "description": "Hội đồng Vàng thế giới cho rằng giá vàng có thể phục hồi 10-20% nếu kinh tế xấu đi, hoặc cũng có thể giảm trong biên độ 10% nếu lạm phát dai dẳng.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/10/2017t120000z-rc15829eff50-rtrm-7908-9682-1796910656.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=GlyJfYm5mUbb2sGr2Jr3-g",
+    "link": "https://vnexpress.net/wgc-gia-vang-kho-giam-manh-nam-toi-tru-khi-co-cu-soc-lon-5154729.html",
+    "published_at": "Fri, 11 Dec 2026 02:56:41 +0700",
+    "createAt": "2026-12-10T19:56:41.000Z",
+    "thumbnail_blurhash": "L7AmFwo|02a2tAENRi-m05Iq~8-l"
   }
 ]
