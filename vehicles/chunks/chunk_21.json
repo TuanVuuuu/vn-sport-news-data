@@ -778,5 +778,31 @@
     "published_at": "Thu, 10 Dec 2026 05:00:00 +0700",
     "createAt": "2026-12-09T22:00:00.000Z",
     "thumbnail_blurhash": "L6B{.a}]0|.94T00IT-?01Tx^Qi{"
+  },
+  {
+    "id": "https://vnexpress.net/xe-tesla-lien-tuc-tu-dam-va-sau-khi-nang-cap-phan-mem-5153239.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Xe Tesla liên tục tự đâm va sau khi nâng cấp phần mềm",
+    "description": "Hàng loạt video ghi cảnh xe Tesla đụng dải phân cách, chèn vạch liền và dừng sai luật chỉ vài giờ sau khi hãng tung bản cập nhật FSD V14.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/Tesla2-1796777022-4514-1796777231.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=tPJe8ZK2XVNC8lVpsmLZ3Q",
+    "link": "https://vnexpress.net/xe-tesla-lien-tuc-tu-dam-va-sau-khi-nang-cap-phan-mem-5153239.html",
+    "published_at": "Thu, 10 Dec 2026 08:32:47 +0700",
+    "createAt": "2026-12-10T01:32:47.000Z",
+    "thumbnail_blurhash": "LIH2cs4:00j?_4R+9EkD4max%2%M"
+  },
+  {
+    "id": "https://vnexpress.net/cuoc-dua-phat-trien-robotaxi-toan-cau-5154446.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Cuộc đua phát triển robotaxi toàn cầu",
+    "description": "Mỹ và Trung Quốc dẫn đầu taxi tự lái, trong khi Anh, Đức, Nhật Bản, UAE chạy đua thu hút doanh nghiệp, đón đầu thị trường hàng trăm tỷ USD.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/10/weride-1796865332-8282-1796865490.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=9UVwkTosUYaX3Ywef5AC8w",
+    "link": "https://vnexpress.net/cuoc-dua-phat-trien-robotaxi-toan-cau-5154446.html",
+    "published_at": "Thu, 10 Dec 2026 08:42:05 +0700",
+    "createAt": "2026-12-10T01:42:05.000Z",
+    "thumbnail_blurhash": "L9C%Hk00~oRf%DogNZ4n-UM|xvNG"
   }
 ]
