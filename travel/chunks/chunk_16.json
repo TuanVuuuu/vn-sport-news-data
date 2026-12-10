@@ -531,5 +531,57 @@
     "published_at": "Thu, 10 Dec 2026 08:00:00 +0700",
     "createAt": "2026-12-10T01:00:00.000Z",
     "thumbnail_blurhash": "L*CteFf5Mxt8%%oeV@a}tns.oJWB"
+  },
+  {
+    "id": "https://vnexpress.net/10-dac-san-chau-au-bi-danh-gia-thap-5154337.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "10 đặc sản châu Âu bị đánh giá thấp",
+    "description": "Cháo lúa mạch Latvia, bánh kếp tiết Thụy Điển hay đầu cừu thui Iceland là những đặc sản châu Âu bị thực khách quốc tế đánh giá thấp nhất theo khảo sát của TasteAtlas.",
+    "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2026/12/09/1280px-thorramaturx608-1796833962.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=HqXvc2idr9K1EAdP4x6I0Q",
+    "link": "https://vnexpress.net/10-dac-san-chau-au-bi-danh-gia-thap-5154337.html",
+    "published_at": "Thu, 10 Dec 2026 09:00:00 +0700",
+    "createAt": "2026-12-10T02:00:00.000Z",
+    "thumbnail_blurhash": "LCIg4I%N01~9~D}@E1EMnOnOofI;"
+  },
+  {
+    "id": "https://vnexpress.net/ishowspeed-tro-lai-trung-quoc-choi-mat-chuoc-tap-thai-cuc-quyen-5154168.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "IShowSpeed trở lại Trung Quốc, chơi mạt chược, tập thái cực quyền",
+    "description": "Trở lại Trung Quốc, YouTuber Mỹ IShowSpeed trải nghiệm đời sống thường ngày ở Thượng Hải và Hàng Châu, có buổi phát trực tiếp đạt tới 10 triệu lượt xem.",
+    "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2026/12/09/67ef5702c-a035a8a42a92990a5404-8435-3019-1796797715.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=iiUWC_gR-kY2XNwf7_E3lA",
+    "link": "https://vnexpress.net/ishowspeed-tro-lai-trung-quoc-choi-mat-chuoc-tap-thai-cuc-quyen-5154168.html",
+    "published_at": "Thu, 10 Dec 2026 10:00:00 +0700",
+    "createAt": "2026-12-10T03:00:00.000Z",
+    "thumbnail_blurhash": "LkHxEIxZo}tl~We:X8oz%gozniso"
+  },
+  {
+    "id": "https://vnexpress.net/travel-awards-dua-cac-nha-sang-tao-noi-dung-kham-pha-da-nang-5149419.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "Travel Awards đưa các nhà sáng tạo nội dung khám phá Đà Nẵng",
+    "description": "Travel Awards triển khai chiến dịch Vietnam Now, kết nối các nhà sáng tạo nội dung với hành trình khám phá thiên nhiên, văn hóa và ẩm thực địa phương Đà Nẵng từ ngày 10/12.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/qur-jpg-1796801760-3354-1796806347.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=7fXAKSfkSt94cNMxsYsbIg",
+    "link": "https://vnexpress.net/travel-awards-dua-cac-nha-sang-tao-noi-dung-kham-pha-da-nang-5149419.html",
+    "published_at": "Thu, 10 Dec 2026 10:00:00 +0700",
+    "createAt": "2026-12-10T03:00:00.000Z",
+    "thumbnail_blurhash": "LDA]N?BC0#}XH?WEX8$iOts:s+R+"
+  },
+  {
+    "id": "https://vnexpress.net/ly-son-tu-dao-nui-lua-trieu-nam-den-trung-tam-du-lich-bien-dao-5153839.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "Lý Sơn - từ đảo núi lửa triệu năm đến trung tâm du lịch biển đảo",
+    "description": "21h, khi triều đã rút hẳn trên những gành đá, Mỹ Dung (28 tuổi) rọi đèn dẫn nhóm khách từ TP HCM đi giăng lưới, nhìn những cá đối, cá chim theo con nước mắc lưới nhảy tanh tách trong tiếng reo hò.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/nhoLSnttrncaoAlexCao-179672651-6035-6815-1796727536.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=CjKF3-IXZEdmNIK_QPVgag",
+    "link": "https://vnexpress.net/ly-son-tu-dao-nui-lua-trieu-nam-den-trung-tam-du-lich-bien-dao-5153839.html",
+    "published_at": "Thu, 10 Dec 2026 10:15:00 +0700",
+    "createAt": "2026-12-10T03:15:00.000Z",
+    "thumbnail_blurhash": "LU57P%bIVaoepfaLV@bGW]oyf~WE"
   }
 ]
