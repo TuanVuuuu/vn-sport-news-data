@@ -804,5 +804,31 @@
     "published_at": "Thu, 10 Dec 2026 22:55:37 +0700",
     "createAt": "2026-12-10T15:55:37.000Z",
     "thumbnail_blurhash": "LJDcwK%gMw.T-q4mDix__3S49EV="
+  },
+  {
+    "id": "https://vnexpress.net/via-he-ha-noi-bi-dao-xoi-ngon-ngang-5154747.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Vỉa hè Hà Nội bị đào xới ngổn ngang",
+    "description": "Cuối năm, nhiều tuyến phố tại Hà Nội được chỉnh trang, hạ ngầm kỹ thuật, đất đá bị đào xới, vật liệu xây dựng tràn ra đường gây mất mỹ quan, ảnh hưởng tới việc đi lại của người dân.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/10/wm1-viahe-11-1796893787-1796895196.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=HfxId2_upQf9g_p0Uxr69A",
+    "link": "https://vnexpress.net/via-he-ha-noi-bi-dao-xoi-ngon-ngang-5154747.html",
+    "published_at": "Fri, 11 Dec 2026 00:00:00 +0700",
+    "createAt": "2026-12-10T17:00:00.000Z",
+    "thumbnail_blurhash": "L5CGDKxz00?Z00X8^kaem*$[ITje"
+  },
+  {
+    "id": "https://vnexpress.net/thiet-bi-nang-cap-bom-thong-thuong-thanh-bom-thong-minh-5154376.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Thiết bị nâng cấp bom thông thường thành bom thông minh",
+    "description": "Bộ KIT-250 khi gắn vào bom nguyên bản giúp phi công tăng tầm thả từ cự ly 30- 50 km so với mục tiêu mà không cần đổi góc cũng như hệ thống vũ khí.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/10/huy-copy-1796876338.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=devxeQuZZfsBqur0fgHAHA",
+    "link": "https://vnexpress.net/thiet-bi-nang-cap-bom-thong-thuong-thanh-bom-thong-minh-5154376.html",
+    "published_at": "Fri, 11 Dec 2026 00:00:00 +0700",
+    "createAt": "2026-12-10T17:00:00.000Z",
+    "thumbnail_blurhash": "LAGbr3?aEK?b00M{IoIA~X%MIpIV"
   }
 ]
