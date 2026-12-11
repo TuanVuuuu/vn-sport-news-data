@@ -999,5 +999,44 @@
     "published_at": "Fri, 11 Dec 2026 20:00:00 +0700",
     "createAt": "2026-12-11T13:00:00.000Z",
     "thumbnail_blurhash": "L571HVnKE0tWE0axt7j^Dgo*I.M["
+  },
+  {
+    "id": "https://vnexpress.net/xuat-khau-que-hoa-que-thu-gan-8-000-ty-dong-5154859.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Xuất khẩu quế, hoa quế thu gần 8.000 tỷ đồng",
+    "description": "11 tháng, xuất khẩu quế và hoa quế - một loại gia vị Việt - mang về gần 8.000 tỷ đồng, vượt kỷ lục cả năm ngoái dù lượng hàng bán ra chưa bằng.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/11/screen-shot-at-am-1796948773-3742-1796949073.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=PQt68hLGdKII9fLr1vFw4w",
+    "link": "https://vnexpress.net/xuat-khau-que-hoa-que-thu-gan-8-000-ty-dong-5154859.html",
+    "published_at": "Sat, 12 Dec 2026 00:00:00 +0700",
+    "createAt": "2026-12-11T17:00:00.000Z",
+    "thumbnail_blurhash": "L4FOf500pc^*0r4Wxb571J${~T#S"
+  },
+  {
+    "id": "https://vnexpress.net/bo-tai-chinh-khong-dong-y-tang-gia-ve-so-len-toi-50-000-dong-5155188.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Bộ Tài chính không đồng ý tăng giá vé số lên tới 50.000 đồng",
+    "description": "Bộ Tài chính không đồng tình với đề xuất tăng mệnh giá vé xổ số truyền thống lên 20.000-50.000 đồng, do lo ngại người thu nhập thấp gia tăng chi tiêu dự thưởng.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/11/wm1-wm1-xsktphuongdongjpg-17969924-9675-4653-1796993327.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ko3SuLMpypZAzv0Q84oRIg",
+    "link": "https://vnexpress.net/bo-tai-chinh-khong-dong-y-tang-gia-ve-so-len-toi-50-000-dong-5155188.html",
+    "published_at": "Sat, 12 Dec 2026 00:05:00 +0700",
+    "createAt": "2026-12-11T17:05:00.000Z",
+    "thumbnail_blurhash": "LEFiGV-ryYt-?@x0aK%1TA-q?Hel"
+  },
+  {
+    "id": "https://vnexpress.net/nhung-ceo-luong-1-usd-nhu-jensen-huang-5155117.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Những CEO lương 1 USD như Jensen Huang",
+    "description": "Câu lạc bộ CEO lương 1 USD vừa có thêm ông Jensen Huang bên cạnh các tên tuổi kỳ cựu như Mark Zuckerberg, Brian Chesky hay Toby Rice.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/11/typhunhanluong1-1796989211-3919-1796989221.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=NwzXmW6Xc0z5YOxObzwNNg",
+    "link": "https://vnexpress.net/nhung-ceo-luong-1-usd-nhu-jensen-huang-5155117.html",
+    "published_at": "Sat, 12 Dec 2026 00:15:00 +0700",
+    "createAt": "2026-12-11T17:15:00.000Z",
+    "thumbnail_blurhash": "LwJa.s%1S2t6_4ofbHfkTKW=oLbH"
   }
 ]
