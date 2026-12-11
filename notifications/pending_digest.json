@@ -1,3 +1,69 @@
 {
-  "featured": []
+  "featured": [
+    {
+      "id": "https://vnexpress.net/concert-mien-phi-quy-mo-30-000-nguoi-lan-dau-to-chuc-tai-vung-tau-5154606.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Concert miễn phí quy mô 30.000 người lần đầu tổ chức tại Vũng Tàu",
+      "description": "Ban tổ chức V Concert phát hành 30.000 vé miễn phí cho khán giả tham dự show tại Quảng trường Tam Thắng, Vũng Tàu vào ngày 20/12.",
+      "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/10/11-1796894767-7991-1796895029.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=ypo6V1BlMf46pQzXrW03IA",
+      "link": "https://vnexpress.net/concert-mien-phi-quy-mo-30-000-nguoi-lan-dau-to-chuc-tai-vung-tau-5154606.html",
+      "published_at": "Fri, 11 Dec 2026 00:05:00 +0700",
+      "createAt": "2026-12-10T17:05:00.000Z",
+      "thumbnail_blurhash": "L75=krs8H;obI7Vqo$WYD4tSyGWE"
+    },
+    {
+      "id": "https://vnexpress.net/uong-1-2-coc-tra-sua-moi-ngay-be-trai-9-tuoi-suy-than-giai-doan-cuoi-5155079.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Uống 1-2 cốc trà sữa mỗi ngày, bé trai 9 tuổi suy thận giai đoạn cuối",
+      "description": "Nhập viện cấp cứu trong tình trạng suy thận giai đoạn cuối, bé trai ở Trịnh Châu được phát hiện có thói quen uống 1-2 cốc trà sữa mỗi ngày, ăn uống mất cân bằng, sinh hoạt thất thường.",
+      "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/11/tra-1796975308-5708-1796975372.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=7yzrmSCmae6n8JdkYZZBIQ",
+      "link": "https://vnexpress.net/uong-1-2-coc-tra-sua-moi-ngay-be-trai-9-tuoi-suy-than-giai-doan-cuoi-5155079.html",
+      "published_at": "Fri, 11 Dec 2026 14:51:31 +0700",
+      "createAt": "2026-12-11T07:51:31.000Z",
+      "thumbnail_blurhash": "LKMrrQ?b^+^j}?Vr9ZRjt6WBE2NG"
+    },
+    {
+      "id": "https://vnexpress.net/vks-de-nghi-khong-chia-di-san-cua-co-nghe-si-vu-linh-cho-em-gai-5155114.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "VKS đề nghị không chia di sản của cố nghệ sĩ Vũ Linh cho em gái",
+      "description": "Cho rằng Hồng Loan là người thừa kế duy nhất, đại diện VKSND Tối cao đề nghị không chia 15% di sản của cố nghệ sĩ Vũ Linh cho phía em gái như phán quyết sơ thẩm.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/11/08010fc33568b536ec79-179697984-1698-4315-1796979861.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Iwar9v7tLmfav3Vm8Kya7Q",
+      "link": "https://vnexpress.net/vks-de-nghi-khong-chia-di-san-cua-co-nghe-si-vu-linh-cho-em-gai-5155114.html",
+      "published_at": "Fri, 11 Dec 2026 16:12:16 +0700",
+      "createAt": "2026-12-11T09:12:16.000Z",
+      "thumbnail_blurhash": "L8F#t24TcD~B8y_3H?%gpJIp^*0e"
+    },
+    {
+      "id": "https://vnexpress.net/thu-tuong-muon-nha-nuoc-la-khach-hang-dau-tien-cua-startup-cong-nghe-5155118.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Thủ tướng muốn Nhà nước là khách hàng đầu tiên của startup công nghệ",
+      "description": "Thủ tướng Lê Minh Hưng đề nghị các bộ, ngành chủ động đặt hàng, tạo lập thị trường và trở thành khách hàng đầu tiên của sản phẩm, dịch vụ công nghệ, chấp nhận rủi ro hợp lý.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/11/wm1-wm1-wm1-lq-1796981244-4084-1796981717.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=fncKxQW_EoWKIiXSvBYIYA",
+      "link": "https://vnexpress.net/thu-tuong-muon-nha-nuoc-la-khach-hang-dau-tien-cua-startup-cong-nghe-5155118.html",
+      "published_at": "Fri, 11 Dec 2026 16:35:58 +0700",
+      "createAt": "2026-12-11T09:35:58.000Z",
+      "thumbnail_blurhash": "L7B3,DWH00D*~eM_b#M{M,j]s~t5"
+    },
+    {
+      "id": "https://vnexpress.net/co-phieu-pnj-chay-hang-5155088.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Cổ phiếu PNJ 'cháy hàng'",
+      "description": "Tăng hết biên độ ngay từ sáng, cổ phiếu PNJ nhảy lên 11.950 đồng và thường xuyên \"trắng\" bên bán, ngược dòng trong phiên chứng khoán điều chỉnh 12 điểm.",
+      "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/11/caothingocdung-pnj-jpg-1796976-7876-6079-1796976445.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=HPfFuqv-fa9joPwYluXDfQ",
+      "link": "https://vnexpress.net/co-phieu-pnj-chay-hang-5155088.html",
+      "published_at": "Fri, 11 Dec 2026 16:40:16 +0700",
+      "createAt": "2026-12-11T09:40:16.000Z",
+      "thumbnail_blurhash": "LPHxNh^158.TJWS4xut8IoS4s:s."
+    }
+  ]
 }
