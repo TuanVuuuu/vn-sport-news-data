@@ -271,5 +271,31 @@
     "published_at": "Fri, 11 Dec 2026 08:04:42 +0700",
     "createAt": "2026-12-11T01:04:42.000Z",
     "thumbnail_blurhash": "LpHed=t5oIWE?wozfiay~Wt7R*oe"
+  },
+  {
+    "id": "https://vnexpress.net/cach-thiet-bi-gia-dung-ai-cua-samsung-ho-tro-cham-soc-nha-cua-5154653.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Cách thiết bị gia dụng AI của Samsung hỗ trợ chăm sóc nhà cửa",
+    "description": "Từ điều chỉnh nhiệt độ phòng theo trạng thái giấc ngủ đến nhận diện thực phẩm và tối ưu chu trình giặt, AI tự động hóa một số thao tác trong sinh hoạt hằng ngày.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/10/tu-la-1796890606-5449-1796890673.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=jEbLKq-MSOS7SS6zdhfnjA",
+    "link": "https://vnexpress.net/cach-thiet-bi-gia-dung-ai-cua-samsung-ho-tro-cham-soc-nha-cua-5154653.html",
+    "published_at": "Fri, 11 Dec 2026 09:00:00 +0700",
+    "createAt": "2026-12-11T02:00:00.000Z",
+    "thumbnail_blurhash": "LaJ8U=s.?H~p?bRjn%xuxtaxV[jb"
+  },
+  {
+    "id": "https://vnexpress.net/robot-hinh-nguoi-ty-thi-tai-co-so-spacex-5154763.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Robot hình người tỷ thí tại cơ sở SpaceX",
+    "description": "Hai robot hình người T800 so tài với nhiều cú ra đòn hiểm hóc trước hàng nghìn nhân viên SpaceX ở cơ sở Starbase.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/10/VNERobot-1796897208-3475-1796897211.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=T-uygXL0Yj5ZnyjdPUQnsQ",
+    "link": "https://vnexpress.net/robot-hinh-nguoi-ty-thi-tai-co-so-spacex-5154763.html",
+    "published_at": "Fri, 11 Dec 2026 10:00:00 +0700",
+    "createAt": "2026-12-11T03:00:00.000Z",
+    "thumbnail_blurhash": "LCAcr+rBo#%5b~itWASiRnn#axWC"
   }
 ]
