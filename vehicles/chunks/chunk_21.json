@@ -973,5 +973,83 @@
     "published_at": "Fri, 11 Dec 2026 06:00:00 +0700",
     "createAt": "2026-12-10T23:00:00.000Z",
     "thumbnail_blurhash": "LaIE%}-;9GWB~p%MIUf5_3xuM{j["
+  },
+  {
+    "id": "https://vnexpress.net/dien-thoai-ranh-tay-van-khien-tai-xe-bi-che-mat-5154602.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Điện thoại rảnh tay vẫn khiến tài xế bị 'che mắt'",
+    "description": "Nghe điện thoại khi lái xe, kể cả rảnh tay, có thể khiến tài xế bỏ lỡ tín hiệu nguy hiểm và chậm phản ứng trước tình huống bất ngờ.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/10/hinh-anh-vi-pham-jpg-179688258-3111-3581-1796882686.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=_F0KpRICuMk8YKhuXv8iuw",
+    "link": "https://vnexpress.net/dien-thoai-ranh-tay-van-khien-tai-xe-bi-che-mat-5154602.html",
+    "published_at": "Fri, 11 Dec 2026 08:42:00 +0700",
+    "createAt": "2026-12-11T01:42:00.000Z",
+    "thumbnail_blurhash": "LCH24a0300?F00}[?b9Z00o=^l%M"
+  },
+  {
+    "id": "https://vnexpress.net/oto-dam-tung-dong-cat-giua-duong-noi-do-5154889.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Ôtô đâm tung đống cát giữa đường nội đô",
+    "description": "Tài xế gần như không có chút phản ứng nào khi ôtô đâm vào đống cát nằm giữa đường, hôm 10/12 tại Xã Đàn.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/11/6728f1fa3f5f45779d1917899fe33e-4739-9151-1796954231.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=waTKMXSUie6zAwwhUbJ9IQ&t=image",
+    "link": "https://vnexpress.net/oto-dam-tung-dong-cat-giua-duong-noi-do-5154889.html",
+    "published_at": "Fri, 11 Dec 2026 08:57:11 +0700",
+    "createAt": "2026-12-11T01:57:11.000Z",
+    "thumbnail_blurhash": "L08qNT0000%~00~q*09a0L^69Ho?"
+  },
+  {
+    "id": "https://vnexpress.net/mitsubishi-outlander-the-he-moi-ra-mat-nhap-khau-nhat-ban-5153989.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Mitsubishi Outlander thế hệ mới ra mắt, nhập khẩu Nhật Bản",
+    "description": "Mẫu SUV cỡ C nhập khẩu nguyên chiếc, thay đổi toàn diện thiết kế, trang bị động cơ mild hybrid, ra mắt khách Việt sáng 11/12.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/10/1-1796917386-8630-1796917832.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=KxZNII-MuD6TqG3cWONyyQ",
+    "link": "https://vnexpress.net/mitsubishi-outlander-the-he-moi-ra-mat-nhap-khau-nhat-ban-5153989.html",
+    "published_at": "Fri, 11 Dec 2026 09:00:00 +0700",
+    "createAt": "2026-12-11T02:00:00.000Z",
+    "thumbnail_blurhash": "LAF=w40L|ov|9H~BrVR4^*rCWBIA"
+  },
+  {
+    "id": "https://vnexpress.net/tien-ich-ho-tro-nguoi-dung-tren-vinfast-evo-grand-premia-5154788.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Tiện ích hỗ trợ người dùng trên VinFast Evo Grand Premia",
+    "description": "Xe máy điện giá 24,9 triệu đồng của VinFast có chế độ lùi và hỗ trợ khởi hành ngang dốc, hữu ích khi lấy xe trong bãi đỗ chật hoặc di chuyển qua dốc hầm.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/11/2-1796954982-5408-1796955187.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=n_YpI7tO-v6IoA5OYdfNCw",
+    "link": "https://vnexpress.net/tien-ich-ho-tro-nguoi-dung-tren-vinfast-evo-grand-premia-5154788.html",
+    "published_at": "Fri, 11 Dec 2026 09:30:00 +0700",
+    "createAt": "2026-12-11T02:30:00.000Z",
+    "thumbnail_blurhash": "LOKU4Y%1%f~q-oV@NG-;-;xutRRP"
+  },
+  {
+    "id": "https://vnexpress.net/vinfast-ban-hon-19-400-oto-dien-thang-11-5154831.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "VinFast bán hơn 19.400 ôtô điện tháng 11",
+    "description": "Hãng xe Việt bàn giao 19.435 ôtô điện trong tháng 11, bộ đôi VF 2/Minio Green dẫn đầu, nâng doanh số từ đầu năm lên hơn 220.000 chiếc, ngày 11/12.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/11/1-1796955473-6056-1796955570.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=DcuwZhOrJKSC3mD96FAhJg",
+    "link": "https://vnexpress.net/vinfast-ban-hon-19-400-oto-dien-thang-11-5154831.html",
+    "published_at": "Fri, 11 Dec 2026 10:00:00 +0700",
+    "createAt": "2026-12-11T03:00:00.000Z",
+    "thumbnail_blurhash": "LVGJ20o}RjxuPXtSR+WBNft7xtRk"
+  },
+  {
+    "id": "https://vnexpress.net/vinfast-limo-green-uu-dai-gan-78-trieu-dong-dip-cuoi-nam-5154787.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "VinFast Limo Green ưu đãi gần 78 triệu đồng dịp cuối năm",
+    "description": "VinFast hỗ trợ 9% giá Limo Green đến hết ngày 19/12, đồng thời tặng hai năm bảo hiểm vật chất cho khách mua xe trong tháng 12.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/11/1-1796955299-9961-1796955348.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=YcPxOjH8f0rhNmRluNJCnQ",
+    "link": "https://vnexpress.net/vinfast-limo-green-uu-dai-gan-78-trieu-dong-dip-cuoi-nam-5154787.html",
+    "published_at": "Fri, 11 Dec 2026 10:30:00 +0700",
+    "createAt": "2026-12-11T03:30:00.000Z",
+    "thumbnail_blurhash": "L8C~;%D$%h%2}R9EM{kC[*_4ROM|"
   }
 ]
