@@ -323,5 +323,31 @@
     "published_at": "Fri, 11 Dec 2026 12:28:00 +0700",
     "createAt": "2026-12-11T05:28:00.000Z",
     "thumbnail_blurhash": "LEHKqH?a0102.mt7Zz4:_3%LIAMx"
+  },
+  {
+    "id": "https://vnexpress.net/chuyen-gia-kien-nghi-go-rao-can-de-viet-nam-co-nhieu-ky-lan-cong-nghe-5155042.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Chuyên gia kiến nghị gỡ rào cản để Việt Nam có nhiều kỳ lân công nghệ",
+    "description": "Các chuyên gia quốc tế khuyến nghị, Việt Nam cần tháo gỡ rào cản về cơ chế tài chính, thủ tục cấp phép và chấp nhận rủi ro để nuôi dưỡng doanh nghiệp công nghệ tỷ USD.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/11/techfest-toa-dam-1796969542-2196-1796969994.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=X6xr42K2wM3qKwTUx1CNMw",
+    "link": "https://vnexpress.net/chuyen-gia-kien-nghi-go-rao-can-de-viet-nam-co-nhieu-ky-lan-cong-nghe-5155042.html",
+    "published_at": "Fri, 11 Dec 2026 14:18:58 +0700",
+    "createAt": "2026-12-11T07:18:58.000Z",
+    "thumbnail_blurhash": "LC9tWyb$0[XB%PxoIpxsW$t7-iM{"
+  },
+  {
+    "id": "https://vnexpress.net/ky-su-google-tu-chuc-do-lo-ngai-ve-an-toan-ai-5155023.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Kỹ sư Google từ chức do lo ngại về an toàn AI",
+    "description": "Jeff Klingner, kỹ sư lâu năm tại Google, thông báo rời đi sau khi không thể thay đổi việc công ty phát triển AI thiếu thận trọng.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/11/img07181-1796966035-9333-1796966711.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=b4a3f6RbYh52MttH-VkBJQ",
+    "link": "https://vnexpress.net/ky-su-google-tu-chuc-do-lo-ngai-ve-an-toan-ai-5155023.html",
+    "published_at": "Fri, 11 Dec 2026 14:19:27 +0700",
+    "createAt": "2026-12-11T07:19:27.000Z",
+    "thumbnail_blurhash": "LPB|jK%OV?RQk]W=MxjE_4%Ms+V@"
   }
 ]
