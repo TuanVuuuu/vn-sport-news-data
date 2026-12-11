@@ -908,5 +908,31 @@
     "published_at": "Fri, 11 Dec 2026 14:16:54 +0700",
     "createAt": "2026-12-11T07:16:54.000Z",
     "thumbnail_blurhash": "L3BD81M?0J:#0000?b.60zt+mm%h"
+  },
+  {
+    "id": "https://vnexpress.net/gia-dau-the-gioi-giam-manh-5155126.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Giá dầu thế giới giảm mạnh",
+    "description": "Giá mỗi thùng dầu giảm gần 5% khi diễn biến mới tại Mỹ và Israel làm dấy lên hy vọng xung đột với Iran sẽ hạ nhiệt.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/11/screenshot20261211162633-17969-7905-4681-1796981222.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Dtiv3y76blF-_QOKnVeIrA",
+    "link": "https://vnexpress.net/gia-dau-the-gioi-giam-manh-5155126.html",
+    "published_at": "Fri, 11 Dec 2026 16:32:53 +0700",
+    "createAt": "2026-12-11T09:32:53.000Z",
+    "thumbnail_blurhash": "LWBg.2%MkDo#t:x]xaoJiuxuoIV@"
+  },
+  {
+    "id": "https://vnexpress.net/co-phieu-pnj-chay-hang-5155088.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Cổ phiếu PNJ 'cháy hàng'",
+    "description": "Tăng hết biên độ ngay từ sáng, cổ phiếu PNJ nhảy lên 11.950 đồng và thường xuyên \"trắng\" bên bán, ngược dòng trong phiên chứng khoán điều chỉnh 12 điểm.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/11/caothingocdung-pnj-jpg-1796976-7876-6079-1796976445.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=HPfFuqv-fa9joPwYluXDfQ",
+    "link": "https://vnexpress.net/co-phieu-pnj-chay-hang-5155088.html",
+    "published_at": "Fri, 11 Dec 2026 16:40:16 +0700",
+    "createAt": "2026-12-11T09:40:16.000Z",
+    "thumbnail_blurhash": "LPHxNh^158.TJWS4xut8IoS4s:s."
   }
 ]
