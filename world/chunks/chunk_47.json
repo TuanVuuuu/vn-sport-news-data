@@ -505,5 +505,31 @@
     "published_at": "Sat, 12 Dec 2026 00:50:08 +0700",
     "createAt": "2026-12-11T17:50:08.000Z",
     "thumbnail_blurhash": "LTDbi+wIM|%0~AaLNHxs-mWERkxZ"
+  },
+  {
+    "id": "https://vnexpress.net/no-luc-niu-giu-quyen-luc-khong-thanh-cua-ong-netanyahu-5154857.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Nỗ lực níu giữ quyền lực không thành của ông Netanyahu",
+    "description": "Đối mặt nguy cơ mất quyền lực sau bầu cử, ông Netanyahu đã triển khai hàng loạt bước đi, nhưng cuối cùng không thể ngăn đối thủ thành lập chính phủ mới.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/11/afp-e26a7ah-v2-highres-israelp-6626-8090-1796982362.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Qlei-ie2TC75TKSH9JJ0WQ",
+    "link": "https://vnexpress.net/no-luc-niu-giu-quyen-luc-khong-thanh-cua-ong-netanyahu-5154857.html",
+    "published_at": "Sat, 12 Dec 2026 05:00:00 +0700",
+    "createAt": "2026-12-11T22:00:00.000Z",
+    "thumbnail_blurhash": "LSFO+C%LtP%K~pRkV@jYWBazNGj?"
+  },
+  {
+    "id": "https://vnexpress.net/nga-muon-dong-hanh-cung-viet-nam-trong-phat-trien-cong-nghe-quoc-phong-5155006.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Nga muốn đồng hành cùng Việt Nam trong phát triển công nghệ quốc phòng",
+    "description": "Quan chức phụ trách hợp tác quân sự Nga cho hay nước này luôn sẵn sàng hỗ trợ Việt Nam và đón nhận các đề xuất trong lĩnh vực công nghệ quốc phòng.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/11/nga-jpg-1796974297-6000-1796974383.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=baTRzdUibZQhBPMj3LKp5A",
+    "link": "https://vnexpress.net/nga-muon-dong-hanh-cung-viet-nam-trong-phat-trien-cong-nghe-quoc-phong-5155006.html",
+    "published_at": "Sat, 12 Dec 2026 06:00:00 +0700",
+    "createAt": "2026-12-11T23:00:00.000Z",
+    "thumbnail_blurhash": "L]IYqUV@xvtR_NWBaytRx]WAV@oe"
   }
 ]
