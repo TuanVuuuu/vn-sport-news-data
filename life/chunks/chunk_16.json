@@ -310,5 +310,31 @@
     "published_at": "Sun, 13 Dec 2026 00:00:00 +0700",
     "createAt": "2026-12-12T17:00:00.000Z",
     "thumbnail_blurhash": "L7Fr|vX95R^*tPxa?wNG%~nhH=b^"
+  },
+  {
+    "id": "https://vnexpress.net/nguoi-nuoc-ngoai-an-tuong-voi-trien-lam-quoc-phong-viet-nam-5155418.html",
+    "category_id": "life",
+    "category_name": "Đời sống",
+    "source": "VnExpress",
+    "title": "Người nước ngoài ấn tượng với Triển lãm Quốc phòng Việt Nam",
+    "description": "Nhiều du khách và chuyên gia nước ngoài có mặt từ 8h sáng 12/12 tại sân bay Gia Lâm để tìm hiểu máy bay, xe thiết giáp và trải nghiệm bắn súng mô phỏng.",
+    "thumbnail_url": "https://vcdn1-giadinh.vnecdn.net/2026/12/12/img-1797062419-7233-1797062558.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=UV9Wa5epZVl1V3j4S07vdw",
+    "link": "https://vnexpress.net/nguoi-nuoc-ngoai-an-tuong-voi-trien-lam-quoc-phong-viet-nam-5155418.html",
+    "published_at": "Sun, 13 Dec 2026 06:00:00 +0700",
+    "createAt": "2026-12-12T23:00:00.000Z",
+    "thumbnail_blurhash": "L;JRHxM{R*%2~qRjaet7x]R*WBt7"
+  },
+  {
+    "id": "https://vnexpress.net/vo-chong-nguoi-van-kieu-song-biet-lap-giua-rung-suot-25-nam-5155283.html",
+    "category_id": "life",
+    "category_name": "Đời sống",
+    "source": "VnExpress",
+    "title": "Vợ chồng người Vân Kiều sống biệt lập giữa rừng suốt 25 năm",
+    "description": "Không điện, không sóng điện thoại, vợ chồng ông Hồ Văn Rôm sống biệt lập giữa rừng biên giới suốt 25 năm bằng nghề hái lượm, bắt cá suối và chăn trâu.",
+    "thumbnail_url": "https://vcdn1-giadinh.vnecdn.net/2026/12/12/a-1797040703-5534-1797041825.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=tuuSnhxSZOQ9Q1swsqxQiA",
+    "link": "https://vnexpress.net/vo-chong-nguoi-van-kieu-song-biet-lap-giua-rung-suot-25-nam-5155283.html",
+    "published_at": "Sun, 13 Dec 2026 06:29:00 +0700",
+    "createAt": "2026-12-12T23:29:00.000Z",
+    "thumbnail_blurhash": "LPEo*;jYImogThWBITW?~qoeROt7"
   }
 ]
