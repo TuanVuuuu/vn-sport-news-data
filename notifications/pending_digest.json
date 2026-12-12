@@ -1,6 +1,45 @@
 {
   "featured": [
     {
+      "id": "https://vnexpress.net/rung-de-duoc-gin-giu-suot-tram-nam-5154384.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Rừng dẻ được gìn giữ suốt trăm năm",
+      "description": "Rừng dẻ Vân Tiền rộng 171 ha, được chính quyền và người dân xã Trung Thuần bảo vệ qua nhiều thế hệ, vừa giữ màu xanh sinh thái, vừa tạo nguồn thu từ hạt.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/10/dji-1796914857.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=hOSS9FIRDC7ICe6G0zoBPg",
+      "link": "https://vnexpress.net/rung-de-duoc-gin-giu-suot-tram-nam-5154384.html",
+      "published_at": "Sat, 12 Dec 2026 06:00:00 +0700",
+      "createAt": "2026-12-11T23:00:00.000Z",
+      "thumbnail_blurhash": "L@F~mst6R+fl_4ofWVkC.9j[j?oL"
+    },
+    {
+      "id": "https://vnexpress.net/cuoc-song-cua-vo-chong-viet-my-trong-ngoi-nha-trieu-usd-ven-rung-5153034.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Cuộc sống của vợ chồng Việt - Mỹ trong ngôi nhà triệu USD ven rừng",
+      "description": "Sau 6 năm tiết kiệm, gia đình Mỹ Linh rời phố thị về mua nhà trên khu đất 16.000 m2 ven rừng bang Virginia để làm vườn và nuôi dạy hai con.",
+      "thumbnail_url": "https://vcdn1-giadinh.vnecdn.net/2026/12/11/1796215589658-1797005197-8625-1797005216.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=rAdh704xXyREP9ud3zcd9A",
+      "link": "https://vnexpress.net/cuoc-song-cua-vo-chong-viet-my-trong-ngoi-nha-trieu-usd-ven-rung-5153034.html",
+      "published_at": "Sat, 12 Dec 2026 06:30:00 +0700",
+      "createAt": "2026-12-11T23:30:00.000Z",
+      "thumbnail_blurhash": "LhIXT,%M?bR.~Vxu%2WY-TofWVof"
+    },
+    {
+      "id": "https://vnexpress.net/sa-pa-gan-30-nam-truoc-qua-ong-kinh-cua-du-khach-mien-nam-5154719.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Sa Pa gần 30 năm trước qua ống kính của du khách miền Nam",
+      "description": "Sa Pa năm 1997 qua ảnh của du khách miền Nam là thị trấn thưa dân, đường sá nhiều nơi chưa trải nhựa và bản làng chìm trong sương.",
+      "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2026/12/10/937206904-n-1796918098-1796919982.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Pe_fz0n6r5R59amJt535XQ",
+      "link": "https://vnexpress.net/sa-pa-gan-30-nam-truoc-qua-ong-kinh-cua-du-khach-mien-nam-5154719.html",
+      "published_at": "Sat, 12 Dec 2026 09:00:00 +0700",
+      "createAt": "2026-12-12T02:00:00.000Z",
+      "thumbnail_blurhash": "LLFiD3i^4.-p.ARiD%%2%g9GD*xu"
+    },
+    {
       "id": "https://vnexpress.net/chang-trai-22-tuoi-mang-hinh-hai-cau-be-gay-sot-voi-video-gui-10-nam-sau-5155389.html",
       "category_id": "featured",
       "category_name": "Tin nổi bật",
