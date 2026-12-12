@@ -1246,5 +1246,57 @@
     "published_at": "Sat, 12 Dec 2026 09:00:00 +0700",
     "createAt": "2026-12-12T02:00:00.000Z",
     "thumbnail_blurhash": "LLFiD3i^4.-p.ARiD%%2%g9GD*xu"
+  },
+  {
+    "id": "https://vnexpress.net/can-bo-tp-hcm-chat-vat-minh-chung-kpi-5155216.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Cán bộ TP HCM chật vật minh chứng KPI",
+    "description": "Hệ thống đánh giá KPI quý 4 mở cửa, chị Thu đăng nhập nhiều lần không được, phải chờ đến 3h sáng. Khi vào lại, chị vẫn thấy hàng nghìn tài khoản đang trực tuyến.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/11/2aoboriooxasjrkgxxoerycyl6os3e-4929-1702-1797005017.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Vg9GVSIgCTxs-eis2maucw",
+    "link": "https://vnexpress.net/can-bo-tp-hcm-chat-vat-minh-chung-kpi-5155216.html",
+    "published_at": "Sat, 12 Dec 2026 05:00:00 +0700",
+    "createAt": "2026-12-11T22:00:00.000Z",
+    "thumbnail_blurhash": "LTIDjv}G9ZAW^+wfNFSi1gAa%L$O"
+  },
+  {
+    "id": "https://vnexpress.net/nguyen-thu-tuong-pham-minh-chinh-tham-khu-trung-bay-ten-lua-tau-ho-ve-chong-ngam-5155463.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Nguyên Thủ tướng Phạm Minh Chính thăm khu trưng bày tên lửa, tàu hộ vệ chống ngầm",
+    "description": "Chiều 12/12, nguyên Thủ tướng Phạm Minh Chính cùng một số thành viên Chính phủ nhiệm kỳ 2021-2026 đến Triển lãm Quốc phòng quốc tế tại sân bay Gia Lâm, xem và nghe giới thiệu nhiều khí tài mới do Việt Nam nghiên cứu, chế tạo.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/12/btt-1797074805.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=cTMfids5xmqgxfspXK8lLw",
+    "link": "https://vnexpress.net/nguyen-thu-tuong-pham-minh-chinh-tham-khu-trung-bay-ten-lua-tau-ho-ve-chong-ngam-5155463.html",
+    "published_at": "Sat, 12 Dec 2026 18:58:14 +0700",
+    "createAt": "2026-12-12T11:58:14.000Z",
+    "thumbnail_blurhash": "LXDc2cjbkBNH?wWEbba#tnj]S$R*"
+  },
+  {
+    "id": "https://vnexpress.net/bo-truong-khuyen-sinh-vien-nuoi-khat-vong-lon-tu-nghien-cuu-khoa-hoc-5155471.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Bộ trưởng khuyên sinh viên nuôi khát vọng lớn từ nghiên cứu khoa học",
+    "description": "Từ trải nghiệm của người theo đuổi nghiên cứu khoa học và nhận giải thưởng Euréka cách đây 30 năm, Bộ trưởng Vũ Hải Quân khuyên sinh viên kiên trì trước thất bại và giữ vững liêm chính khoa học.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/12/bt-jpeg-1797078434-1634-1797078594.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=VhbioflVxZWfNqDMvAgUtg",
+    "link": "https://vnexpress.net/bo-truong-khuyen-sinh-vien-nuoi-khat-vong-lon-tu-nghien-cuu-khoa-hoc-5155471.html",
+    "published_at": "Sat, 12 Dec 2026 19:32:32 +0700",
+    "createAt": "2026-12-12T12:32:32.000Z",
+    "thumbnail_blurhash": "LWH-ih?cR;%3x|S9n#jE-NoHWAac"
+  },
+  {
+    "id": "https://vnexpress.net/tang-duy-tan-cau-hon-bich-phuong-5155483.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Tăng Duy Tân cầu hôn Bích Phương",
+    "description": "Ca sĩ Tăng Duy Tân, 31 tuổi, cầu hôn Bích Phương, 37 tuổi, giữa mây trời Tây Tạng trong chuyến du lịch.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/12/TngDuyTncuhnBchPhng1-179708033-5234-7428-1797080444.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=wcawjeVy5buu46hstYV7FA",
+    "link": "https://vnexpress.net/tang-duy-tan-cau-hon-bich-phuong-5155483.html",
+    "published_at": "Sat, 12 Dec 2026 20:06:19 +0700",
+    "createAt": "2026-12-12T13:06:19.000Z",
+    "thumbnail_blurhash": "LEIhNk4U00~qpK?axVxucZx^R4Vs"
   }
 ]
