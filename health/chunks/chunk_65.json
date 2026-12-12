@@ -414,5 +414,44 @@
     "published_at": "Sat, 12 Dec 2026 11:00:00 +0700",
     "createAt": "2026-12-12T04:00:00.000Z",
     "thumbnail_blurhash": "LjNA;tIvs9%K~VocS4xbox%1oJNG"
+  },
+  {
+    "id": "https://vnexpress.net/mat-thang-bang-trong-bong-toi-la-dau-hieu-benh-gi-5155286.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Mất thăng bằng trong bóng tối là dấu hiệu bệnh gì?",
+    "description": "Tôi thường bị mất thăng bằng, đi lại loạng choạng trong bóng tối hoặc khi nhắm mắt. Đây là dấu hiệu bệnh gì, cần điều trị không? (Huỳnh Ngô, 45 tuổi, TP HCM)",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/12/hi-nh-1797040525-9880-1797040531.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=oa3gGr3u3GydFbTqj_rTdw",
+    "link": "https://vnexpress.net/mat-thang-bang-trong-bong-toi-la-dau-hieu-benh-gi-5155286.html",
+    "published_at": "Sat, 12 Dec 2026 11:06:35 +0700",
+    "createAt": "2026-12-12T04:06:35.000Z",
+    "thumbnail_blurhash": "LcMHGi^+9Y~p~qt7WFt5tPt8WDWC"
+  },
+  {
+    "id": "https://vnexpress.net/song-chung-voi-nguoi-nhiem-hp-co-can-xet-nghiem-5155270.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Sống chung với người nhiễm HP có cần xét nghiệm?",
+    "description": "Chồng tôi bị đau dạ dày, nội soi phát hiện nhiễm vi khuẩn HP. Tôi và các con có cần xét nghiệm HP không? (Thu Hoài, 35 tuổi, Hà Nội)",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/12/xet-nghiem-hp-1797035716-9193-1797035772.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=x4Oi2mMH661tYf5-OrxUWQ",
+    "link": "https://vnexpress.net/song-chung-voi-nguoi-nhiem-hp-co-can-xet-nghiem-5155270.html",
+    "published_at": "Sat, 12 Dec 2026 12:00:00 +0700",
+    "createAt": "2026-12-12T05:00:00.000Z",
+    "thumbnail_blurhash": "LwO3wq?^tRiw%2x]MxozxuV@WBWq"
+  },
+  {
+    "id": "https://vnexpress.net/tp-hcm-dat-muc-tieu-1-dan-so-thanh-thao-so-cap-cuu-5155332.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "TP HCM đặt mục tiêu 1% dân số thành thạo sơ cấp cứu",
+    "description": "Sở Y tế TP HCM đặt mục tiêu tối thiểu 1% dân số, tương đương 140.000 người, thành thạo kỹ năng sơ cấp cứu ban đầu.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/12/1797045624288bc66e28f1b04acb66-4231-5998-1797046350.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=pLJ-63MgbSuo9qjJX-2sWA",
+    "link": "https://vnexpress.net/tp-hcm-dat-muc-tieu-1-dan-so-thanh-thao-so-cap-cuu-5155332.html",
+    "published_at": "Sat, 12 Dec 2026 12:18:47 +0700",
+    "createAt": "2026-12-12T05:18:47.000Z",
+    "thumbnail_blurhash": "LPG9di?w.T^+DhIt-OIWaJ9GIuR:"
   }
 ]
