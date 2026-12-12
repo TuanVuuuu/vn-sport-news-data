@@ -180,5 +180,31 @@
     "published_at": "Sat, 12 Dec 2026 20:06:19 +0700",
     "createAt": "2026-12-12T13:06:19.000Z",
     "thumbnail_blurhash": "LEIhNk4U00~qpK?axVxucZx^R4Vs"
+  },
+  {
+    "id": "https://vnexpress.net/van-trang-vo-chong-toi-day-cac-con-song-binh-dan-5154325.html",
+    "category_id": "entertainment",
+    "category_name": "Giải trí",
+    "source": "VnExpress",
+    "title": "Vân Trang: 'Vợ chồng tôi dạy các con sống bình dân'",
+    "description": "Dù gia đình sở hữu khu du lịch sinh thái 50.000 m2, diễn viên Vân Trang cho biết cô và doanh nhân Hữu Quân dạy bốn con sống bình dân.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/12/van-trang-1797062922-6767-1797068348.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=L47erstjNS2zl4tP9UuyAQ",
+    "link": "https://vnexpress.net/van-trang-vo-chong-toi-day-cac-con-song-binh-dan-5154325.html",
+    "published_at": "Sun, 13 Dec 2026 00:00:00 +0700",
+    "createAt": "2026-12-12T17:00:00.000Z",
+    "thumbnail_blurhash": "LFKKG}H=00~W00?bX9D%9Zx^Rj4o"
+  },
+  {
+    "id": "https://vnexpress.net/sach-ve-nguyen-tac-song-cua-ty-phu-dau-tu-my-5153850.html",
+    "category_id": "entertainment",
+    "category_name": "Giải trí",
+    "source": "VnExpress",
+    "title": "Sách về nguyên tắc sống của tỷ phú đầu tư Mỹ",
+    "description": "Ray Dalio lý giải cách con người học hỏi từ thất bại, đề xuất các bước để theo đuổi mục tiêu thành công, trong sách \"Các nguyên tắc sống và làm việc\".",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/08/cac-nguyen-tac-song-va-lam-vie-8626-7503-1796722826.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=RUuoHwWx0LUzOd4atA2BgQ",
+    "link": "https://vnexpress.net/sach-ve-nguyen-tac-song-cua-ty-phu-dau-tu-my-5153850.html",
+    "published_at": "Sun, 13 Dec 2026 00:00:00 +0700",
+    "createAt": "2026-12-12T17:00:00.000Z",
+    "thumbnail_blurhash": "LFEC5%K*009Z00Mx~qtS_3t7E1jE"
   }
 ]
