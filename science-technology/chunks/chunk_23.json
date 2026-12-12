@@ -531,5 +531,31 @@
     "published_at": "Sat, 12 Dec 2026 10:00:00 +0700",
     "createAt": "2026-12-12T03:00:00.000Z",
     "thumbnail_blurhash": "LIC$a0$qI^-Z#s-Y%4RjVqxc-pM^"
+  },
+  {
+    "id": "https://vnexpress.net/tau-voyager-1-noi-lai-lien-lac-voi-trai-dat-sau-4-tuan-im-lang-5155352.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Tàu Voyager 1 nối lại liên lạc với Trái Đất sau 4 tuần im lặng",
+    "description": "Voyager 1 bắt đầu chuyển dữ liệu về Trái Đất sau gần một tháng mất kết nối do sự cố bắt nguồn từ lỗi máy tính.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/12/voyager-1797052552-2738-1797052579.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=QA-TVCFKrYEUH_TytQn3Aw",
+    "link": "https://vnexpress.net/tau-voyager-1-noi-lai-lien-lac-voi-trai-dat-sau-4-tuan-im-lang-5155352.html",
+    "published_at": "Sat, 12 Dec 2026 13:42:19 +0700",
+    "createAt": "2026-12-12T06:42:19.000Z",
+    "thumbnail_blurhash": "L25qqtI;xt~A$$9bR*n%0g-o%19b"
+  },
+  {
+    "id": "https://vnexpress.net/apple-co-the-ra-bon-phien-ban-iphone-pro-2027-5154808.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Apple có thể ra bốn phiên bản iPhone Pro 2027",
+    "description": "Apple được cho là sẽ công bố song song hai phiên bản iPhone Pro và Pro Max với màn hình phẳng và hai điện thoại có màn hình cong bốn cạnh.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/11/iphone-1796951111-8524-1796951117.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=_NMRwViU2001ls2Mje0g4g",
+    "link": "https://vnexpress.net/apple-co-the-ra-bon-phien-ban-iphone-pro-2027-5154808.html",
+    "published_at": "Sat, 12 Dec 2026 15:00:00 +0700",
+    "createAt": "2026-12-12T08:00:00.000Z",
+    "thumbnail_blurhash": "L1688C_10000-;t6M{Io004:~p~p"
   }
 ]
