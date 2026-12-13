@@ -1233,5 +1233,31 @@
     "published_at": "Sun, 13 Dec 2026 00:00:00 +0700",
     "createAt": "2026-12-12T17:00:00.000Z",
     "thumbnail_blurhash": "L98;PyDh9F-=_ND$IU-;%gRPRkt8"
+  },
+  {
+    "id": "https://vnexpress.net/xe-hyundai-co-the-tu-bo-chay-khi-co-chay-ben-canh-5155363.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Xe Hyundai có thể tự bỏ chạy khi có cháy bên cạnh",
+    "description": "Hyundai và Kia đăng ký bằng sáng chế giúp ôtô tự kích hoạt tính năng tự lái để chạy đến vị trí an toàn khi xe bên cạnh bốc cháy.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/12/Hyundai-1797049240-2136-1797049464.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=QkoiZvy-e5PKFFoZDQ_ygQ",
+    "link": "https://vnexpress.net/xe-hyundai-co-the-tu-bo-chay-khi-co-chay-ben-canh-5155363.html",
+    "published_at": "Sun, 13 Dec 2026 05:00:00 +0700",
+    "createAt": "2026-12-12T22:00:00.000Z",
+    "thumbnail_blurhash": "LMSigQ-;%f?b~qxuRjRjxuofRjWB"
+  },
+  {
+    "id": "https://vnexpress.net/cuc-csgt-khong-can-lo-giai-trinh-neu-pham-luat-khi-nhuong-xe-uu-tien-5155512.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Cục CSGT: Không cần lo giải trình nếu phạm luật khi nhường xe ưu tiên",
+    "description": "Cục CSGT cho biết hệ thống camera AI sẽ loại trừ trường hợp phương tiện vượt đèn đỏ, di chuyển lệch làn để nhường xe ưu tiên.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/12/newyear-jpg-jpg-1797087751-6724-1797087865.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=sEHqrIjj56vkXm-fL9CPzQ",
+    "link": "https://vnexpress.net/cuc-csgt-khong-can-lo-giai-trinh-neu-pham-luat-khi-nhuong-xe-uu-tien-5155512.html",
+    "published_at": "Sun, 13 Dec 2026 06:00:00 +0700",
+    "createAt": "2026-12-12T23:00:00.000Z",
+    "thumbnail_blurhash": "L59t119F03~B%g$*9GS$00tS~UE1"
   }
 ]
