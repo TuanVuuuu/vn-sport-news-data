@@ -687,5 +687,31 @@
     "published_at": "Sun, 13 Dec 2026 05:00:00 +0700",
     "createAt": "2026-12-12T22:00:00.000Z",
     "thumbnail_blurhash": "LbQA26-;_3IU~Xj]R*ofM_RjM{xu"
+  },
+  {
+    "id": "https://vnexpress.net/4-thay-doi-o-gan-khi-ban-uong-bia-thuong-xuyen-5155063.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "4 thay đổi ở gan khi bạn uống bia thường xuyên",
+    "description": "Uống bia thường xuyên khiến gan phải chuyển hóa ethanol, làm tăng nguy cơ tích tụ chất béo, viêm, hình thành mô sẹo và ung thư gan.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/11/ruou-bia-1796973179-3403-1796973219.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=6SZI2NdQilWvgWQj4mEUJQ",
+    "link": "https://vnexpress.net/4-thay-doi-o-gan-khi-ban-uong-bia-thuong-xuyen-5155063.html",
+    "published_at": "Sun, 13 Dec 2026 06:00:00 +0700",
+    "createAt": "2026-12-12T23:00:00.000Z",
+    "thumbnail_blurhash": "LHI4hSbv={XN^-^ks+IpI]oz%1$N"
+  },
+  {
+    "id": "https://vnexpress.net/cac-phuong-phap-sinh-thiet-ton-thuong-tuyen-vu-5155314.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Các phương pháp sinh thiết tổn thương tuyến vú",
+    "description": "Chọc hút kim nhỏ, sinh thiết kim lõi, sinh thiết hút chân không giúp xác định bản chất của các tổn thương trong tuyến vú.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/12/chi-minh-tu-va-n-1797044297-1140-1797044380.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=-o7D3YvtUOa7tYXIYGeKjg",
+    "link": "https://vnexpress.net/cac-phuong-phap-sinh-thiet-ton-thuong-tuyen-vu-5155314.html",
+    "published_at": "Sun, 13 Dec 2026 06:00:00 +0700",
+    "createAt": "2026-12-12T23:00:00.000Z",
+    "thumbnail_blurhash": "LHF$R@00s;V@~pkDIAIU-;bJIUof"
   }
 ]
