@@ -1194,5 +1194,57 @@
     "published_at": "Sun, 13 Dec 2026 20:07:26 +0700",
     "createAt": "2026-12-13T13:07:26.000Z",
     "thumbnail_blurhash": "L7IO2:9b00~UXm8xM^NF$^?v.7xa"
+  },
+  {
+    "id": "https://vnexpress.net/diem-tin-21h-trien-lam-quoc-phong-don-gan-700-000-luot-khach-mien-bac-co-the-don-dot-ret-nhat-tu-dau-mua-5155659.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "Điểm tin 21h: Triển lãm quốc phòng đón gần 700.000 lượt khách | Miền Bắc có thể đón đợt rét nhất từ đầu mùa",
+    "description": "Nhà tái định cư Trương Định dự kiến giá 37-39 triệu đồng/m2; Chính phủ Bỉ sụp đổ sau thất bại đàm phán ngân sách...",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/13/179715626586021479483505191090-7954-4800-1797156305.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=lQl1UtyFlyd1iLWb_FRgyQ",
+    "link": "https://vnexpress.net/diem-tin-21h-trien-lam-quoc-phong-don-gan-700-000-luot-khach-mien-bac-co-the-don-dot-ret-nhat-tu-dau-mua-5155659.html",
+    "published_at": "Sun, 13 Dec 2026 17:06:11 +0700",
+    "createAt": "2026-12-13T10:06:11.000Z",
+    "thumbnail_blurhash": "LLD,G-$-%Mt8_L$,NEWB%Jn*jEWT"
+  },
+  {
+    "id": "https://vnexpress.net/quoc-cuong-ap-luc-khi-dong-vai-nguoi-nang-120-kg-5155663.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "Quốc Cường áp lực khi đóng vai người nặng 120 kg",
+    "description": "Diễn viên Quốc Cường nói nhiều lần kiệt sức khi hóa trang để vào vai người nặng 120 kg, thất nghiệp ở tuổi U60, trong phim điện ảnh mới.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/13/quoc-cuong-1797159399-7989-1797159770.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=5B1AU9W_W63KC8mYx4LMzQ",
+    "link": "https://vnexpress.net/quoc-cuong-ap-luc-khi-dong-vai-nguoi-nang-120-kg-5155663.html",
+    "published_at": "Sun, 13 Dec 2026 20:48:47 +0700",
+    "createAt": "2026-12-13T13:48:47.000Z",
+    "thumbnail_blurhash": "LgMFIg??o}xv^RKNs:k9X8t7niM{"
+  },
+  {
+    "id": "https://vnexpress.net/doanh-nghiep-can-bo-tam-ly-so-mat-quyen-de-don-song-m-a-5155648.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "Doanh nghiệp cần bỏ tâm lý 'sợ mất quyền' để đón sóng M&amp;A",
+    "description": "Trong bối cảnh vốn nội chiếm 52% giá trị các thương vụ mua bán - sáp nhập (M&amp;A) tại Việt Nam, chuyên gia cho rằng doanh nghiệp cần thay đổi định kiến sở hữu để liên kết và mở rộng quy mô.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/13/dsc08737-jpg-1797168847-2910-1797169936.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Q60j-1FpagjMSji0pAWmGQ",
+    "link": "https://vnexpress.net/doanh-nghiep-can-bo-tam-ly-so-mat-quyen-de-don-song-m-a-5155648.html",
+    "published_at": "Sun, 13 Dec 2026 20:52:55 +0700",
+    "createAt": "2026-12-13T13:52:55.000Z",
+    "thumbnail_blurhash": "LW9t+@s,E9I_x|s:axNfo*j?jbj^"
+  },
+  {
+    "id": "https://vnexpress.net/kha-ngan-sinh-con-gai-dau-long-tai-benh-vien-aih-5155689.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "Khả Ngân sinh con gái đầu lòng tại bệnh viện AIH",
+    "description": "Diễn viên Khả Ngân vừa sinh con gái đầu lòng tại Bệnh viện Quốc tế Mỹ, được chăm sóc sức khỏe và hỗ trợ phục hồi toàn diện sau sinh.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/13/kha-ngan-1797171249-5797-1797171504.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=KRldQgHqnEKL0dEt3qcAzA",
+    "link": "https://vnexpress.net/kha-ngan-sinh-con-gai-dau-long-tai-benh-vien-aih-5155689.html",
+    "published_at": "Sun, 13 Dec 2026 21:20:00 +0700",
+    "createAt": "2026-12-13T14:20:00.000Z",
+    "thumbnail_blurhash": "LFMH3z00LL_MPD9vIWn$Yit-ni-o"
   }
 ]
