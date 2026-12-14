@@ -271,5 +271,31 @@
     "published_at": "Mon, 14 Dec 2026 16:00:00 +0700",
     "createAt": "2026-12-14T09:00:00.000Z",
     "thumbnail_blurhash": "LbIFhX~p.RNd-oofx]WCyDNK=#$+"
+  },
+  {
+    "id": "https://vnexpress.net/quang-ngai-tim-nha-dau-tu-benh-vien-da-khoa-650-ty-5155582.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Quảng Ngãi tìm nhà đầu tư bệnh viện đa khoa 650 tỷ",
+    "description": "Quảng Ngãi kêu gọi doanh nghiệp xây bệnh viện đa khoa khoảng 650 tỷ đồng trên gần 4 ha đất lúa ở xã Tư Nghĩa, gần cao tốc nối Đà Nẵng, quy mô 450 giường nội trú.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/13/cao-toc-da-nang-quang-ngai-179-5756-1420-1797131561.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=eREsGpTq-GtkwnX3gm1cgg",
+    "link": "https://vnexpress.net/quang-ngai-tim-nha-dau-tu-benh-vien-da-khoa-650-ty-5155582.html",
+    "published_at": "Mon, 14 Dec 2026 17:17:00 +0700",
+    "createAt": "2026-12-14T10:17:00.000Z",
+    "thumbnail_blurhash": "LADvx[9]01-o0vR$~CR+J5%2M}Rk"
+  },
+  {
+    "id": "https://vnexpress.net/thieu-nien-ngung-tim-ba-lan-duoc-cuu-song-5156090.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Thiếu niên ngưng tim ba lần được cứu sống",
+    "description": "Thiếu niên 14 tuổi viêm cơ tim cấp, ngưng tim ba lần, được các bác sĩ bệnh viện ở Cần Thơ cứu sống nhờ kỹ thuật ECMO.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/NAMBENHNHIANGIANG-1797242598-3105-1797242805.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Ron3ENRIKMz-JgU1CJhLbA",
+    "link": "https://vnexpress.net/thieu-nien-ngung-tim-ba-lan-duoc-cuu-song-5156090.html",
+    "published_at": "Mon, 14 Dec 2026 18:36:38 +0700",
+    "createAt": "2026-12-14T11:36:38.000Z",
+    "thumbnail_blurhash": "LGFiS[x^~qxu~oRh-;kD4.IV%1xu"
   }
 ]
