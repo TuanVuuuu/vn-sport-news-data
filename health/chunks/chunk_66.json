@@ -245,5 +245,31 @@
     "published_at": "Mon, 14 Dec 2026 15:00:00 +0700",
     "createAt": "2026-12-14T08:00:00.000Z",
     "thumbnail_blurhash": "L6D[;40J02{U^XxI4{Xl0B^m,%yS"
+  },
+  {
+    "id": "https://vnexpress.net/bi-8-benh-vien-tu-choi-san-phu-vuot-130-km-cap-cuu-trong-dem-5156022.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Bị 8 bệnh viện từ chối, sản phụ vượt 130 km cấp cứu trong đêm",
+    "description": "Bất ngờ sinh con tại ký túc xá ở huyện Wando lúc rạng sáng, người phụ nữ được lực lượng cứu hộ hỗ trợ qua cuộc gọi video trước khi chuyển viện an toàn.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/14/akr20261210181800054-i-p4-1797-1276-8488-1797236540.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=U9w0hmqcs6cc3MiSU0QIKQ",
+    "link": "https://vnexpress.net/bi-8-benh-vien-tu-choi-san-phu-vuot-130-km-cap-cuu-trong-dem-5156022.html",
+    "published_at": "Mon, 14 Dec 2026 15:41:37 +0700",
+    "createAt": "2026-12-14T08:41:37.000Z",
+    "thumbnail_blurhash": "LeHLb+wM%2-o~WMxWC%M%MIUNHxu"
+  },
+  {
+    "id": "https://vnexpress.net/vi-sao-an-hanh-toi-khien-hoi-tho-co-mui-keo-dai-5155927.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Vì sao ăn hành, tỏi khiến hơi thở có mùi kéo dài?",
+    "description": "Sau khi ăn hành, tỏi, các hợp chất lưu huỳnh được hấp thu vào máu, theo máu đến phổi và thoát ra qua hơi thở, khiến mùi khó chịu kéo dài nhiều giờ.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/14/to-i-jpeg-1797234805-5792-1797234901.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=T-qUMrmB4BAkd47SECLEJQ",
+    "link": "https://vnexpress.net/vi-sao-an-hanh-toi-khien-hoi-tho-co-mui-keo-dai-5155927.html",
+    "published_at": "Mon, 14 Dec 2026 16:00:00 +0700",
+    "createAt": "2026-12-14T09:00:00.000Z",
+    "thumbnail_blurhash": "LbIFhX~p.RNd-oofx]WCyDNK=#$+"
   }
 ]
