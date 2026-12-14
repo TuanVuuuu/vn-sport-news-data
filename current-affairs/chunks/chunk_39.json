@@ -154,5 +154,31 @@
     "published_at": "Mon, 14 Dec 2026 06:00:00 +0700",
     "createAt": "2026-12-13T23:00:00.000Z",
     "thumbnail_blurhash": "LHHeqIRjVr_3.TIoM{-;9ZxuR+tS"
+  },
+  {
+    "id": "https://vnexpress.net/chay-7-xe-dau-keo-o-hai-phong-5155815.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Cháy 7 xe đầu kéo ở Hải Phòng",
+    "description": "Sau tiếng nổ lớn từ bãi xe xã Lai Khê, một đầu xe đầu kéo bốc cháy, lan sang các phương tiện bên cạnh.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/9f6aca271fee4f09a3eb3cb9a80f82-3742-7823-1797215808.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=PcB8UmgdqmV505agwUGrcA&t=image",
+    "link": "https://vnexpress.net/chay-7-xe-dau-keo-o-hai-phong-5155815.html",
+    "published_at": "Mon, 14 Dec 2026 10:09:00 +0700",
+    "createAt": "2026-12-14T03:09:00.000Z",
+    "thumbnail_blurhash": "LJIewt}W0iRk;M$hI;S20$Nc^io|"
+  },
+  {
+    "id": "https://vnexpress.net/nhung-co-vat-cong-giao-hang-tram-nam-tuoi-o-tp-hcm-5155655.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Những cổ vật Công giáo hàng trăm năm tuổi ở TP HCM",
+    "description": "Thánh giá từng thuộc sở hữu của vua Bảo Đại, tượng thánh bằng đồng thế kỷ 19 cùng nhiều cổ vật được trưng bày tại Đại chủng viện Thánh Giuse Sài Gòn.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/233a2393-1797214675.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Zyc4TOpQG2PeY7nyEuM2jA",
+    "link": "https://vnexpress.net/nhung-co-vat-cong-giao-hang-tram-nam-tuoi-o-tp-hcm-5155655.html",
+    "published_at": "Mon, 14 Dec 2026 10:22:24 +0700",
+    "createAt": "2026-12-14T03:22:24.000Z",
+    "thumbnail_blurhash": "LFFEy4-pVt%2~VjbIVkCt7WBM|bb"
   }
 ]
