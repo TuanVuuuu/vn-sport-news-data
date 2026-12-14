@@ -979,6 +979,20 @@
       },
       "created_at": "2026-11-08T20:27:11.343Z",
       "updated_at": "2026-11-13T04:33:02.668Z"
+    },
+    {
+      "device_id": "D425EFD9-ED8D-4E9C-845B-F00D4B9EA5FF",
+      "fcm_token": "cGa9p-o1T0getEh_PtVBK9:APA91bFBIgkWE8ZBfDCfaNlaW_zZhA2dzlyLLsw2aH4bflCex_eFIejTu5y5SLDYS0SyviP9lZoRP3axHa92Wn2gXu0KJF9CJu-v_z0NQIWcchJ64N1W3Os",
+      "platform": "ios",
+      "preferences": {
+        "enabled": true,
+        "max_per_day": 3,
+        "categories": [
+          "featured"
+        ]
+      },
+      "created_at": "2026-12-14T03:53:25.096Z",
+      "updated_at": "2026-12-14T03:53:25.096Z"
     }
   ]
 }
