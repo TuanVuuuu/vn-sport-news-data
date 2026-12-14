@@ -1051,5 +1051,31 @@
     "published_at": "Mon, 14 Dec 2026 11:20:34 +0700",
     "createAt": "2026-12-14T04:20:34.000Z",
     "thumbnail_blurhash": "LUDw1q%KoutK??j]RjWnWCRkRkV{"
+  },
+  {
+    "id": "https://vnexpress.net/dong-dat-rung-chuyen-cam-tuc-61-nguoi-chet-5155840.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Động đất rung chuyển Cam Túc, 61 người chết",
+    "description": "Ít nhất 61 người thiệt mạng trong trận động đất 5,8 độ tại Cam Túc, khiến Chủ tịch Tập phải ra chỉ thị khẩn giữa chuyến công du Mỹ.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/20261214t023953z491258478rc2e7-2895-9542-1797218527.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=CFJZmugoDI8mOLEdOjc4lQ",
+    "link": "https://vnexpress.net/dong-dat-rung-chuyen-cam-tuc-61-nguoi-chet-5155840.html",
+    "published_at": "Mon, 14 Dec 2026 10:22:39 +0700",
+    "createAt": "2026-12-14T03:22:39.000Z",
+    "thumbnail_blurhash": "LDCPVAIUoaRk~qE2IVR*~VRjWXxF"
+  },
+  {
+    "id": "https://vnexpress.net/nha-may-quoc-phong-bi-san-phang-sau-vu-no-nhu-bom-nguyen-tu-5155850.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Nhà máy quốc phòng bị san phẳng sau vụ nổ 'như bom nguyên tử'",
+    "description": "Vụ nổ tại nhà máy thuốc nổ ở thị trấn Baric đã phá hủy nhiều công trình, khiến ít nhất 14 người chết và hơn 1.700 người bị thương.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/Anh-1-1797218548.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=HhYeGJqwOgwrEBn4u_EFuA",
+    "link": "https://vnexpress.net/nha-may-quoc-phong-bi-san-phang-sau-vu-no-nhu-bom-nguyen-tu-5155850.html",
+    "published_at": "Mon, 14 Dec 2026 13:30:13 +0700",
+    "createAt": "2026-12-14T06:30:13.000Z",
+    "thumbnail_blurhash": "LGB.D|6,1I|=?JT1S5r;F}$+$jI:"
   }
 ]
