@@ -648,5 +648,70 @@
     "published_at": "Tue, 15 Dec 2026 13:05:07 +0700",
     "createAt": "2026-12-15T06:05:07.000Z",
     "thumbnail_blurhash": "LWLVXV]-EMIo~A=yoKNaE1NG-UoL"
+  },
+  {
+    "id": "https://vnexpress.net/suyt-mat-nhan-cau-vi-40-con-gioi-an-sau-hoc-mat-5156211.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Suýt mất nhãn cầu vì 40 con giòi ăn sâu hốc mắt",
+    "description": "Cụ bà 85 tuổi nhập viện trong tình trạng suy kiệt, vùng mắt trái có ổ loét hoại tử chảy máu, bốc mùi hôi và chứa hàng chục ấu trùng ruồi ký sinh.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/15/images-1797315868-2632-1797315871.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=DkgHrIYtuG4v_To7EFl7fw",
+    "link": "https://vnexpress.net/suyt-mat-nhan-cau-vi-40-con-gioi-an-sau-hoc-mat-5156211.html",
+    "published_at": "Tue, 15 Dec 2026 13:24:55 +0700",
+    "createAt": "2026-12-15T06:24:55.000Z",
+    "thumbnail_blurhash": "LJOzY.-;j[~q%g-:s:V@?bxu%MIU"
+  },
+  {
+    "id": "https://vnexpress.net/ro-nieu-quan-sau-phau-thuat-ung-thu-co-tu-cung-5156332.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Rò niệu quản sau phẫu thuật ung thư cổ tử cung",
+    "description": "Chị Hạnh, 40 tuổi, bị rò niệu quản trái sau phẫu thuật ung thư cổ tử cung khiến nước tiểu liên tục rò rỉ.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/15/hinh-wb-1797311071-9995-1797311099.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qZ8bBVDiGCyviSh2ggYN-g",
+    "link": "https://vnexpress.net/ro-nieu-quan-sau-phau-thuat-ung-thu-co-tu-cung-5156332.html",
+    "published_at": "Tue, 15 Dec 2026 14:00:00 +0700",
+    "createAt": "2026-12-15T07:00:00.000Z",
+    "thumbnail_blurhash": "LhKevhRoV[t8~Roft6oy%GRkWBoL"
+  },
+  {
+    "id": "https://vnexpress.net/su-that-dang-sau-virus-bi-an-khien-hang-loat-nguoi-my-do-benh-5156347.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Sự thật đằng sau 'virus bí ẩn' khiến hàng loạt người Mỹ đổ bệnh",
+    "description": "Làn sóng bệnh hô hấp tăng mạnh dịp cuối năm khiến mạng xã hội Mỹ rộ tin đồn về virus bí ẩn, song bác sĩ cho biết thực chất người dân đang mắc chồng các loại virus thông thường.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/15/111552160-mediaitem111552159-1-9374-5464-1797314160.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=erglLpIpvx2uEWeR19Yf2Q",
+    "link": "https://vnexpress.net/su-that-dang-sau-virus-bi-an-khien-hang-loat-nguoi-my-do-benh-5156347.html",
+    "published_at": "Tue, 15 Dec 2026 14:14:52 +0700",
+    "createAt": "2026-12-15T07:14:52.000Z",
+    "thumbnail_blurhash": "LOCF;m5Q#nK2~VE1s.NutRrqkqV@"
+  },
+  {
+    "id": "https://vnexpress.net/viem-tai-giua-man-tinh-an-mon-xuong-tai-5156356.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Viêm tai giữa mạn tính ăn mòn xương tai",
+    "description": "Chị Thúy, 35 tuổi, viêm tai giữa mạn tính, nay chảy dịch và nghe kém nặng, bác sĩ phát hiện xương chũm bị ăn mòn.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/15/1-1797316201-1255-1797316288.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=INDBCKGFbIxPvhO-QfYOSQ",
+    "link": "https://vnexpress.net/viem-tai-giua-man-tinh-an-mon-xuong-tai-5156356.html",
+    "published_at": "Tue, 15 Dec 2026 15:00:00 +0700",
+    "createAt": "2026-12-15T08:00:00.000Z",
+    "thumbnail_blurhash": "LYK2SSp1obbc~R?aM{oIWC-;M|Rj"
+  },
+  {
+    "id": "https://vnexpress.net/nguyen-nhan-khien-mun-trung-ca-tai-phat-5156338.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Nguyên nhân khiến mụn trứng cá tái phát",
+    "description": "Tăng tiết bã nhờn, thay đổi nội tiết, chăm sóc da chưa phù hợp hoặc ngừng điều trị quá sớm khiến mụn trứng cá quay trở lại.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/15/1793672207567bec7bc6b0e981231c-8794-9167-1797318636.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=8bYKi5_WibtQ8vDKo80Z0w",
+    "link": "https://vnexpress.net/nguyen-nhan-khien-mun-trung-ca-tai-phat-5156338.html",
+    "published_at": "Tue, 15 Dec 2026 15:00:00 +0700",
+    "createAt": "2026-12-15T08:00:00.000Z",
+    "thumbnail_blurhash": "LLLgw.~C4n9F_N9FVss,8^McM{R*"
   }
 ]
