@@ -661,5 +661,31 @@
     "published_at": "Tue, 15 Dec 2026 19:00:00 +0700",
     "createAt": "2026-12-15T12:00:00.000Z",
     "thumbnail_blurhash": "L8574lt:Q+p1HXR4oyngHqjYbvRO"
+  },
+  {
+    "id": "https://vnexpress.net/chuyen-tinh-hoa-hau-dep-nhat-hong-kong-va-hai-ty-phu-5156359.html",
+    "category_id": "entertainment",
+    "category_name": "Giải trí",
+    "source": "VnExpress",
+    "title": "Chuyện tình 'hoa hậu đẹp nhất Hong Kong' và hai tỷ phú",
+    "description": "Khi ông Lưu Loan Hùng mua bài quảng cáo chúc mừng sinh nhật Lý Gia Hân năm 2006, cô lại ở bên thiếu gia nhà họ Hứa.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/15/hanh-1797319454-7665-1797320912.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=DHhl2oKF2FlO7EKzmIaYLQ",
+    "link": "https://vnexpress.net/chuyen-tinh-hoa-hau-dep-nhat-hong-kong-va-hai-ty-phu-5156359.html",
+    "published_at": "Tue, 15 Dec 2026 20:00:00 +0700",
+    "createAt": "2026-12-15T13:00:00.000Z",
+    "thumbnail_blurhash": "LaL5L4%Mp{yD?^SNw|nOR*RjsmkW"
+  },
+  {
+    "id": "https://vnexpress.net/doan-phim-hoang-hau-cuoi-cung-tai-hien-am-thuc-hoang-cung-5153470.html",
+    "category_id": "entertainment",
+    "category_name": "Giải trí",
+    "source": "VnExpress",
+    "title": "Đoàn phim 'Hoàng hậu cuối cùng' tái hiện ẩm thực hoàng cung",
+    "description": "Đoàn phim \"Hoàng hậu cuối cùng\" - Tăng Thanh Hà đóng chính - tái hiện bữa cơm thường nhật của gia đình hoàng gia với cá bống kho, canh rau.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/15/tao-hinh-hhcc-1797329753-8819-1797330257.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=dfitE3FO51XUhnCufK_J0Q",
+    "link": "https://vnexpress.net/doan-phim-hoang-hau-cuoi-cung-tai-hien-am-thuc-hoang-cung-5153470.html",
+    "published_at": "Tue, 15 Dec 2026 20:37:13 +0700",
+    "createAt": "2026-12-15T13:37:13.000Z",
+    "thumbnail_blurhash": "LHIhmJRjNG-p~VIoi_D%00tQxaD%"
   }
 ]
