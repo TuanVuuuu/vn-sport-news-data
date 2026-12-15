@@ -570,5 +570,31 @@
     "published_at": "Wed, 16 Dec 2026 00:00:00 +0700",
     "createAt": "2026-12-15T17:00:00.000Z",
     "thumbnail_blurhash": "LEC@,po#KmId}yTLMyR350og=Taz"
+  },
+  {
+    "id": "https://vnexpress.net/tu-cong-xuong-nhen-giang-den-la-co-dau-san-xuat-5154658.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Từ công xưởng nhện giăng đến lá cờ đầu sản xuất",
+    "description": "Tại miền Bắc, công nhân xí nghiệp dệt lớn nhất Đông Dương phải đi trông xe, nuôi lợn, đóng gạch. Công xưởng tơ thành nơi nhện se tơ. Ở phía Nam, nhà máy thuốc lá hiện đại nhất cả nước cũng lâm vào cảnh đắp chiếu, nhân viên phải tự đi trồng thuốc lá.",
+    "thumbnail_url": "https://i1-vnexpress.vnecdn.net/2026/12/15/top-1797318694-7348-1797318803.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=KCu8A-Wg1zICGXWpEHDwWg&t=image",
+    "link": "https://vnexpress.net/tu-cong-xuong-nhen-giang-den-la-co-dau-san-xuat-5154658.html",
+    "published_at": "Wed, 16 Dec 2026 05:00:00 +0700",
+    "createAt": "2026-12-15T22:00:00.000Z",
+    "thumbnail_blurhash": "LPGuOroxRhtS~X-okDR-Eo$~oGW@"
+  },
+  {
+    "id": "https://vnexpress.net/thao-do-san-van-dong-long-an-chao-lua-bong-da-mien-tay-5156519.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Tháo dỡ 'chảo lửa' một thời của bóng đá miền Tây",
+    "description": "Sân vận động Long An, \"chảo lửa\" một thời của bóng đá miền Tây sau 40 năm hoạt động bắt đầu tháo dỡ, trả mặt bằng để làm quảng trường.",
+    "thumbnail_url": "https://i1-vnexpress.vnecdn.net/2026/12/15/wm1-2aoborjia5jhp2iieowlw64pwgzyizbfxyccqp3y-1797345444.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=DRAnXczLhAcWenNlRgVpYw",
+    "link": "https://vnexpress.net/thao-do-san-van-dong-long-an-chao-lua-bong-da-mien-tay-5156519.html",
+    "published_at": "Wed, 16 Dec 2026 06:00:00 +0700",
+    "createAt": "2026-12-15T23:00:00.000Z",
+    "thumbnail_blurhash": "L8Dl_]4o-@xu%_NHxKWB_ND%Mwa~"
   }
 ]
