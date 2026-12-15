@@ -895,5 +895,31 @@
     "published_at": "Tue, 15 Dec 2026 05:00:00 +0700",
     "createAt": "2026-12-14T22:00:00.000Z",
     "thumbnail_blurhash": "L85$lpW9oXs?yGb{eQnMIQi^akaw"
+  },
+  {
+    "id": "https://vnexpress.net/pho-chu-tich-apple-chia-se-ly-do-siri-ai-co-tieng-viet-sau-hai-thang-5155954.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Phó chủ tịch Apple chia sẻ lý do Siri AI có tiếng Việt sau hai tháng",
+    "description": "Phó chủ tịch Apple Greg Joswiak cho biết kiến trúc mới của Siri AI cùng sự ưu tiên thị trường Việt Nam giúp ngôn ngữ bản địa được hỗ trợ chỉ sau hai tháng.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/wm1-wm1-Joz-1797231976-2706-1797232109.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=OVLsZMYRrm5nCvYmZbqe9g",
+    "link": "https://vnexpress.net/pho-chu-tich-apple-chia-se-ly-do-siri-ai-co-tieng-viet-sau-hai-thang-5155954.html",
+    "published_at": "Tue, 15 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-15T01:00:00.000Z",
+    "thumbnail_blurhash": "LvNJ?^?v.9xv~qRPX8kCR+WARjof"
+  },
+  {
+    "id": "https://vnexpress.net/gan-80-co-quan-chinh-phu-my-bi-hacker-dung-ai-tan-cong-5156136.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Gần 80 cơ quan chính phủ Mỹ bị hacker dùng AI tấn công",
+    "description": "NASA, Bộ Năng lượng cùng gần 80 cơ quan của Mỹ trở thành nạn nhân của làn sóng tấn công mạng bằng AI quy mô lớn, khai thác lỗ hổng Microsoft.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/2024t133233z-mt1sipa000lmo5fa-4797-6605-1797257865.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=2buQ2yNmrkmlPpT-ET3OQA",
+    "link": "https://vnexpress.net/gan-80-co-quan-chinh-phu-my-bi-hacker-dung-ai-tan-cong-5156136.html",
+    "published_at": "Tue, 15 Dec 2026 08:05:01 +0700",
+    "createAt": "2026-12-15T01:05:01.000Z",
+    "thumbnail_blurhash": "LeB::FM{xut7_NRPxvt7.8V@xvt7"
   }
 ]
