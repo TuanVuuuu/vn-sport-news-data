@@ -505,5 +505,31 @@
     "published_at": "Wed, 16 Dec 2026 01:00:00 +0700",
     "createAt": "2026-12-15T18:00:00.000Z",
     "thumbnail_blurhash": "LaGbVOWWxat8_NWBazof?HRjR*t7"
+  },
+  {
+    "id": "https://vnexpress.net/6-cach-ruou-bia-am-tham-anh-huong-suc-khoe-5156389.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "6 cách rượu bia âm thầm ảnh hưởng sức khỏe",
+    "description": "Rượu bia không chỉ gây tổn thương gan mà còn có thể làm gián đoạn giấc ngủ, ảnh hưởng trí nhớ và làm suy yếu hệ miễn dịch.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/15/bia1-1797318853-6898-1797319004.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=pZfi_ssAvwrWmw6VsXnbUg",
+    "link": "https://vnexpress.net/6-cach-ruou-bia-am-tham-anh-huong-suc-khoe-5156389.html",
+    "published_at": "Wed, 16 Dec 2026 02:00:00 +0700",
+    "createAt": "2026-12-15T19:00:00.000Z",
+    "thumbnail_blurhash": "LCGtpL}mSk-6-;0f9u%0020gs8%2"
+  },
+  {
+    "id": "https://vnexpress.net/5-mon-nen-an-hang-tuan-de-on-dinh-duong-huyet-5156007.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "5 món nên ăn hàng tuần để ổn định đường huyết",
+    "description": "Yến mạch, táo, quả mọng và các loại hạt giúp bổ sung chất xơ, protein, hỗ trợ kiểm soát đường huyết sau ăn.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/14/trung-yen-mach-1797235279.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=S-KPeByhBd-LI9sxGMPvCw",
+    "link": "https://vnexpress.net/5-mon-nen-an-hang-tuan-de-on-dinh-duong-huyet-5156007.html",
+    "published_at": "Wed, 16 Dec 2026 02:03:00 +0700",
+    "createAt": "2026-12-15T19:03:00.000Z",
+    "thumbnail_blurhash": "LNK1OH?wtn$%x]o#aet7XnoIRONH"
   }
 ]
