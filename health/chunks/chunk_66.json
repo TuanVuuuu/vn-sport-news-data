@@ -622,5 +622,31 @@
     "published_at": "Tue, 15 Dec 2026 12:00:00 +0700",
     "createAt": "2026-12-15T05:00:00.000Z",
     "thumbnail_blurhash": "LpS5q%xakCxZ-;j]fRof*0bbaeXS"
+  },
+  {
+    "id": "https://vnexpress.net/nhung-loai-rau-cu-quen-thuoc-giup-bao-ve-mat-5156232.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Những loại rau củ quen thuộc giúp bảo vệ mắt",
+    "description": "Ăn ớt chuông, khoai lang thường xuyên cung cấp vitamin, chất chống oxy hóa, góp phần duy trì sức khỏe võng mạc và các cấu trúc của mắt.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/15/ot-chuong-1797301968.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=JcAdwFULMeRcwJ7dnluT8A",
+    "link": "https://vnexpress.net/nhung-loai-rau-cu-quen-thuoc-giup-bao-ve-mat-5156232.html",
+    "published_at": "Tue, 15 Dec 2026 13:00:00 +0700",
+    "createAt": "2026-12-15T06:00:00.000Z",
+    "thumbnail_blurhash": "LVMYWN|tcXKc-4t1KKnlPTx@W=NL"
+  },
+  {
+    "id": "https://vnexpress.net/nhieu-tre-vua-chao-doi-da-mac-giang-mai-5156351.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Nhiều trẻ vừa chào đời đã mắc giang mai",
+    "description": "Nhiều trẻ sơ sinh nhập viện với tổn thương da, suy gan, suy đa tạng do giang mai lây từ mẹ trong thai kỳ, các bác sĩ cảnh báo cần phòng ngừa các bệnh lây truyền qua đường tình dục.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/15/anh-chup-man-hinh-luc-17973137-2548-3176-1797313760.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=truEU8UQ6AmCv3BCbUQzCQ",
+    "link": "https://vnexpress.net/nhieu-tre-vua-chao-doi-da-mac-giang-mai-5156351.html",
+    "published_at": "Tue, 15 Dec 2026 13:05:07 +0700",
+    "createAt": "2026-12-15T06:05:07.000Z",
+    "thumbnail_blurhash": "LWLVXV]-EMIo~A=yoKNaE1NG-UoL"
   }
 ]
