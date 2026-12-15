@@ -635,5 +635,31 @@
     "published_at": "Tue, 15 Dec 2026 07:51:23 +0700",
     "createAt": "2026-12-15T00:51:23.000Z",
     "thumbnail_blurhash": "LFEB{$U{03~o;Lw]pIIp56g3-.My"
+  },
+  {
+    "id": "https://vnexpress.net/ha-noi-doi-khac-qua-hai-mua-giai-chay-dem-5153316.html",
+    "category_id": "sports",
+    "category_name": "Thể thao",
+    "source": "VnExpress",
+    "title": "Hà Nội đổi khác qua hai mùa giải chạy đêm",
+    "description": "VnExpress Marathon Hanoi Midnight mùa thứ sáu xuất phát muộn hơn 10 phút và điều chỉnh một số đoạn trong cung đường để làm mới trải nghiệm runner.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/dji-d-1796632815.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=i-_QzvrIe6TFqfd5mcxrnA",
+    "link": "https://vnexpress.net/ha-noi-doi-khac-qua-hai-mua-giai-chay-dem-5153316.html",
+    "published_at": "Mon, 14 Dec 2026 16:00:00 +0700",
+    "createAt": "2026-12-14T09:00:00.000Z",
+    "thumbnail_blurhash": "LHG02Nxt.j%K8zoJSabFJgX7rpni"
+  },
+  {
+    "id": "https://vnexpress.net/mot-ha-noi-khac-nhin-tu-duong-chay-hanoi-midnight-5155991.html",
+    "category_id": "sports",
+    "category_name": "Thể thao",
+    "source": "VnExpress",
+    "title": "'Một Hà Nội khác' nhìn từ đường chạy Hanoi Midnight",
+    "description": "Cầu Long Biên, Nhà thờ Lớn và phố cổ hiện lên từ góc flycam trên cung đường bốn cự ly, từ lúc xuất phát 0h15 đến khi đóng đường 6h30.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/dji-d-1797238356.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=KGO3W7gO1-emvip7qIh2Xg",
+    "link": "https://vnexpress.net/mot-ha-noi-khac-nhin-tu-duong-chay-hanoi-midnight-5155991.html",
+    "published_at": "Mon, 14 Dec 2026 18:00:00 +0700",
+    "createAt": "2026-12-14T11:00:00.000Z",
+    "thumbnail_blurhash": "L38D^8?[02M}9cxZ$~M|4qD*$x%0"
   }
 ]
