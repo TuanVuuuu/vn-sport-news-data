@@ -531,5 +531,31 @@
     "published_at": "Tue, 15 Dec 2026 17:01:49 +0700",
     "createAt": "2026-12-15T10:01:49.000Z",
     "thumbnail_blurhash": "LXJ}Mk^QOWsA}Z$%o|s:t7bHWVn%"
+  },
+  {
+    "id": "https://vnexpress.net/prudential-niem-tin-dinh-hinh-chu-ky-tang-truong-nganh-bao-hiem-5156479.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Prudential: Niềm tin định hình chu kỳ tăng trưởng ngành bảo hiểm",
+    "description": "Doanh nghiệp bảo hiểm cần nâng cao chất lượng tư vấn, tôn trọng quyền lựa chọn và mở rộng các giải pháp bảo vệ phù hợp với nhu cầu khách hàng, theo Prudential.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/15/2aoborjfnbmvv170lapl5lvaklffkn-5539-2908-1797329661.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ITR_nZ-svRaqaujFZUSU0g",
+    "link": "https://vnexpress.net/prudential-niem-tin-dinh-hinh-chu-ky-tang-truong-nganh-bao-hiem-5156479.html",
+    "published_at": "Tue, 15 Dec 2026 17:30:00 +0700",
+    "createAt": "2026-12-15T10:30:00.000Z",
+    "thumbnail_blurhash": "LLD8zq}s,t$iVZwN-AxG=|$gspoL"
+  },
+  {
+    "id": "https://vnexpress.net/mat-hon-1-trieu-usd-vi-loi-chuyen-bitcoin-5156486.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Mất hơn 1 triệu USD vì lỗi chuyển Bitcoin",
+    "description": "Một thợ đào vừa lấy 23,2 Bitcoin trị giá 1,1 triệu USD mà không cần khóa riêng tư, sau khi chủ ví gửi tiền đến địa chỉ lỗi định dạng.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/15/2k7bhmfkhfk2faq6xq4tr2cx5m-jpe-9423-8587-1797327416.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=mCCohYJooKTm9EHqUBBZ7g",
+    "link": "https://vnexpress.net/mat-hon-1-trieu-usd-vi-loi-chuyen-bitcoin-5156486.html",
+    "published_at": "Tue, 15 Dec 2026 18:00:14 +0700",
+    "createAt": "2026-12-15T11:00:14.000Z",
+    "thumbnail_blurhash": "LaG|}^$Or@bG|^sUS2j@$OWpSMsn"
   }
 ]
