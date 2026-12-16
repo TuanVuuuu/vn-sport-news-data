@@ -1090,5 +1090,18 @@
     "published_at": "Wed, 16 Dec 2026 10:00:00 +0700",
     "createAt": "2026-12-16T03:00:00.000Z",
     "thumbnail_blurhash": "LCHoB_4.-?~DqF$+NFOrD4ozt,IA"
+  },
+  {
+    "id": "https://vnexpress.net/viettel-lam-mo-hinh-ai-hieu-sau-tieng-viet-5156715.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Viettel làm mô hình AI hiểu sâu tiếng Việt",
+    "description": "Viettel phát triển mô hình ngôn ngữ lớn VAI-1.3, được huấn luyện với hơn 80 tỷ token tiếng Việt và có một số điểm làm tốt hơn DeepSeek.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/16/a-nh-trong-nga-nh-tu-pha-p-tro-2205-5941-1797394140.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=H04ibpU9i7BjcmGpFqvuOQ",
+    "link": "https://vnexpress.net/viettel-lam-mo-hinh-ai-hieu-sau-tieng-viet-5156715.html",
+    "published_at": "Wed, 16 Dec 2026 14:09:30 +0700",
+    "createAt": "2026-12-16T07:09:30.000Z",
+    "thumbnail_blurhash": "LMLg@bXp4TIT?wIcXA9E-oog-=xs"
   }
 ]
