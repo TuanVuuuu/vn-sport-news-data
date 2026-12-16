@@ -752,5 +752,31 @@
     "published_at": "Wed, 16 Dec 2026 14:26:05 +0700",
     "createAt": "2026-12-16T07:26:05.000Z",
     "thumbnail_blurhash": "LMLOA.~V^l.8}@XmOr$%D}s;$*bD"
+  },
+  {
+    "id": "https://vnexpress.net/12-nhom-nganh-dai-hoc-dat-khach-nhat-nam-2026-5156631.html",
+    "category_id": "education",
+    "category_name": "Giáo dục",
+    "source": "VnExpress",
+    "title": "12 nhóm ngành đại học 'đắt khách' nhất năm 2026",
+    "description": "Kinh doanh, Công nghệ kỹ thuật và Quản lý, tài chính là ba nhóm ngành \"hot\" nhất năm nay, chiếm hơn 1/3 tổng số thí sinh nhập học.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/16/anhmanhinhluc17973882398085511-4209-4094-1797409286.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=uHSjoio5eLZocoKhISwZxg",
+    "link": "https://vnexpress.net/12-nhom-nganh-dai-hoc-dat-khach-nhat-nam-2026-5156631.html",
+    "published_at": "Wed, 16 Dec 2026 15:11:48 +0700",
+    "createAt": "2026-12-16T08:11:48.000Z",
+    "thumbnail_blurhash": "LTP?:o%N_N%L.8jrn#bJ?bf4M{j^"
+  },
+  {
+    "id": "https://vnexpress.net/dai-hoc-dau-tien-o-tp-hcm-cong-bo-muc-thuong-tet-2027-5156822.html",
+    "category_id": "education",
+    "category_name": "Giáo dục",
+    "source": "VnExpress",
+    "title": "Đại học đầu tiên ở TP HCM công bố mức thưởng Tết 2027",
+    "description": "Giảng viên hay hiệu trưởng trường Đại học Công thương TP HCM cùng nhận mức thưởng 35 triệu đồng dịp Tết 2027, tăng 5 triệu so với năm ngoái.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/16/934714941-n-1797408692-4696-1797409783.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ZpAzg9wYTiVO_7sUq1SgOA",
+    "link": "https://vnexpress.net/dai-hoc-dau-tien-o-tp-hcm-cong-bo-muc-thuong-tet-2027-5156822.html",
+    "published_at": "Wed, 16 Dec 2026 15:50:30 +0700",
+    "createAt": "2026-12-16T08:50:30.000Z",
+    "thumbnail_blurhash": "L8Igy2=_0cyA01NG}dRU07RloQRS"
   }
 ]
