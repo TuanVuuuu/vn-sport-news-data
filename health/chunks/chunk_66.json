@@ -1246,5 +1246,57 @@
     "published_at": "Wed, 16 Dec 2026 14:04:20 +0700",
     "createAt": "2026-12-16T07:04:20.000Z",
     "thumbnail_blurhash": "LAEM5;0u%N?Y00pdRh9D.74nI9x@"
+  },
+  {
+    "id": "https://vnexpress.net/dau-vung-xuong-cut-sau-nga-co-can-kham-5156801.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Đau vùng xương cụt sau ngã có cần khám?",
+    "description": "Tôi bị trượt chân ở cầu thang, ngã dập mông, hiện đau vùng xương cụt thì có cần đi khám không? (Hải Triều, 30 tuổi)",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/16/bs-han-logo-goc-1797404433-8665-1797404445.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=PDsyFtXdSE3NmP5CVvYbbA",
+    "link": "https://vnexpress.net/dau-vung-xuong-cut-sau-nga-co-can-kham-5156801.html",
+    "published_at": "Wed, 16 Dec 2026 15:00:00 +0700",
+    "createAt": "2026-12-16T08:00:00.000Z",
+    "thumbnail_blurhash": "LgNdaiE4bc%N~pkCRjRPWXWBxuof"
+  },
+  {
+    "id": "https://vnexpress.net/vi-sao-nen-kiem-tra-cholesterol-dinh-ky-5156716.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Vì sao nên kiểm tra cholesterol định kỳ?",
+    "description": "Kiểm tra cholesterol định kỳ có thể giúp phát hiện sớm mỡ máu cao, đánh giá nguy cơ tim mạch và ngăn ngừa biến chứng nguy hiểm.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/16/b944cae9f5-beebf9b18066-179739-8117-3872-1797391832.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=ai7GuEXGX4E-W4Qn4fjPWQ",
+    "link": "https://vnexpress.net/vi-sao-nen-kiem-tra-cholesterol-dinh-ky-5156716.html",
+    "published_at": "Wed, 16 Dec 2026 15:00:00 +0700",
+    "createAt": "2026-12-16T08:00:00.000Z",
+    "thumbnail_blurhash": "LPP=~S4THqtj^*rqtQb]?^Q.N^Ri"
+  },
+  {
+    "id": "https://vnexpress.net/be-gai-co-buou-mau-o-co-quan-sinh-duc-5156624.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Bé gái có bướu máu ở cơ quan sinh dục",
+    "description": "Như, 14 tuổi, vùng kín sưng loét và chảy máu, bác sĩ chẩn đoán bướu máu ở cơ quan sinh dục.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/16/image001-1797385429-5960-1797385577.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=OHs0aLq-sT0FJgjYqfHGcg",
+    "link": "https://vnexpress.net/be-gai-co-buou-mau-o-co-quan-sinh-duc-5156624.html",
+    "published_at": "Wed, 16 Dec 2026 15:00:00 +0700",
+    "createAt": "2026-12-16T08:00:00.000Z",
+    "thumbnail_blurhash": "LQJ[*i-;4pNz~MWBoes*-iWCt4oe"
+  },
+  {
+    "id": "https://vnexpress.net/vi-sao-viem-mui-di-ung-thuong-nang-vao-buoi-toi-5156598.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Vì sao viêm mũi dị ứng thường nặng vào buổi tối?",
+    "description": "Tư thế nằm dễ làm niêm mạc mũi sung huyết, trong khi bụi trong phòng ngủ kích hoạt dị ứng, khiến triệu chứng viêm mũi nặng hơn về đêm.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/16/tuyenphan-1797382898-2201-1797382956.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=hB3MwIHSEackzyWVvpHurA",
+    "link": "https://vnexpress.net/vi-sao-viem-mui-di-ung-thuong-nang-vao-buoi-toi-5156598.html",
+    "published_at": "Wed, 16 Dec 2026 15:00:00 +0700",
+    "createAt": "2026-12-16T08:00:00.000Z",
+    "thumbnail_blurhash": "LjFZc}vzlVyEK6NHo}ShRjbIt7sl"
   }
 ]
