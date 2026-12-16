@@ -1129,5 +1129,44 @@
     "published_at": "Wed, 16 Dec 2026 11:00:00 +0700",
     "createAt": "2026-12-16T04:00:00.000Z",
     "thumbnail_blurhash": "LZJ*uH.7*0%f$wyEi^xut6x]W?o~"
+  },
+  {
+    "id": "https://vnexpress.net/chung-sot-xuat-huyet-den-3-tai-xuat-o-mien-nam-sau-7-nam-5156749.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Chủng sốt xuất huyết DEN-3 tái xuất ở miền Nam sau 7 năm",
+    "description": "Chủng virus DEN-3 được phát hiện trở lại sau 7 năm vắng bóng, trong bối cảnh sốt xuất huyết ở miền Nam cao và kéo dài bất thường đến giữa tháng 12.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/16/wm1-wm1-muo-i-webp-1797396037-9010-1797396181.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ULBAq2O7R5VslLI3VuAQxA",
+    "link": "https://vnexpress.net/chung-sot-xuat-huyet-den-3-tai-xuat-o-mien-nam-sau-7-nam-5156749.html",
+    "published_at": "Wed, 16 Dec 2026 11:48:54 +0700",
+    "createAt": "2026-12-16T04:48:54.000Z",
+    "thumbnail_blurhash": "L8F6FF00E2?u4T?b%ht7_4_3IAMx"
+  },
+  {
+    "id": "https://vnexpress.net/dieu-gi-xay-ra-voi-suc-khoe-khi-thoi-tiet-nong-lanh-that-thuong-5156721.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Điều gì xảy ra với sức khỏe khi thời tiết nóng lạnh thất thường?",
+    "description": "Thời tiết thay đổi đột ngột có thể gây đau nửa đầu, khiến triệu chứng rối loạn tiền đình tiến triển nặng hơn hoặc dễ đột quỵ.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/16/dot-quy-1797391883-4089-1797391967.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=HxvowqRtQIf1YlgQEza59Q",
+    "link": "https://vnexpress.net/dieu-gi-xay-ra-voi-suc-khoe-khi-thoi-tiet-nong-lanh-that-thuong-5156721.html",
+    "published_at": "Wed, 16 Dec 2026 12:00:00 +0700",
+    "createAt": "2026-12-16T05:00:00.000Z",
+    "thumbnail_blurhash": "LqIF0t~qM_RQ-;x[WnnO-VozNZi^"
+  },
+  {
+    "id": "https://vnexpress.net/ba-thuc-uong-am-co-loi-cho-tieu-hoa-nhung-ngay-lanh-5156662.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Ba thức uống ấm có lợi cho tiêu hóa những ngày lạnh",
+    "description": "Trà bạc hà, trà gừng ấm không chỉ giúp giữ nhiệt cơ thể mà còn kích thích nhu động ruột, góp phần giảm đầy hơi.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/16/tra-bac-ha-1797388605.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=h4Pvkam-oVK4H8iNqMMG5Q",
+    "link": "https://vnexpress.net/ba-thuc-uong-am-co-loi-cho-tieu-hoa-nhung-ngay-lanh-5156662.html",
+    "published_at": "Wed, 16 Dec 2026 12:00:00 +0700",
+    "createAt": "2026-12-16T05:00:00.000Z",
+    "thumbnail_blurhash": "LNINdEobv#~D$_tRkqNG-VIUI.N_"
   }
 ]
