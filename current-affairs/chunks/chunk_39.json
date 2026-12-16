@@ -622,5 +622,31 @@
     "published_at": "Wed, 16 Dec 2026 09:10:48 +0700",
     "createAt": "2026-12-16T02:10:48.000Z",
     "thumbnail_blurhash": "LFFF$_4.xskXpy%LIVWAcGM|V@xa"
+  },
+  {
+    "id": "https://vnexpress.net/nha-tho-hong-tan-dinh-tron-150-tuoi-5156653.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Nhà thờ hồng Tân Định tròn 150 tuổi",
+    "description": "Nhà thờ màu hồng nổi tiếng trên đường Hai Bà Trưng, một trong những thánh đường lâu đời nhất thành phố, tròn 150 năm khánh thành hôm nay.",
+    "thumbnail_url": "https://i1-vnexpress.vnecdn.net/2026/12/16/wm1-wm1-wm1dji02081797389132-17973-7598-9526-1797389323.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=rovIjUa9P2jbtxT02LzWJw",
+    "link": "https://vnexpress.net/nha-tho-hong-tan-dinh-tron-150-tuoi-5156653.html",
+    "published_at": "Wed, 16 Dec 2026 09:50:15 +0700",
+    "createAt": "2026-12-16T02:50:15.000Z",
+    "thumbnail_blurhash": "LGF=s{aL5;OZ.TRP%MxaK6WD-os-"
+  },
+  {
+    "id": "https://vnexpress.net/mien-bac-don-them-khong-khi-lanh-co-noi-duoi-11-do-5156694.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Miền Bắc đón thêm không khí lạnh, có nơi dưới 11 độ",
+    "description": "Không khí lạnh tăng cường khiến miền Bắc có mưa, trời rét, vùng núi có nơi rét đậm, rét hại; nhiệt độ thấp nhất ở đồng bằng phổ biến 14-17 độ C.",
+    "thumbnail_url": "https://i1-vnexpress.vnecdn.net/2026/12/16/wm1-wm1-hn-gio-mu-a-of-1797391654-9873-1797391689.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=AEXtqoX9SB8SjNOIgLKtaA",
+    "link": "https://vnexpress.net/mien-bac-don-them-khong-khi-lanh-co-noi-duoi-11-do-5156694.html",
+    "published_at": "Wed, 16 Dec 2026 10:28:29 +0700",
+    "createAt": "2026-12-16T03:28:29.000Z",
+    "thumbnail_blurhash": "L6E.@VqG.m00ND?]000eMux_9GNF"
   }
 ]
