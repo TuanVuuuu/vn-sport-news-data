@@ -700,5 +700,31 @@
     "published_at": "Wed, 16 Dec 2026 13:30:00 +0700",
     "createAt": "2026-12-16T06:30:00.000Z",
     "thumbnail_blurhash": "LHD,Akx^?cW-_NR-%Ms;?vsks+M_"
+  },
+  {
+    "id": "https://vnexpress.net/chay-lon-trong-khu-du-lich-dai-nam-mot-nguoi-chet-5156859.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Cháy lớn trong Khu du lịch Đại Nam, một người chết",
+    "description": "Khu vực chứa nhiên liệu trong Khu du lịch Đại Nam, phường Phú An, bốc cháy dữ dội, cột khói đen cuồn cuộn, khiến một người tử vong, chiều 16/12.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/16/1797413746121b1841b4d02f082790-7245-3101-1797416323.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=dpACST_t0MIQtuYXgTMLnQ",
+    "link": "https://vnexpress.net/chay-lon-trong-khu-du-lich-dai-nam-mot-nguoi-chet-5156859.html",
+    "published_at": "Wed, 16 Dec 2026 16:30:43 +0700",
+    "createAt": "2026-12-16T09:30:43.000Z",
+    "thumbnail_blurhash": "LHEx|x0htK=f?^Dk%0NHO=#,sSJ6"
+  },
+  {
+    "id": "https://vnexpress.net/7-tuyen-cao-toc-ket-noi-san-bay-gia-binh-5156640.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "7 tuyến cao tốc kết nối sân bay Gia Bình",
+    "description": "Theo quy hoạch, sân bay quốc tế Gia Bình sẽ được kết nối với Hà Nội, Bắc Ninh, Hưng Yên, Hải Phòng và Quảng Ninh qua 7 tuyến cao tốc quy mô 6-10 làn xe.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/16/picture2-png-1797397806-3092-1797397958.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=ptY4k8f1yIoCofJrhtMPuQ",
+    "link": "https://vnexpress.net/7-tuyen-cao-toc-ket-noi-san-bay-gia-binh-5156640.html",
+    "published_at": "Wed, 16 Dec 2026 18:00:00 +0700",
+    "createAt": "2026-12-16T11:00:00.000Z",
+    "thumbnail_blurhash": "LDGSx._Mxu%N?^xvxujX%ifhjFM|"
   }
 ]
