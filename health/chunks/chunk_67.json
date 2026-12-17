@@ -245,5 +245,70 @@
     "published_at": "Thu, 17 Dec 2026 08:30:00 +0700",
     "createAt": "2026-12-17T01:30:00.000Z",
     "thumbnail_blurhash": "LTLX#w?vxsoe~qt6oJoftPoJjuoz"
+  },
+  {
+    "id": "https://vnexpress.net/nguoi-lon-tuoi-co-mo-ung-thu-phoi-duoc-khong-5157030.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Người lớn tuổi có mổ ung thư phổi được không?",
+    "description": "Bà tôi 74 tuổi, có khối u ác tính ở phổi kích thước khoảng 2 cm, phẫu thuật được không hay điều trị bằng phương pháp nào? (Minh Khoa)",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/17/hinh-bao-1797470499-7108-1797470527.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=IpqwGYzElQEydsz54lfXaA",
+    "link": "https://vnexpress.net/nguoi-lon-tuoi-co-mo-ung-thu-phoi-duoc-khong-5157030.html",
+    "published_at": "Thu, 17 Dec 2026 09:00:00 +0700",
+    "createAt": "2026-12-17T02:00:00.000Z",
+    "thumbnail_blurhash": "LaKef*?aadRR~VWabJt3E1bHjYog"
+  },
+  {
+    "id": "https://vnexpress.net/hep-ba-nhanh-mach-mau-nuoi-tim-5157006.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Hẹp ba nhánh mạch máu nuôi tim",
+    "description": "Ông Nick, 69 tuổi, đau ngực một tháng không hết, bác sĩ phát hiện cả ba nhánh mạch máu nuôi tim hẹp nghẽn.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/17/image001-1797467393-6577-1797467478.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=ZnqKuyZxpSgpIVSgyBroaw",
+    "link": "https://vnexpress.net/hep-ba-nhanh-mach-mau-nuoi-tim-5157006.html",
+    "published_at": "Thu, 17 Dec 2026 09:00:00 +0700",
+    "createAt": "2026-12-17T02:00:00.000Z",
+    "thumbnail_blurhash": "L9IPMYtmF%#f-_==xVks}yT24;I8"
+  },
+  {
+    "id": "https://vnexpress.net/dieu-gi-xay-ra-khi-an-bua-sang-giong-nhau-moi-ngay-5156594.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Điều gì xảy ra khi ăn bữa sáng giống nhau mỗi ngày?",
+    "description": "Duy trì bữa sáng quen thuộc giúp tiết kiệm thời gian, kiểm soát khẩu phần nhưng có thể khiến cơ thể thiếu hụt dưỡng chất.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/16/pho-bo-ha-noi-vnexpress-179738-1226-6354-1797382184.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=YFpXgHbkUU27jjdvY8lCNQ",
+    "link": "https://vnexpress.net/dieu-gi-xay-ra-khi-an-bua-sang-giong-nhau-moi-ngay-5156594.html",
+    "published_at": "Thu, 17 Dec 2026 09:00:00 +0700",
+    "createAt": "2026-12-17T02:00:00.000Z",
+    "thumbnail_blurhash": "LDD+h,9H8}wK~A-pVuVZH[%2%JxG"
+  },
+  {
+    "id": "https://vnexpress.net/ngu-chung-voi-nguoi-dau-mat-do-co-lay-benh-5157051.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Ngủ chung với người đau mắt đỏ có lây bệnh?",
+    "description": "Con gái tôi bị đau mắt đỏ, đang ngủ chung phòng với chị của cháu. Người đau mắt đỏ có cần ngủ riêng không? (Thi Loan, 29 tuổi)",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/17/dau-mat-do-1797473202-5362-1797473345.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=hKlYuRn7uOAsyP65Id78FQ",
+    "link": "https://vnexpress.net/ngu-chung-voi-nguoi-dau-mat-do-co-lay-benh-5157051.html",
+    "published_at": "Thu, 17 Dec 2026 10:00:00 +0700",
+    "createAt": "2026-12-17T03:00:00.000Z",
+    "thumbnail_blurhash": "L4M}{r~004t6009u0L0z-;$kTJNG"
+  },
+  {
+    "id": "https://vnexpress.net/cach-dieu-tri-vi-khuan-hp-phong-tai-nhiem-5157000.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Cách điều trị vi khuẩn HP, phòng tái nhiễm",
+    "description": "Tuân thủ điều trị theo liệu trình và xét nghiệm kiểm tra sau điều trị, giữ vệ sinh trong ăn uống có thể giúp giảm nguy cơ tái nhiễm vi khuẩn HP.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/17/e166c4a9b9babde9c4b2-179746575-7159-3045-1797465776.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=QP-eABWKM5tknGNXVuir_Q",
+    "link": "https://vnexpress.net/cach-dieu-tri-vi-khuan-hp-phong-tai-nhiem-5157000.html",
+    "published_at": "Thu, 17 Dec 2026 10:00:00 +0700",
+    "createAt": "2026-12-17T03:00:00.000Z",
+    "thumbnail_blurhash": "LDNw1aF|00_N_3Tfxvn$ROIUS$%M"
   }
 ]
