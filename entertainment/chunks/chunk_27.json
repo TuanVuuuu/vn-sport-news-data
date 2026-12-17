@@ -1025,5 +1025,31 @@
     "published_at": "Thu, 17 Dec 2026 20:26:00 +0700",
     "createAt": "2026-12-17T13:26:00.000Z",
     "thumbnail_blurhash": "LFFE.KX60MM{JDs,~BWB9bnOsDt8"
+  },
+  {
+    "id": "https://vnexpress.net/giai-tri/phim/thu-vien-phim/dune-part-three-946",
+    "category_id": "entertainment",
+    "category_name": "Giải trí",
+    "source": "VnExpress",
+    "title": "'Dune 3': Bi kịch của đấng cứu thế",
+    "description": "Paul Atreides từng được người Fremen tôn sùng như vị cứu tinh, nhưng khi trở thành Hoàng đế, anh lại dẫn dắt cuộc thánh chiến đẩy vũ trụ vào chiến tranh.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/18/dune-1797527125-8977-1797527130.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=U_B29YJvlOnLgRfJYW0lAg",
+    "link": "https://vnexpress.net/giai-tri/phim/thu-vien-phim/dune-part-three-946",
+    "published_at": "Fri, 18 Dec 2026 00:00:00 +0700",
+    "createAt": "2026-12-17T17:00:00.000Z",
+    "thumbnail_blurhash": "LGA0:h~oW-M_?F-URPIpM{Rjofo#"
+  },
+  {
+    "id": "https://vnexpress.net/maximalism-phong-cach-hot-nhat-2026-5154423.html",
+    "category_id": "entertainment",
+    "category_name": "Giải trí",
+    "source": "VnExpress",
+    "title": "Maximalism - phong cách hot nhất 2026",
+    "description": "Phong cách maximalism (tối đa) đề cao vẻ rực rỡ, nhiều chi tiết, ảnh hưởng mạnh đến làng mốt năm nay.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/11/anh-bia-1796972344.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Q8orslYfeEAYcFMypZSA1g",
+    "link": "https://vnexpress.net/maximalism-phong-cach-hot-nhat-2026-5154423.html",
+    "published_at": "Fri, 18 Dec 2026 00:00:00 +0700",
+    "createAt": "2026-12-17T17:00:00.000Z",
+    "thumbnail_blurhash": "LGHda7L418;28}q]]#$~IA,9-nJX"
   }
 ]
