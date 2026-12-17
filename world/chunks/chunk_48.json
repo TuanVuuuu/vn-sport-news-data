@@ -713,5 +713,31 @@
     "published_at": "Thu, 17 Dec 2026 08:20:24 +0700",
     "createAt": "2026-12-17T01:20:24.000Z",
     "thumbnail_blurhash": "LfFPNoWBofWByZWCj[WB%NfQf5of"
+  },
+  {
+    "id": "https://vnexpress.net/trieu-tien-mo-nha-may-trung-tam-thuong-mai-gan-bien-gioi-voi-trung-quoc-5157016.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Triều Tiên mở nhà máy, trung tâm thương mại gần biên giới với Trung Quốc",
+    "description": "Triều Tiên khánh thành tổ hợp giải trí, trong đó có trung tâm thương mại, và nhà máy chế biến rau củ ở khu vực biên giới giáp Trung Quốc.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/kim-jong-un-1797471585-3978-1797472439.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=xJUOiXNAL__vTdH0rabQwQ",
+    "link": "https://vnexpress.net/trieu-tien-mo-nha-may-trung-tam-thuong-mai-gan-bien-gioi-voi-trung-quoc-5157016.html",
+    "published_at": "Thu, 17 Dec 2026 09:24:41 +0700",
+    "createAt": "2026-12-17T02:24:41.000Z",
+    "thumbnail_blurhash": "LkJRmokDI.oy~XWBnOs:%MRPR*jt"
+  },
+  {
+    "id": "https://vnexpress.net/bang-cu-nhan-o-my-mat-gia-5156093.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Bằng cử nhân ở Mỹ 'mất giá'",
+    "description": "Từng được xem là \"bảo chứng\" cho cuộc sống tốt đẹp, bằng cử nhân nay không còn là sự đảm bảo cho thanh niên Mỹ khi giá nhà, sinh hoạt phí tăng cao.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/16/bnpf5540803mij20160802193759-1-5814-2251-1797394391.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=eEU3c7YjipkMTG2KsJIAbQ",
+    "link": "https://vnexpress.net/bang-cu-nhan-o-my-mat-gia-5156093.html",
+    "published_at": "Thu, 17 Dec 2026 09:45:00 +0700",
+    "createAt": "2026-12-17T02:45:00.000Z",
+    "thumbnail_blurhash": "LBB3Z:~W-o%2xbX9V@IUS$Nfxu%M"
   }
 ]

@@ -830,5 +830,70 @@
     "published_at": "Thu, 17 Dec 2026 07:00:00 +0700",
     "createAt": "2026-12-17T00:00:00.000Z",
     "thumbnail_blurhash": "LrKw,@%MNHRP~VoMozR+%LRkn~NG"
+  },
+  {
+    "id": "https://vnexpress.net/quyt-trung-quoc-ve-viet-nam-re-chua-tung-co-5156428.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Quýt Trung Quốc về Việt Nam, rẻ chưa từng có",
+    "description": "Quýt Trung Quốc bán tại Việt Nam chỉ 25.000-30.000 đồng một kg, thấp hơn năm ngoái và rẻ nhất trong các dòng quýt trên thị trường.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/15/quyt-1797327913-6408-1797328020.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=mAHOhlgMK9hg80QXTqPfbw",
+    "link": "https://vnexpress.net/quyt-trung-quoc-ve-viet-nam-re-chua-tung-co-5156428.html",
+    "published_at": "Thu, 17 Dec 2026 00:04:00 +0700",
+    "createAt": "2026-12-16T17:04:00.000Z",
+    "thumbnail_blurhash": "LAOw7s;k4V{M{IGV{A+y0YI]^HIC"
+  },
+  {
+    "id": "https://vnexpress.net/eu-muon-tan-dung-rac-dien-tu-de-giam-phu-thuoc-trung-quoc-5157018.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "EU muốn tận dụng rác điện tử để giảm phụ thuộc Trung Quốc",
+    "description": "Ủy ban châu Âu đề xuất thống nhất quy định tái chế rác điện tử, nhằm thu hồi đất hiếm từ 700 triệu điện thoại cũ để giảm phụ thuộc Trung Quốc.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/17/old-fadama-accra-ghana-februar-3014-7348-1797469140.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=EuWdloM5sAHG-QFDl18z6w",
+    "link": "https://vnexpress.net/eu-muon-tan-dung-rac-dien-tu-de-giam-phu-thuoc-trung-quoc-5157018.html",
+    "published_at": "Thu, 17 Dec 2026 09:26:17 +0700",
+    "createAt": "2026-12-17T02:26:17.000Z",
+    "thumbnail_blurhash": "L39QdY9w.S.9?w$js;%2Me0za0t3"
+  },
+  {
+    "id": "https://vnexpress.net/techcom-life-ra-mat-san-pham-bao-hiem-tu-ky-vung-tam-5156949.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Techcom Life ra mắt sản phẩm bảo hiểm tử kỳ Vững Tâm",
+    "description": "Techcom Life Vững Tâm có mức bảo vệ tới 500 lần phí bảo hiểm năm, thời hạn tối đa 30 năm, hướng đến nhóm doanh nhân và khách hàng sở hữu tài sản lớn.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/17/oosph1xy1co-1797475274-7050-1797475763.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=EyCjTNf_GjrfVJZvYMYmUQ",
+    "link": "https://vnexpress.net/techcom-life-ra-mat-san-pham-bao-hiem-tu-ky-vung-tam-5156949.html",
+    "published_at": "Thu, 17 Dec 2026 10:00:00 +0700",
+    "createAt": "2026-12-17T03:00:00.000Z",
+    "thumbnail_blurhash": "LLMG;f^+.9%f?^?vNe%M58%1rXWW"
+  },
+  {
+    "id": "https://vnexpress.net/bao-hiem-pvi-dat-doanh-thu-ky-luc-5156916.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Bảo hiểm PVI đạt doanh thu kỷ lục",
+    "description": "Tổng doanh thu của Bảo hiểm PVI đạt 30.000 tỷ đồng mức cao nhất trong 30 năm hoạt động của doanh nghiệp.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/17/na-m-ba-o-hie-m-pvi-ghi-da-u-l-5536-5959-1797474958.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=vs0V5e7_6gO-79qTJB9kcQ",
+    "link": "https://vnexpress.net/bao-hiem-pvi-dat-doanh-thu-ky-luc-5156916.html",
+    "published_at": "Thu, 17 Dec 2026 10:00:00 +0700",
+    "createAt": "2026-12-17T03:00:00.000Z",
+    "thumbnail_blurhash": "LEAnB1R4DNxu^-o#j-Rj0Gt7xmRl"
+  },
+  {
+    "id": "https://vnexpress.net/vi-sao-vec-duoc-lua-chon-cho-cac-concert-quy-mo-lon-5156866.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Vì sao VEC được lựa chọn cho các concert quy mô lớn?",
+    "description": "Trung tâm Triển lãm Việt Nam (VEC) là địa điểm tổ chức 5 concert âm nhạc với 6 đêm diễn thuộc nhiều thể loại trong hơn một tháng nhờ không gian ngoài trời, trong nhà rộng, hạ tầng đồng bộ.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/17/a4-1797474391-4232-1797475715.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=AV_-Kxt9Y2Js_nYYeASQTw",
+    "link": "https://vnexpress.net/vi-sao-vec-duoc-lua-chon-cho-cac-concert-quy-mo-lon-5156866.html",
+    "published_at": "Thu, 17 Dec 2026 10:00:00 +0700",
+    "createAt": "2026-12-17T03:00:00.000Z",
+    "thumbnail_blurhash": "LEEVj5_2NI-p~XnlxEkA9GM{jFIV"
   }
 ]

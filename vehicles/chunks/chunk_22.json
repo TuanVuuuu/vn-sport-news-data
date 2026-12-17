@@ -609,5 +609,44 @@
     "published_at": "Thu, 17 Dec 2026 08:43:44 +0700",
     "createAt": "2026-12-17T01:43:44.000Z",
     "thumbnail_blurhash": "L38#KW00r:%h~qD%oIIU00Dhtnxa"
+  },
+  {
+    "id": "https://vnexpress.net/xe-dien-boc-chay-o-tram-sac-sieu-nhanh-o-trung-quoc-5156793.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Xe điện bốc cháy ở trạm sạc siêu nhanh ở Trung Quốc",
+    "description": "Chiếc BYD Seal 06 bốc khói trắng rồi lửa bùng lên tại trạm sạc ở Quảng Tây, được ghi nhận như sự cố đầu tiên của công nghệ này.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/16/BYD4-1797404154-9325-1797410061.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=hbaRGGxinD05vv7AtaWQ_g",
+    "link": "https://vnexpress.net/xe-dien-boc-chay-o-tram-sac-sieu-nhanh-o-trung-quoc-5156793.html",
+    "published_at": "Thu, 17 Dec 2026 00:00:00 +0700",
+    "createAt": "2026-12-16T17:00:00.000Z",
+    "thumbnail_blurhash": "LGHxvf?c%1-;YQ~qxZxbkXtSRjxu"
+  },
+  {
+    "id": "https://vnexpress.net/vietmap-s770-camera-hanh-trinh-3-kenh-ho-tro-tai-xe-5155838.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Vietmap S770 - camera hành trình 3 kênh hỗ trợ tài xế",
+    "description": "Mẫu camera hành trình được Vietmap tích hợp nhiều tính năng, có 3 góc nhìn và ghi hình cùng lúc, hỗ trợ người lái nhận diện biển báo, camera phạt nguội.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/179747073260116288922656760566-8840-9930-1797470982.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=sVNN8JShPeFPrgJY3_RxNA",
+    "link": "https://vnexpress.net/vietmap-s770-camera-hanh-trinh-3-kenh-ho-tro-tai-xe-5155838.html",
+    "published_at": "Thu, 17 Dec 2026 09:00:00 +0700",
+    "createAt": "2026-12-17T02:00:00.000Z",
+    "thumbnail_blurhash": "LNFsrY~pY4k;enjWRhMx.8V@M|of"
+  },
+  {
+    "id": "https://vnexpress.net/xe-tai-lach-qua-khe-hep-lao-len-dai-phan-cach-tren-cao-toc-5157021.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Xe tải lách qua khe hẹp, lao lên dải phân cách trên cao tốc",
+    "description": "Len qua khe hẹp, chiếc xe tải lớn chuyển làn vượt lên và lao thẳng vào dải phân cách cứng hôm 16/12 tại cao tốc Trung Lương, Châu Thành.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/c3770c3ea8154439ab51a6365450d8-8791-5197-1797470095.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=Pkq5Z9HrwH52T0-5MOWaQA&t=image",
+    "link": "https://vnexpress.net/xe-tai-lach-qua-khe-hep-lao-len-dai-phan-cach-tren-cao-toc-5157021.html",
+    "published_at": "Thu, 17 Dec 2026 09:08:52 +0700",
+    "createAt": "2026-12-17T02:08:52.000Z",
+    "thumbnail_blurhash": "LlGb*VRQELo}%%s.j?W=TfoesAe."
   }
 ]
