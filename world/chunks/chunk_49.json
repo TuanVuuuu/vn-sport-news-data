@@ -37,5 +37,31 @@
     "published_at": "Sat, 19 Dec 2026 00:00:00 +0700",
     "createAt": "2026-12-18T17:00:00.000Z",
     "thumbnail_blurhash": "LD9@3IR5%L%1~pIUf+Rk.8MyS3NH"
+  },
+  {
+    "id": "https://vnexpress.net/ice-thuong-giang-sinh-cho-nguoi-nhap-cu-tu-roi-khoi-my-5157621.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "ICE 'thưởng Giáng sinh' cho người nhập cư tự rời khỏi Mỹ",
+    "description": "ICE tuyên bố trao khoản \"thưởng Giáng sinh\" 3.000 USD nhằm khuyến khích người nhập cư bất hợp pháp tự nguyện rời đi.",
+    "thumbnail_url": "https://i1-vnexpress.vnecdn.net/2026/12/18/ice-jpeg-1797578160-8651-1797578425.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=S-sndiXidVpON-JjDai9pQ",
+    "link": "https://vnexpress.net/ice-thuong-giang-sinh-cho-nguoi-nhap-cu-tu-roi-khoi-my-5157621.html",
+    "published_at": "Sat, 19 Dec 2026 01:00:00 +0700",
+    "createAt": "2026-12-18T18:00:00.000Z",
+    "thumbnail_blurhash": "LIFr*G_3ozxv_3MxIUM_~qx]%Mxu"
+  },
+  {
+    "id": "https://vnexpress.net/ton-that-nang-ne-buoc-my-hoi-sinh-day-chuyen-uav-than-chet-5156872.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Tổn thất nặng nề buộc Mỹ hồi sinh dây chuyền UAV 'Thần chết'",
+    "description": "Doanh nghiệp quốc phòng Mỹ mở lại dây chuyền chế tạo UAV MQ-9 Reaper, được cho là nhằm bù đắp thiệt hại nặng trong xung đột Trung Đông.",
+    "thumbnail_url": "https://i1-vnexpress.vnecdn.net/2026/12/16/Reaper-1797419460-4055-1797420652.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=5C1VizVLVGFw5r_fumAGkQ",
+    "link": "https://vnexpress.net/ton-that-nang-ne-buoc-my-hoi-sinh-day-chuyen-uav-than-chet-5156872.html",
+    "published_at": "Sat, 19 Dec 2026 01:00:00 +0700",
+    "createAt": "2026-12-18T18:00:00.000Z",
+    "thumbnail_blurhash": "LSF%}ptncGtR9%t7s.V?.AWYMvay"
   }
 ]
