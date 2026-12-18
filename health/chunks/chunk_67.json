@@ -947,5 +947,44 @@
     "published_at": "Fri, 18 Dec 2026 14:00:00 +0700",
     "createAt": "2026-12-18T07:00:00.000Z",
     "thumbnail_blurhash": "L3MFn40g0TBt0000000e010MF}GF"
+  },
+  {
+    "id": "https://vnexpress.net/cac-vi-tri-dau-lung-canh-bao-benh-ly-5157614.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Các vị trí đau lưng cảnh báo bệnh lý",
+    "description": "Đau lưng dưới thường là thoát vị đĩa đệm, đau lưng trên có thể cảnh báo bệnh tim mạch, còn đau một bên lưng có thể do bệnh thận.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/18/bs-hoang-1797576158-4515-1797576237.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=njAKxkVB9Kquf31eqXpNag",
+    "link": "https://vnexpress.net/cac-vi-tri-dau-lung-canh-bao-benh-ly-5157614.html",
+    "published_at": "Fri, 18 Dec 2026 15:00:00 +0700",
+    "createAt": "2026-12-18T08:00:00.000Z",
+    "thumbnail_blurhash": "LFM7igb_tR-9_N4n8_D$McS%0KNF"
+  },
+  {
+    "id": "https://vnexpress.net/dieu-gi-xay-ra-voi-da-day-khi-uong-ca-phe-5157565.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Điều gì xảy ra với dạ dày khi uống cà phê?",
+    "description": "Cà phê có thể kích thích nhu động ruột, giúp đi tiêu dễ dàng hơn nhưng cũng làm tăng tiết axit dạ dày, khiến triệu chứng trào ngược nặng.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/18/462579969101902623993697129107-6629-8132-1797566370.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=aXeweTMVXwQ_OIPm4PChXQ",
+    "link": "https://vnexpress.net/dieu-gi-xay-ra-voi-da-day-khi-uong-ca-phe-5157565.html",
+    "published_at": "Fri, 18 Dec 2026 15:00:00 +0700",
+    "createAt": "2026-12-18T08:00:00.000Z",
+    "thumbnail_blurhash": "LIE{Un^$%Nt8~SozD%M|ngR:jEi^"
+  },
+  {
+    "id": "https://vnexpress.net/kham-suc-khoe-tong-quat-co-giup-phat-hien-ung-thu-mau-5157656.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Khám sức khỏe tổng quát có giúp phát hiện ung thư máu?",
+    "description": "Sau nhiều tin tức về ung thư máu, tôi cũng lo lắng mình và người thân mắc bệnh nên định đi khám sức khỏe tổng quát, việc này có giúp phát hiện ung thư máu và u lympho không?",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/18/white-blood-cells-attacking-ca-5003-2131-1797582138.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=q--MXCnwz1Fc1zAmnbneSg",
+    "link": "https://vnexpress.net/kham-suc-khoe-tong-quat-co-giup-phat-hien-ung-thu-mau-5157656.html",
+    "published_at": "Fri, 18 Dec 2026 15:26:40 +0700",
+    "createAt": "2026-12-18T08:26:40.000Z",
+    "thumbnail_blurhash": "LQEBtJyGPX$+O]o#t8WU5;RNr;WA"
   }
 ]

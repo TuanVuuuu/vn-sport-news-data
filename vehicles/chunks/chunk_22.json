@@ -843,5 +843,31 @@
     "published_at": "Thu, 17 Dec 2026 00:00:00 +0700",
     "createAt": "2026-12-16T17:00:00.000Z",
     "thumbnail_blurhash": "LGHxvf?c%1-;YQ~qxZxbkXtSRjxu"
+  },
+  {
+    "id": "https://vnexpress.net/nhu-cau-mpv-co-nho-sut-giam-manh-tai-viet-nam-5157504.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Nhu cầu MPV cỡ nhỏ sụt giảm mạnh tại Việt Nam",
+    "description": "Tính đến tháng 11, doanh số lũy kế toàn phân khúc xe đa dụng cỡ nhỏ giá từ 700 triệu trở xuống giảm gần 17% so với cùng kỳ 2025.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/carensclavis3-1797563835-3461-1797564222.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=GXo91UCO1tYVbAgTXEBuhQ",
+    "link": "https://vnexpress.net/nhu-cau-mpv-co-nho-sut-giam-manh-tai-viet-nam-5157504.html",
+    "published_at": "Fri, 18 Dec 2026 14:49:57 +0700",
+    "createAt": "2026-12-18T07:49:57.000Z",
+    "thumbnail_blurhash": "LAFY.6?w_0-:00tQD%WRM_-,XCxr"
+  },
+  {
+    "id": "https://vnexpress.net/diem-nhan-tren-bo-doi-xe-7-cho-wuling-grango-va-darion-5155938.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Điểm nhấn trên bộ đôi xe 7 chỗ Wuling Grango và Darion",
+    "description": "Thiết kế đa dụng, cấu hình 7 chỗ, tầm di chuyển tối đa 500 km một lần sạc cùng định vị sản phẩm khác biệt là những điểm nhấn của Wuling Grango và Darion tại VnMS 2026.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/dsc07242-1797581158-8814-1797581339.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qtoM2I-1Z7F4C4UIVBkV_w",
+    "link": "https://vnexpress.net/diem-nhan-tren-bo-doi-xe-7-cho-wuling-grango-va-darion-5155938.html",
+    "published_at": "Fri, 18 Dec 2026 15:30:00 +0700",
+    "createAt": "2026-12-18T08:30:00.000Z",
+    "thumbnail_blurhash": "LSG0O*IC%h-:~US2VX$xxbV_-;%M"
   }
 ]

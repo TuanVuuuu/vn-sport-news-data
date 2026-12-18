@@ -1168,5 +1168,31 @@
     "published_at": "Fri, 18 Dec 2026 13:21:05 +0700",
     "createAt": "2026-12-18T06:21:05.000Z",
     "thumbnail_blurhash": "LRIFbhB1OGIC~p-;9FWpvpwQniNZ"
+  },
+  {
+    "id": "https://vnexpress.net/dien-gio-tai-viet-nam-hut-dong-von-ty-usd-5156260.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Điện gió tại Việt Nam hút dòng vốn tỷ USD",
+    "description": "Hàng loạt dự án điện gió với tổng vốn đầu tư hàng tỷ USD đang được các doanh nghiệp trong và ngoài nước xúc tiến, triển khai tại Việt Nam.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/18/nha-ma-y-die-n-gio-ba-c-lie-u-5593-2478-1797559714.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=QyXULYBxiorzhgLFgXV-Kg",
+    "link": "https://vnexpress.net/dien-gio-tai-viet-nam-hut-dong-von-ty-usd-5156260.html",
+    "published_at": "Fri, 18 Dec 2026 10:00:00 +0700",
+    "createAt": "2026-12-18T03:00:00.000Z",
+    "thumbnail_blurhash": "L=F*Tix]jbozpybDaybHjDs;oMjs"
+  },
+  {
+    "id": "https://vnexpress.net/nha-dau-tu-bat-day-co-phieu-duoc-cuu-long-5157662.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Nhà đầu tư bắt đáy cổ phiếu Dược Cửu Long",
+    "description": "Sau 21 phiên nằm sàn, cổ phiếu DCL của Dược Cửu Long hôm nay tăng hết biên độ, thanh khoản kỷ lục với gần 83% khớp lệnh mua chủ động.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/18/wm1-wm1-233a7326-1797581251-2624-1797581306.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=afLtNRlLy_9sHKu79sUAoQ",
+    "link": "https://vnexpress.net/nha-dau-tu-bat-day-co-phieu-duoc-cuu-long-5157662.html",
+    "published_at": "Fri, 18 Dec 2026 15:34:43 +0700",
+    "createAt": "2026-12-18T08:34:43.000Z",
+    "thumbnail_blurhash": "LCAnr.0$F_}?5T^ONd9u-;RQMwXT"
   }
 ]
