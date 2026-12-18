@@ -1272,5 +1272,31 @@
     "published_at": "Fri, 18 Dec 2026 00:01:00 +0700",
     "createAt": "2026-12-17T17:01:00.000Z",
     "thumbnail_blurhash": "LdNvu3-nM_jY~qs.$*oeK*s-xubI"
+  },
+  {
+    "id": "https://vnexpress.net/cac-hoc-vien-khien-thay-day-lai-xe-oto-dung-tim-5156719.html",
+    "category_id": "relax",
+    "category_name": "Thư giãn",
+    "source": "VnExpress",
+    "title": "Các học viên khiến thầy dạy lái xe ôtô 'đứng tim'",
+    "description": "Buổi học lái xe tưởng bình thường bỗng trở thành thử thách sức chịu đựng của thầy giáo khi học viên liên tục có những pha xử lý khó tin.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/16/e18e4ae53280463b9cd0bc6597c904-3297-1180-1797409109.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=X5R1Bf0BXZQovlVPF04gmw&t=image",
+    "link": "https://vnexpress.net/cac-hoc-vien-khien-thay-day-lai-xe-oto-dung-tim-5156719.html",
+    "published_at": "Fri, 18 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-18T01:00:00.000Z",
+    "thumbnail_blurhash": "LzIrHct8s-t8?wt8j[xuo~WYayS6"
+  },
+  {
+    "id": "https://vnexpress.net/chim-goi-la-dieu-kien-goi-la-gi-5157107.html",
+    "category_id": "relax",
+    "category_name": "Thư giãn",
+    "source": "VnExpress",
+    "title": "Chim gọi là điểu, kiến gọi là gì?",
+    "description": "Điểu là chim, xà là rắn, quy là rùa. Vậy loài kiến nhỏ bé có tên gọi Hán Việt độc đáo nào?",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/gemini-generated-image-1797480-6490-4795-1797480611.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=KL-1TUnP29rEtuU0Q-RnKQ",
+    "link": "https://vnexpress.net/chim-goi-la-dieu-kien-goi-la-gi-5157107.html",
+    "published_at": "Fri, 18 Dec 2026 09:27:07 +0700",
+    "createAt": "2026-12-18T02:27:07.000Z",
+    "thumbnail_blurhash": "LHE3hID;4:x:~nE4M|%0ELNGxH%2"
   }
 ]
