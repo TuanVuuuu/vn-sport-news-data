@@ -1025,5 +1025,31 @@
     "published_at": "Fri, 18 Dec 2026 05:00:00 +0700",
     "createAt": "2026-12-17T22:00:00.000Z",
     "thumbnail_blurhash": "LNFQ2sRj%$%g?cs:V@oL?wWCMxfl"
+  },
+  {
+    "id": "https://vnexpress.net/quoc-hoi-my-bac-quyet-dinh-phu-quyet-cua-ong-trump-ve-ho-so-epstein-5157407.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Quốc hội Mỹ bác quyết định phủ quyết của ông Trump về hồ sơ Epstein",
+    "description": "Các nghị sĩ Mỹ đảo ngược quyết định phủ quyết của Tổng thống Trump về dự luật buộc Bộ Tư pháp công bố thêm hồ sơ về tỷ phú Epstein.",
+    "thumbnail_url": "https://i1-vnexpress.vnecdn.net/2026/12/18/Trump-1797549441-4110-1797549702.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=5XNeMt4mF5ABIxcawXm9pQ",
+    "link": "https://vnexpress.net/quoc-hoi-my-bac-quyet-dinh-phu-quyet-cua-ong-trump-ve-ho-so-epstein-5157407.html",
+    "published_at": "Fri, 18 Dec 2026 06:43:02 +0700",
+    "createAt": "2026-12-17T23:43:02.000Z",
+    "thumbnail_blurhash": "LfLz?jt7%g.8~qofXTkDEMWBR5WB"
+  },
+  {
+    "id": "https://vnexpress.net/nguoi-me-ukraine-vo-oa-khi-con-duoc-nga-trao-tra-5157206.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Người mẹ Ukraine vỡ òa khi con được Nga trao trả",
+    "description": "Sau gần một năm mất tin tức con trai, bà Ludmyla Marukova vỡ òa khi biết cậu có tên trong danh sách tù binh được Nga trao trả.",
+    "thumbnail_url": "https://i1-vnexpress.vnecdn.net/2026/12/17/ukraine-1797497465-3365-1797497558.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=d7NzcaDUnk9Lcy-bwjO7jw",
+    "link": "https://vnexpress.net/nguoi-me-ukraine-vo-oa-khi-con-duoc-nga-trao-tra-5157206.html",
+    "published_at": "Fri, 18 Dec 2026 07:00:00 +0700",
+    "createAt": "2026-12-18T00:00:00.000Z",
+    "thumbnail_blurhash": "LeF?Ib.TS6VtW@IrWAoLVpr:oIoz"
   }
 ]
