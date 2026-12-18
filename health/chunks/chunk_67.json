@@ -752,5 +752,31 @@
     "published_at": "Fri, 18 Dec 2026 08:20:04 +0700",
     "createAt": "2026-12-18T01:20:04.000Z",
     "thumbnail_blurhash": "LGFMlE{H$-xckaw[$,wvv{K6t8n3"
+  },
+  {
+    "id": "https://vnexpress.net/khoi-u-chen-ep-dong-mach-co-nguoi-dan-ong-5157432.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Khối u chèn ép động mạch cổ người đàn ông",
+    "description": "Ông Trịnh, 64 tuổi, chóng mặt, đau đầu, tụt huyết áp do khối u bám chặt vào mạch máu, chèn ép động mạch cổ và cản trở máu nuôi não.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/18/2-1797556140-6721-1797556164.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=s3pSjtOKoOql7ZUL4bnqng",
+    "link": "https://vnexpress.net/khoi-u-chen-ep-dong-mach-co-nguoi-dan-ong-5157432.html",
+    "published_at": "Fri, 18 Dec 2026 09:00:00 +0700",
+    "createAt": "2026-12-18T02:00:00.000Z",
+    "thumbnail_blurhash": "LMGccbng00x^~T$}%NE3-3jDIUt6"
+  },
+  {
+    "id": "https://vnexpress.net/can-thi-nang-co-gay-mat-thi-luc-vinh-vien-5157415.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Cận thị nặng có gây mất thị lực vĩnh viễn?",
+    "description": "Tôi cận thị 10 độ, độ cận gần như không thay đổi 10 năm nay. Cận thị nặng có làm tăng nguy cơ suy giảm thị lực hoặc mù lòa khi lớn tuổi? (Phạm Giang, 27 tuổi)",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/18/kham-mat-1797553454-4516-1797553465.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=vhbSHznyN32vrSBpgdno1Q",
+    "link": "https://vnexpress.net/can-thi-nang-co-gay-mat-thi-luc-vinh-vien-5157415.html",
+    "published_at": "Fri, 18 Dec 2026 09:00:00 +0700",
+    "createAt": "2026-12-18T02:00:00.000Z",
+    "thumbnail_blurhash": "LFODOhIBrE~qs}KkR$kWxt?bjFs:"
   }
 ]
