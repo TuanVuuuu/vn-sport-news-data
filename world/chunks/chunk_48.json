@@ -1051,5 +1051,44 @@
     "published_at": "Fri, 18 Dec 2026 07:00:00 +0700",
     "createAt": "2026-12-18T00:00:00.000Z",
     "thumbnail_blurhash": "LeF?Ib.TS6VtW@IrWAoLVpr:oIoz"
+  },
+  {
+    "id": "https://vnexpress.net/iran-tan-cong-tau-dau-voi-tan-suat-cao-chua-tung-thay-5157413.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Iran 'tấn công tàu dầu với tần suất cao chưa từng thấy'",
+    "description": "Ít nhất 8 tàu dầu bị tập kích tại eo biển Hormuz trong 24 giờ, tần suất lớn nhất từ khi xung đột Trung Đông bùng phát.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/55631871781372696203a-17975523-6505-5946-1797552351.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=IujTYyE6_tck-SRpWGvPfg",
+    "link": "https://vnexpress.net/iran-tan-cong-tau-dau-voi-tan-suat-cao-chua-tung-thay-5157413.html",
+    "published_at": "Fri, 18 Dec 2026 07:34:11 +0700",
+    "createAt": "2026-12-18T00:34:11.000Z",
+    "thumbnail_blurhash": "LUJkr^xuayt7~qoff7of%LWBa|j["
+  },
+  {
+    "id": "https://vnexpress.net/pickleball-mo-vang-thu-hut-8-trieu-nguoi-choi-o-trung-quoc-5157141.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Pickleball - mỏ vàng thu hút 8 triệu người chơi ở Trung Quốc",
+    "description": "Thu hút 8 triệu người chơi chỉ sau ba năm, pickleball đang bùng nổ mạnh mẽ ở Trung Quốc, kéo theo làn sóng xây sân và sản xuất thiết bị rầm rộ.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/39b88bd553f64f1cb190e693419ae4-7502-6493-1797482743.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=tiJ5j2yuS3gCorIwRUPvnQ",
+    "link": "https://vnexpress.net/pickleball-mo-vang-thu-hut-8-trieu-nguoi-choi-o-trung-quoc-5157141.html",
+    "published_at": "Fri, 18 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-18T01:00:00.000Z",
+    "thumbnail_blurhash": "L5D]MVR;009R00D$^,~DuatJEI0w"
+  },
+  {
+    "id": "https://vnexpress.net/toa-my-tha-nghi-pham-15-tuoi-lien-quan-vu-hanh-hung-dau-bep-goc-hoa-5157412.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Tòa Mỹ thả nghi phạm 15 tuổi liên quan vụ hành hung đầu bếp gốc Hoa",
+    "description": "Thiếu nữ 15 tuổi, một trong 3 nghi phạm liên quan vụ đánh chết đầu bếp Liang, được trả tự do và sẽ sống cùng mẹ trong lúc chờ xét xử.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/M-1797553711-5315-1797554278.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=7j6bLASiquWk8LGQCfWnmw",
+    "link": "https://vnexpress.net/toa-my-tha-nghi-pham-15-tuoi-lien-quan-vu-hanh-hung-dau-bep-goc-hoa-5157412.html",
+    "published_at": "Fri, 18 Dec 2026 08:03:06 +0700",
+    "createAt": "2026-12-18T01:03:06.000Z",
+    "thumbnail_blurhash": "LSByKl=_-n%1~A-U$%s:%1t6j@az"
   }
 ]
