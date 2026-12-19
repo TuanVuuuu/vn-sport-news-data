@@ -1,5 +1,5 @@
 {
-  "total_articles": 6462,
+  "total_articles": 6463,
   "files": [
     "chunk_1.json",
     "chunk_2.json",
@@ -74,7 +74,7 @@
     "copyright": "Thể thao 247",
     "logo_url": "https://thethao247.vn/frontend/images/logo.png",
     "link": "https://thethao247.vn",
-    "last_updated": "Sat, 19 Dec 2026 16:31:00 +0700"
+    "last_updated": "Sat, 19 Dec 2026 16:40:51 +0700"
   },
-  "last_updated": "2026-12-19T09:31:00.923Z"
+  "last_updated": "2026-12-19T09:40:52.779Z"
 }
