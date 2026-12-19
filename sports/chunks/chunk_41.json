@@ -453,5 +453,31 @@
     "published_at": "Sun, 20 Dec 2026 00:00:00 +0700",
     "createAt": "2026-12-19T17:00:00.000Z",
     "thumbnail_blurhash": "L*D1HtoIN|XTpfWAbcbcITjYnhn$"
+  },
+  {
+    "id": "https://vnexpress.net/haaland-lap-cu-dup-cuu-donnarumma-khoi-sai-lam-5158057.html",
+    "category_id": "sports",
+    "category_name": "Thể thao",
+    "source": "VnExpress",
+    "title": "Haaland lập cú đúp, cứu Donnarumma khỏi sai lầm",
+    "description": "Erling Haaland ghi hai bàn giúp Man City thắng Hull City 2-1 ở vòng 17 Ngoại hạng Anh, trong ngày thủ môn Gianluigi Donnarumma mắc sai lầm thứ năm trực tiếp dẫn đến bàn thua mùa này.",
+    "thumbnail_url": "https://vcdn1-thethao.vnecdn.net/2026/12/20/ap26353600981592-1797713212-3995-1797713246.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=9yg4Y51TEC5YvvnzrKoupA",
+    "link": "https://vnexpress.net/haaland-lap-cu-dup-cuu-donnarumma-khoi-sai-lam-5158057.html",
+    "published_at": "Sun, 20 Dec 2026 04:56:27 +0700",
+    "createAt": "2026-12-19T21:56:27.000Z",
+    "thumbnail_blurhash": "L8B;8n8_9a?w00RP%1V@4,%#%MH="
+  },
+  {
+    "id": "https://vnexpress.net/gakpo-giup-liverpool-ha-tottenham-o-ngoai-hang-anh-5158061.html",
+    "category_id": "sports",
+    "category_name": "Thể thao",
+    "source": "VnExpress",
+    "title": "Gakpo giúp Liverpool hạ Tottenham ở Ngoại hạng Anh",
+    "description": "Tiền đạo Cody Gakpo ghi cả hai bàn giúp Liverpool thắng Tottenham 2-1 ở vòng 16 và tạm vươn lên thứ ba Ngoại hạng Anh.",
+    "thumbnail_url": "https://vcdn1-thethao.vnecdn.net/2026/12/20/ap26353657526003-1797717232-5853-1797717289.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=KkS0E5FzIKHy1w5T0XZZQQ",
+    "link": "https://vnexpress.net/gakpo-giup-liverpool-ha-tottenham-o-ngoai-hang-anh-5158061.html",
+    "published_at": "Sun, 20 Dec 2026 04:56:45 +0700",
+    "createAt": "2026-12-19T21:56:45.000Z",
+    "thumbnail_blurhash": "L1BWn~:h9@Md0F4VOo?H0cC~Oa.6"
   }
 ]
