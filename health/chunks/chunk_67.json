@@ -1272,5 +1272,31 @@
     "published_at": "Sat, 19 Dec 2026 09:18:56 +0700",
     "createAt": "2026-12-19T02:18:56.000Z",
     "thumbnail_blurhash": "LBK,~t009E$lUH^j_3DilAn2xuE0"
+  },
+  {
+    "id": "https://vnexpress.net/vi-sao-uong-nuoc-chanh-hat-chia-buoi-sang-ho-tro-giam-can-5157816.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Vì sao uống nước chanh hạt chia buổi sáng hỗ trợ giảm cân?",
+    "description": "Nước chanh hạt chia cung cấp độ ẩm cho cơ thể, kéo dài cảm giác no, góp phần giảm thèm ăn sau bữa sáng.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/19/chanh-1797642420-3289-1797642425.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=zsBx81EhbdcjhOCYBq8dyQ",
+    "link": "https://vnexpress.net/vi-sao-uong-nuoc-chanh-hat-chia-buoi-sang-ho-tro-giam-can-5157816.html",
+    "published_at": "Sat, 19 Dec 2026 10:00:00 +0700",
+    "createAt": "2026-12-19T03:00:00.000Z",
+    "thumbnail_blurhash": "LMH-#u9H07xT_NR,xvM_pdn$t8M{"
+  },
+  {
+    "id": "https://vnexpress.net/xa-tri-dinh-vi-than-dieu-tri-ung-thu-gan-the-nao-5157809.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Xạ trị định vị thân điều trị ung thư gan thế nào",
+    "description": "Xạ trị định vị thân sử dụng chùm tia bức xạ cường độ cao hội tụ vào khối u gan, giúp tiêu diệt tế bào ung thư, hạn chế tổn thương mô gan lành.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/19/anh1-1797641222-3490-1797641327.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=2w2fCI6cRiKWtrtQNiSCrA",
+    "link": "https://vnexpress.net/xa-tri-dinh-vi-than-dieu-tri-ung-thu-gan-the-nao-5157809.html",
+    "published_at": "Sat, 19 Dec 2026 10:00:00 +0700",
+    "createAt": "2026-12-19T03:00:00.000Z",
+    "thumbnail_blurhash": "LBOggC_N}*~qu5t7^jbu?be.NFWr"
   }
 ]
