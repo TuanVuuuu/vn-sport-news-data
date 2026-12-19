@@ -115,5 +115,44 @@
     "published_at": "Sat, 19 Dec 2026 14:00:00 +0700",
     "createAt": "2026-12-19T07:00:00.000Z",
     "thumbnail_blurhash": "LHJj@l%M}vx]7eNHbvjI0gaKIot6"
+  },
+  {
+    "id": "https://vnexpress.net/an-loai-hai-san-nao-tot-cho-tinh-binh-5157879.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Ăn loại hải sản nào tốt cho tinh binh?",
+    "description": "Hàu, cá hồi, cá mòi, tôm, cua và các loại hải sản giàu kẽm, omega-3, selen, vitamin B12 có lợi cho quá trình sản sinh tinh trùng.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/19/hai-san-1797651494-4059-1797651634.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=HtLrkKyY6RZaHZLBuINqWA",
+    "link": "https://vnexpress.net/an-loai-hai-san-nao-tot-cho-tinh-binh-5157879.html",
+    "published_at": "Sat, 19 Dec 2026 15:00:00 +0700",
+    "createAt": "2026-12-19T08:00:00.000Z",
+    "thumbnail_blurhash": "L5Fh@gXV004m~R584pxY004.KSyY"
+  },
+  {
+    "id": "https://vnexpress.net/trung-quoc-ghi-nhan-3-ca-mac-mers-dau-tien-sau-11-nam-mot-cu-ba-tu-vong-5157940.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Trung Quốc ghi nhận 3 ca mắc MERS đầu tiên sau 11 năm, một cụ bà tử vong",
+    "description": "Hội chứng hô hấp Trung Đông (MERS) với tỷ lệ tử vong báo cáo khoảng 37% vừa tái xuất tại Trung Quốc sau 11 năm, khiến 3 người nhiễm bệnh và một cụ bà tử vong.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/19/lu67w75rdfke5lmhlm2mfbpctu-179-8629-6494-1797667198.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=yvw7gVodNASWYClWTy8Ywg",
+    "link": "https://vnexpress.net/trung-quoc-ghi-nhan-3-ca-mac-mers-dau-tien-sau-11-nam-mot-cu-ba-tu-vong-5157940.html",
+    "published_at": "Sat, 19 Dec 2026 15:04:12 +0700",
+    "createAt": "2026-12-19T08:04:12.000Z",
+    "thumbnail_blurhash": "LB8z.I%2X9NG~qt6D%WX^+-;IUxu"
+  },
+  {
+    "id": "https://vnexpress.net/lanh-dao-tp-hcm-khong-de-nguoi-benh-mat-co-hoi-dieu-tri-vi-thieu-tien-5157950.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Lãnh đạo TP HCM: Không để người bệnh mất cơ hội điều trị vì thiếu tiền",
+    "description": "Phó bí thư Thường trực Thành ủy TP HCM Nguyễn Văn Được đề nghị huy động nguồn lực xã hội giúp người bệnh khó khăn, nhất là trẻ em, tiếp cận kỹ thuật chuyên sâu như cấy ốc tai điện tử.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/19/img-jpg-1797665221-1788-1797665303.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qsJMAILGwW_AzayrfYboLw",
+    "link": "https://vnexpress.net/lanh-dao-tp-hcm-khong-de-nguoi-benh-mat-co-hoi-dieu-tri-vi-thieu-tien-5157950.html",
+    "published_at": "Sat, 19 Dec 2026 15:05:52 +0700",
+    "createAt": "2026-12-19T08:05:52.000Z",
+    "thumbnail_blurhash": "LwODnP-:?]X8^*RQW?fkR5ofenkC"
   }
 ]
