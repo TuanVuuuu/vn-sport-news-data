@@ -1,3 +1,95 @@
 {
-  "featured": []
+  "featured": [
+    {
+      "id": "https://vnexpress.net/chay-day-nha-o-can-tho-ba-nguoi-trong-gia-dinh-tu-vong-5157815.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Cháy dãy nhà ở Cần Thơ, ba người trong gia đình tử vong",
+      "description": "Sáu căn nhà ở chợ Trung An, phường Trung Nhứt, bốc cháy dữ dội, năm người cùng gia đình mắc kẹt ở cửa hàng, trong đó ba thi thể đã được tìm thấy, sáng 19/12.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/957926172-n-1797657254-8909-1797657658.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=J1xz689yRnMXQPIfXztGMg",
+      "link": "https://vnexpress.net/chay-day-nha-o-can-tho-ba-nguoi-trong-gia-dinh-tu-vong-5157815.html",
+      "published_at": "Sat, 19 Dec 2026 08:05:19 +0700",
+      "createAt": "2026-12-19T01:05:19.000Z",
+      "thumbnail_blurhash": "L58;u#QlDh%gL4RPxYkC00o}OHRO"
+    },
+    {
+      "id": "https://vnexpress.net/thiet-ke-hai-nut-giao-4-tang-phia-nam-tp-hcm-5157661.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Thiết kế hai nút giao 4 tầng phía nam TP HCM",
+      "description": "Hai nút giao trên trục Nguyễn Hữu Thọ được thiết kế với nhiều nhánh cầu uốn lượn quanh tháp biểu tượng, kỳ vọng tạo điểm nhấn kiến trúc khu Nam thành phố.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/1-1797574625.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=9TamVSZWR4UK8V1dSxrBzw",
+      "link": "https://vnexpress.net/thiet-ke-hai-nut-giao-4-tang-phia-nam-tp-hcm-5157661.html",
+      "published_at": "Sat, 19 Dec 2026 09:40:00 +0700",
+      "createAt": "2026-12-19T02:40:00.000Z",
+      "thumbnail_blurhash": "LFEB~mIpELxb?dIqI:s.T3NGo0xa"
+    },
+    {
+      "id": "https://vnexpress.net/hang-xom-vu-chay-o-can-tho-lua-bung-nhanh-khong-the-tiep-can-cuu-nguoi-5157846.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Hàng xóm vụ cháy ở Cần Thơ: 'Lửa bùng nhanh, không thể tiếp cận cứu người'",
+      "description": "Sống gần dãy nhà cháy ở chợ Trung An, chị Nhật Thảo nghe tiếng hàng xóm hô hoán cầu cứu khi 5 người trong một gia đình mắc kẹt, nhiều người tìm cách dập lửa nhưng bất thành.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/Lark20261219102313-1797650616-8328-1797650640.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=en-1GzLV5CL5fRSVCoLwhg&t=image",
+      "link": "https://vnexpress.net/hang-xom-vu-chay-o-can-tho-lua-bung-nhanh-khong-the-tiep-can-cuu-nguoi-5157846.html",
+      "published_at": "Sat, 19 Dec 2026 10:13:41 +0700",
+      "createAt": "2026-12-19T03:13:41.000Z",
+      "thumbnail_blurhash": "LtKlQ$}?oyae-UxaoeaeWCR+WWay"
+    },
+    {
+      "id": "https://vnexpress.net/hanh-trinh-troi-day-va-sup-do-cua-nu-hoang-drama-philippines-5157431.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Hành trình trỗi dậy và sụp đổ của 'nữ hoàng drama' Philippines",
+      "description": "Từng đưa ông Marcos lên chiếc ghế Tổng thống Philippines bằng liên minh hai gia tộc quyền lực, bà Sara Duterte nay lại gục ngã trước bản án phế truất.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/afp-d8rt6kx-v1-highres-philipp-2874-4169-1797567524.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=VvOv4aCsVLStym1Vn6P6yw",
+      "link": "https://vnexpress.net/hanh-trinh-troi-day-va-sup-do-cua-nu-hoang-drama-philippines-5157431.html",
+      "published_at": "Sat, 19 Dec 2026 11:00:00 +0700",
+      "createAt": "2026-12-19T04:00:00.000Z",
+      "thumbnail_blurhash": "LQI#cC04A4%goAD*tK%LoXxWRQRm"
+    },
+    {
+      "id": "https://vnexpress.net/giam-doc-cong-ty-sai-gon-house-bi-bat-5157889.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Giám đốc Công ty Sài Gòn House bị bắt",
+      "description": "Trần Tấn Đạt, Giám đốc Công ty Sài Gòn House, đưa thông tin gian dối về bất động sản, dùng giấy tờ giả để huy động vốn của nhiều người.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/111-1797654322-2433-1797654351.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=nBaO2f2FeLEcaO9MuuWeOA",
+      "link": "https://vnexpress.net/giam-doc-cong-ty-sai-gon-house-bi-bat-5157889.html",
+      "published_at": "Sat, 19 Dec 2026 11:25:51 +0700",
+      "createAt": "2026-12-19T04:25:51.000Z",
+      "thumbnail_blurhash": "LBB2omR*ic%1}=S3IqoKIpj[-UR*"
+    },
+    {
+      "id": "https://vnexpress.net/day-nha-do-sap-sau-vu-chay-khien-3-nguoi-chet-o-can-tho-5157838.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Dãy nhà đổ sập sau vụ cháy khiến 3 người chết ở Cần Thơ",
+      "description": "Ba thi thể được tìm thấy, 6 căn nhà gồm cửa hàng điện thoại, tiệm thuốc tây, tạp hóa và cửa hàng phụ tùng xe máy đổ sập, trơ khung sắt sau vụ cháy sáng 19/12.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/wm1-2aoborkyc6680ms5dwtt0kyhc4awhrk07kadzdwe-1797657909.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qbqhWG3V82IFylGgKVPMPQ",
+      "link": "https://vnexpress.net/day-nha-do-sap-sau-vu-chay-khien-3-nguoi-chet-o-can-tho-5157838.html",
+      "published_at": "Sat, 19 Dec 2026 11:45:40 +0700",
+      "createAt": "2026-12-19T04:45:40.000Z",
+      "thumbnail_blurhash": "LWG8[xof-;kC~poLxus;%Lj[IUbH"
+    },
+    {
+      "id": "https://vnexpress.net/6-phut-dan-den-cai-chet-cua-dau-bep-goc-hoa-o-ga-tau-dien-new-york-5157787.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "6 phút dẫn đến cái chết của đầu bếp gốc Hoa ở ga tàu điện New York",
+      "description": "Jacky Liang lên tàu điện ngầm sau ngày làm việc dài, nhưng không ngờ những gì xảy ra trong 6 phút sau đó đã khiến anh mãi mãi không thể về nhà.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/5563187178137269609a-jpeg-1797-3854-8009-1797614413.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=BiRWbXW4Ca2rVY_sZsFsNg",
+      "link": "https://vnexpress.net/6-phut-dan-den-cai-chet-cua-dau-bep-goc-hoa-o-ga-tau-dien-new-york-5157787.html",
+      "published_at": "Sat, 19 Dec 2026 11:58:34 +0700",
+      "createAt": "2026-12-19T04:58:34.000Z",
+      "thumbnail_blurhash": "LRD]STi{M|tR~WV@M|tQ~WV@jFt7"
+    }
+  ]
 }
