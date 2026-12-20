@@ -596,5 +596,31 @@
     "published_at": "Sun, 20 Dec 2026 12:00:00 +0700",
     "createAt": "2026-12-20T05:00:00.000Z",
     "thumbnail_blurhash": "LaPP[p%M9ZMd~VxuozDiIptRRjoz"
+  },
+  {
+    "id": "https://vnexpress.net/ba-thay-doi-cua-huyet-ap-khi-ban-uong-bia-thuong-xuyen-5157905.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Ba thay đổi của huyết áp khi bạn uống bia thường xuyên",
+    "description": "Uống bia thường xuyên có thể khiến huyết áp biến động, ảnh hưởng khả năng điều hòa dịch và chức năng mạch máu, làm tăng nguy cơ tăng huyết áp lâu dài.",
+    "thumbnail_url": "https://i1-suckhoe.vnecdn.net/2026/12/19/ruou-bia-1797654977-7024-1797654985.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=gRKiDISoA9Mt0dthC0_QlQ",
+    "link": "https://vnexpress.net/ba-thay-doi-cua-huyet-ap-khi-ban-uong-bia-thuong-xuyen-5157905.html",
+    "published_at": "Sun, 20 Dec 2026 13:00:00 +0700",
+    "createAt": "2026-12-20T06:00:00.000Z",
+    "thumbnail_blurhash": "LII4hRXS={XN~E^ks+IpNfoz%1w^"
+  },
+  {
+    "id": "https://vnexpress.net/5-thoi-quen-am-tham-day-nhanh-lao-hoa-nao-5157267.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "5 thói quen âm thầm đẩy nhanh lão hóa não",
+    "description": "Ngủ không đủ giấc, ít vận động, ăn uống thiếu chất có thể góp phần đẩy nhanh quá trình lão hóa não, ảnh hưởng đến trí nhớ và khả năng tập trung theo thời gian.",
+    "thumbnail_url": "https://i1-suckhoe.vnecdn.net/2026/12/17/ngu-ngon-1797495174-3313-1797495189.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=_R2CStStQZ4oyfuMJ363Lw",
+    "link": "https://vnexpress.net/5-thoi-quen-am-tham-day-nhanh-lao-hoa-nao-5157267.html",
+    "published_at": "Sun, 20 Dec 2026 13:06:00 +0700",
+    "createAt": "2026-12-20T06:06:00.000Z",
+    "thumbnail_blurhash": "L9By{l4TMw_400_3%gIox[IVM|IT"
   }
 ]
