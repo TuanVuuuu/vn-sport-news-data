@@ -713,5 +713,31 @@
     "published_at": "Mon, 21 Dec 2026 02:02:00 +0700",
     "createAt": "2026-12-20T19:02:00.000Z",
     "thumbnail_blurhash": "LcK^jM~po}ayTexZjFM|NyoeIooL"
+  },
+  {
+    "id": "https://vnexpress.net/tim-thay-tinh-yeu-giua-noi-dau-ung-thu-5154954.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Tìm thấy tình yêu giữa nỗi đau ung thư",
+    "description": "Phát hiện mắc ung thư khi tuổi đời vừa chạm ngưỡng đôi mươi, Phương Thảo và Hoàng Phúc tìm thấy nhau qua những thước phim chữa bệnh, cùng đi qua những đợt điều trị sinh tử.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/11/1796918110822d800a060505fe6ee1-6449-2931-1796958716.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=C3TiN34irnh8182D-Y3VYg",
+    "link": "https://vnexpress.net/tim-thay-tinh-yeu-giua-noi-dau-ung-thu-5154954.html",
+    "published_at": "Mon, 21 Dec 2026 05:00:00 +0700",
+    "createAt": "2026-12-20T22:00:00.000Z",
+    "thumbnail_blurhash": "LGCQAGxt00f,4mkA%hWXDzkC?wxY"
+  },
+  {
+    "id": "https://vnexpress.net/tiem-filler-gia-re-nhu-ngay-black-friday-dip-cuoi-nam-5158129.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Tiêm filler giá rẻ 'như ngày Black Friday' dịp cuối năm",
+    "description": "Muốn có vòng ba căng đầy mà không cần phẫu thuật, người phụ nữ 35 tuổi mời người đến nhà tiêm 700 cc filler không rõ nguồn gốc dẫn đến áp xe.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/20/dsc03834-jpg-1797744168-1970-1797744325.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=4hWvkxksh98gj7EUwhIghw",
+    "link": "https://vnexpress.net/tiem-filler-gia-re-nhu-ngay-black-friday-dip-cuoi-nam-5158129.html",
+    "published_at": "Mon, 21 Dec 2026 06:00:00 +0700",
+    "createAt": "2026-12-20T23:00:00.000Z",
+    "thumbnail_blurhash": "LFJ+Dg_4BrI.VCbc?DbbI9E28wRO"
   }
 ]
