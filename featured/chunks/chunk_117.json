@@ -661,5 +661,44 @@
     "published_at": "Sun, 20 Dec 2026 21:02:18 +0700",
     "createAt": "2026-12-20T14:02:18.000Z",
     "thumbnail_blurhash": "LLH9tD}t=y9|=#sqNaxGERnOIoNF"
+  },
+  {
+    "id": "https://vnexpress.net/lap-quy-nha-o-cho-nguoi-chua-du-tien-mua-nha-5157059.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Lập Quỹ nhà ở cho người chưa đủ tiền mua nhà",
+    "description": "Từ ngày 1/7/2027, người dân chưa đủ khả năng mua nhà có thể thuê nhà dài hạn từ Quỹ nhà ở do địa phương thành lập, với giá thuê được xác định không vì mục tiêu lợi nhuận.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/dji-jpg-1797481342-3964-1797481624.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=f7fh9SXtwCS9CZik-T5jLg",
+    "link": "https://vnexpress.net/lap-quy-nha-o-cho-nguoi-chua-du-tien-mua-nha-5157059.html",
+    "published_at": "Mon, 21 Dec 2026 00:00:00 +0700",
+    "createAt": "2026-12-20T17:00:00.000Z",
+    "thumbnail_blurhash": "LWFP?Lt7WCoz?wfkj]ofx]ofjsj["
+  },
+  {
+    "id": "https://vnexpress.net/tran-tuyet-lich-su-o-sa-pa-13-nam-truoc-5157960.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Trận tuyết lịch sử ở Sa Pa 13 năm trước",
+    "description": "Tháng 12/2013, Sa Pa ghi nhận trận mưa tuyết lớn đầu tiên trong vòng 30 năm, có nơi tuyết phủ dày tới 50 cm.",
+    "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2026/12/20/tuyetlaocai-1797775919.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=QXpXy56-CJwSHbR0G_zhww",
+    "link": "https://vnexpress.net/tran-tuyet-lich-su-o-sa-pa-13-nam-truoc-5157960.html",
+    "published_at": "Mon, 21 Dec 2026 00:00:00 +0700",
+    "createAt": "2026-12-20T17:00:00.000Z",
+    "thumbnail_blurhash": "LJHe-0~pt7t6?b%LkDR*4nITRPax"
+  },
+  {
+    "id": "https://vnexpress.net/ukraine-tuyen-bo-danh-trung-cau-crimea-hon-20-lan-5158213.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Ukraine tuyên bố đánh trúng cầu Crimea hơn 20 lần",
+    "description": "Giới chức Ukraine cho biết đã đánh trúng cầu Crimea hơn 20 lần, trong đó một trong những điểm yếu nhất của công trình hứng đòn của tên lửa Flamingo.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/20/CuCrimea2-1797782715-1999-1797783377.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=8a8CeoAJOmCyDxJX3dDw0Q",
+    "link": "https://vnexpress.net/ukraine-tuyen-bo-danh-trung-cau-crimea-hon-20-lan-5158213.html",
+    "published_at": "Mon, 21 Dec 2026 00:01:41 +0700",
+    "createAt": "2026-12-20T17:01:41.000Z",
+    "thumbnail_blurhash": "LLC6.A~p-;^+%f%M%LxuM{t7%Mxu"
   }
 ]
