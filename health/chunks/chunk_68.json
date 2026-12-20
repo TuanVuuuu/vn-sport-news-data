@@ -635,5 +635,31 @@
     "published_at": "Sun, 20 Dec 2026 14:00:00 +0700",
     "createAt": "2026-12-20T07:00:00.000Z",
     "thumbnail_blurhash": "L7C~#C0001_4=.9y~CIU4pIv~8ae"
+  },
+  {
+    "id": "https://vnexpress.net/5-thoi-quen-giup-giam-nguy-co-toc-bac-som-5157993.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "5 thói quen giúp giảm nguy cơ tóc bạc sớm",
+    "description": "Kiểm soát căng thẳng, ăn uống cân bằng, bổ sung đủ vi chất có thể góp phần duy trì sắc tố tóc, hạn chế nguy cơ bạc sớm.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/19/toc-bac-1797674409-4829-1797674426.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=qsjgyh6KqLoqlAZWzQ_K0Q",
+    "link": "https://vnexpress.net/5-thoi-quen-giup-giam-nguy-co-toc-bac-som-5157993.html",
+    "published_at": "Sun, 20 Dec 2026 15:00:00 +0700",
+    "createAt": "2026-12-20T08:00:00.000Z",
+    "thumbnail_blurhash": "LcF5Q.~A-oae?HoJNaIobvIpNdWB"
+  },
+  {
+    "id": "https://vnexpress.net/5-do-uong-khong-lam-tang-duong-huyet-khi-them-ngot-buoi-toi-5157956.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "5 đồ uống không làm tăng đường huyết khi thèm ngọt buổi tối",
+    "description": "Nhâm nhi một cốc trà quế có thể giảm cơn thèm ngọt đột ngột vào buổi tối mà không ảnh hưởng đến lượng đường trong máu.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/19/cacao-1797665074-8932-1797665163.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=XrsBBDr1SrUe4x4ns_qtkg",
+    "link": "https://vnexpress.net/5-do-uong-khong-lam-tang-duong-huyet-khi-them-ngot-buoi-toi-5157956.html",
+    "published_at": "Sun, 20 Dec 2026 15:00:00 +0700",
+    "createAt": "2026-12-20T08:00:00.000Z",
+    "thumbnail_blurhash": "LLI4w@r=4Tw[^N%1VrxY8wo0_NIU"
   }
 ]
