@@ -1116,5 +1116,31 @@
     "published_at": "Sun, 20 Dec 2026 08:00:00 +0700",
     "createAt": "2026-12-20T01:00:00.000Z",
     "thumbnail_blurhash": "LN8q5cs;IwSix|ayRlogS+WXn#s:"
+  },
+  {
+    "id": "https://vnexpress.net/oto-con-tra-gia-vi-nhap-lan-au-5157904.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Ôtô con trả giá vì nhập làn ẩu",
+    "description": "Ôtô con bị xe tải quẹt trúng phần đầu khi từ đường nhánh nhập vào đường chính, khiến đầu xe móp méo, hư hỏng, ngày 17/12.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/Unknown5-1797655667-8020-1797655671.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=rvFFwVxpjFPm-9cyagjUJQ&t=image",
+    "link": "https://vnexpress.net/oto-con-tra-gia-vi-nhap-lan-au-5157904.html",
+    "published_at": "Sun, 20 Dec 2026 10:09:17 +0700",
+    "createAt": "2026-12-20T03:09:17.000Z",
+    "thumbnail_blurhash": "LGHx?3ImD%-o.T-=ofRP9byDt8Rk"
+  },
+  {
+    "id": "https://vnexpress.net/xe-dien-boc-chay-khi-sac-trong-ham-7-oto-bi-thieu-rui-5157920.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Xe điện bốc cháy khi sạc trong hầm, 7 ôtô bị thiêu rụi",
+    "description": "Vụ hỏa hoạn xảy ra vào sáng sớm ở tầng hầm để xe của một khu dân cư khiến 7 ôtô bị thiêu rụi, 13 xe khác hư hỏng.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/Turkey1-1797686962-9919-1797689320.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=W7IlZp69RS7_SDPmxlOWKg",
+    "link": "https://vnexpress.net/xe-dien-boc-chay-khi-sac-trong-ham-7-oto-bi-thieu-rui-5157920.html",
+    "published_at": "Sun, 20 Dec 2026 10:30:00 +0700",
+    "createAt": "2026-12-20T03:30:00.000Z",
+    "thumbnail_blurhash": "L9E{th01bIbc00-:D*oy_NW9D*-:"
   }
 ]
