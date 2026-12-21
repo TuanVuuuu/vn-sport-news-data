@@ -505,5 +505,31 @@
     "published_at": "Mon, 21 Dec 2026 20:46:10 +0700",
     "createAt": "2026-12-21T13:46:10.000Z",
     "thumbnail_blurhash": "LJD]bijZrnobDPofoya#~lj?oOof"
+  },
+  {
+    "id": "https://vnexpress.net/vi-sao-giac-mo-oto-bay-chua-thanh-hien-thuc-5158567.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Vì sao giấc mơ ôtô bay chưa thành hiện thực?",
+    "description": "Dù công nghệ xe bay có nhiều bước tiến lớn, các nhà phát triển vẫn đang loay hoay giải quyết những nút thắt nan giải ngoài phạm vi kỹ thuật nhằm đưa phương tiện vào hoạt động thương mại.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/VNECar-1797844728-3167-1797844835.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=fmfGRxws5qyQj6ahtBgZqA",
+    "link": "https://vnexpress.net/vi-sao-giac-mo-oto-bay-chua-thanh-hien-thuc-5158567.html",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 +0700",
+    "createAt": "2026-12-21T17:00:00.000Z",
+    "thumbnail_blurhash": "LxIEa]9aodR*~VIoWCaz%MoeM|oe"
+  },
+  {
+    "id": "https://vnexpress.net/internet-nam-2026-vang-thau-lan-lon-5158253.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Internet năm 2026 - 'vàng thau lẫn lộn'",
+    "description": "Nội dung do AI tạo xuất hiện tràn lan trên Internet năm 2026, khiến con người ngày càng khó phân biệt thật giả và gặp khủng hoảng niềm tin.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/dsc02601jpg1783220189658917832-9486-6871-1797815696.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=c7Gp-3i9ZuC5ywhhwPZQcA",
+    "link": "https://vnexpress.net/internet-nam-2026-vang-thau-lan-lon-5158253.html",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 +0700",
+    "createAt": "2026-12-21T17:00:00.000Z",
+    "thumbnail_blurhash": "LIDl?B:g7%IQ%gZ~x]%N00NH^P%3"
   }
 ]
