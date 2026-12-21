@@ -128,5 +128,57 @@
     "published_at": "Mon, 21 Dec 2026 22:54:24 +0700",
     "createAt": "2026-12-21T15:54:24.000Z",
     "thumbnail_blurhash": "LEEV{J=z00KabiozjBRRIeT19Frw"
+  },
+  {
+    "id": "https://vnexpress.net/internet-nam-2026-vang-thau-lan-lon-5158253.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Internet năm 2026 - 'vàng thau lẫn lộn'",
+    "description": "Nội dung do AI tạo xuất hiện tràn lan trên Internet năm 2026, khiến con người ngày càng khó phân biệt thật giả và gặp khủng hoảng niềm tin.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/dsc02601jpg1783220189658917832-9486-6871-1797815696.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=c7Gp-3i9ZuC5ywhhwPZQcA",
+    "link": "https://vnexpress.net/internet-nam-2026-vang-thau-lan-lon-5158253.html",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 +0700",
+    "createAt": "2026-12-21T17:00:00.000Z",
+    "thumbnail_blurhash": "LIDl?B:g7%IQ%gZ~x]%N00NH^P%3"
+  },
+  {
+    "id": "https://vnexpress.net/vi-sao-giac-mo-oto-bay-chua-thanh-hien-thuc-5158567.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Vì sao giấc mơ ôtô bay chưa thành hiện thực?",
+    "description": "Dù công nghệ xe bay có nhiều bước tiến lớn, các nhà phát triển vẫn đang loay hoay giải quyết những nút thắt nan giải ngoài phạm vi kỹ thuật nhằm đưa phương tiện vào hoạt động thương mại.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/VNECar-1797844728-3167-1797844835.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=fmfGRxws5qyQj6ahtBgZqA",
+    "link": "https://vnexpress.net/vi-sao-giac-mo-oto-bay-chua-thanh-hien-thuc-5158567.html",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 +0700",
+    "createAt": "2026-12-21T17:00:00.000Z",
+    "thumbnail_blurhash": "LxIEa]9aodR*~VIoWCaz%MoeM|oe"
+  },
+  {
+    "id": "https://vnexpress.net/nhung-ty-phu-kiem-nhieu-tien-nhat-the-gioi-nam-2026-5158540.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Những tỷ phú kiếm nhiều tiền nhất thế giới năm 2026",
+    "description": "Năm nay, 7 trong 10 người của danh sách đến từ Anthropic, và riêng số tiền Elon Musk có thêm đã bằng 3 tỷ phú xếp sau cộng lại.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/21/2026t220550z-rc21roah5bkl-rtrm-5851-5411-1797846761.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=r80bHo53etIAwEmT9mG5mw",
+    "link": "https://vnexpress.net/nhung-ty-phu-kiem-nhieu-tien-nhat-the-gioi-nam-2026-5158540.html",
+    "published_at": "Tue, 22 Dec 2026 00:05:00 +0700",
+    "createAt": "2026-12-21T17:05:00.000Z",
+    "thumbnail_blurhash": "LJC%Hy-=9EIUpMRk-;xvJYWYoLoe"
+  },
+  {
+    "id": "https://vnexpress.net/hon-1-100-vi-tri-viec-lam-du-kien-duoc-phan-bo-the-nao-5158635.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Hơn 1.100 vị trí việc làm dự kiến được phân bổ thế nào?",
+    "description": "Trong 1.113 vị trí việc làm công chức, viên chức dự kiến áp dụng từ 1/1/2027, có 758 vị trí chuyên môn, nghiệp vụ, gần gấp ba số vị trí lãnh đạo, quản lý.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/TOP-2-1797858998.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=m3kwWfMjlDL1d3Fv-6lizA",
+    "link": "https://vnexpress.net/hon-1-100-vi-tri-viec-lam-du-kien-duoc-phan-bo-the-nao-5158635.html",
+    "published_at": "Tue, 22 Dec 2026 04:00:00 +0700",
+    "createAt": "2026-12-21T21:00:00.000Z",
+    "thumbnail_blurhash": "LXJkyMt7o{WC%NoLjEWY~pjsXAtR"
   }
 ]
