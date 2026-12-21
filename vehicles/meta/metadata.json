@@ -1,5 +1,5 @@
 {
-  "total_articles": 2200,
+  "total_articles": 2203,
   "files": [
     "chunk_1.json",
     "chunk_2.json",
@@ -22,7 +22,8 @@
     "chunk_19.json",
     "chunk_20.json",
     "chunk_21.json",
-    "chunk_22.json"
+    "chunk_22.json",
+    "chunk_23.json"
   ],
   "channel": {
     "title": "Xe - VnExpress RSS",
@@ -31,7 +32,7 @@
     "copyright": "",
     "logo_url": "https://s.vnecdn.net/vnexpress/i/v20/logos/vne_logo_rss.png",
     "link": "https://vnexpress.net/rss/oto-xe-may.rss",
-    "last_updated": "Mon, 21 Dec 2026 13:10:19 +0700"
+    "last_updated": "Mon, 21 Dec 2026 14:41:13 +0700"
   },
-  "last_updated": "2026-12-21T08:01:39.541Z"
+  "last_updated": "2026-12-21T08:11:23.816Z"
 }
