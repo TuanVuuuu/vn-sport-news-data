@@ -557,5 +557,31 @@
     "published_at": "Mon, 21 Dec 2026 09:44:03 +0700",
     "createAt": "2026-12-21T02:44:03.000Z",
     "thumbnail_blurhash": "LPD+oE-o%gIV?wR.xvNG5ZE4jus+"
+  },
+  {
+    "id": "https://vnexpress.net/quoc-hoi-my-lan-dau-khong-thong-qua-duoc-dao-luat-quoc-phong-sau-65-nam-5158264.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Quốc hội Mỹ lần đầu không thông qua được đạo luật quốc phòng sau 65 năm",
+    "description": "Dự luật ủy quyền quốc phòng thường niên lần đầu tiên trong 65 năm không được quốc hội Mỹ thông qua, dù đảng Cộng hòa đang kiểm soát lưỡng viện.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/afp-v1-highres-senateremainsin-2834-6034-1797819859.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=wN8zSHhKEva3Vka9AGacdw",
+    "link": "https://vnexpress.net/quoc-hoi-my-lan-dau-khong-thong-qua-duoc-dao-luat-quoc-phong-sau-65-nam-5158264.html",
+    "published_at": "Mon, 21 Dec 2026 10:30:58 +0700",
+    "createAt": "2026-12-21T03:30:58.000Z",
+    "thumbnail_blurhash": "LlIOU[xu?ct7~Xt7ogkCM|j[IUay"
+  },
+  {
+    "id": "https://vnexpress.net/noi-kinh-hoang-cua-nguoi-israel-giua-bao-loan-chong-chinh-phu-5158330.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Nỗi kinh hoàng của người Israel giữa bạo loạn chống chính phủ",
+    "description": "Cư dân Tel Aviv trải qua đêm kinh hoàng khi cuộc biểu tình chống chính phủ biến thành bạo loạn, những kẻ quá khích đe dọa người dân, thậm chí trèo lên ban công.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/afp-e32h34m-v1-highres-israelp-8622-5474-1797823228.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=s_4J_-cNIo4bmJSuNQ4hEA",
+    "link": "https://vnexpress.net/noi-kinh-hoang-cua-nguoi-israel-giua-bao-loan-chong-chinh-phu-5158330.html",
+    "published_at": "Mon, 21 Dec 2026 10:58:15 +0700",
+    "createAt": "2026-12-21T03:58:15.000Z",
+    "thumbnail_blurhash": "L6AJpLaF0fj:~Wxr%Mxa%MtRxA?I"
   }
 ]
