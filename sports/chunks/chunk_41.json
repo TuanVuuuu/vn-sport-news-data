@@ -1025,5 +1025,57 @@
     "published_at": "Mon, 21 Dec 2026 22:47:16 +0700",
     "createAt": "2026-12-21T15:47:16.000Z",
     "thumbnail_blurhash": "L8E3C=00^Dp200uPIys$D|DsX2WC"
+  },
+  {
+    "id": "https://vnexpress.net/man-utd-dung-truoc-hai-tran-quan-trong-nhat-trong-20-nam-5158661.html",
+    "category_id": "sports",
+    "category_name": "Thể thao",
+    "source": "VnExpress",
+    "title": "'Man Utd đứng trước hai trận quan trọng nhất trong 20 năm'",
+    "description": "Cựu danh thủ Paul Merson cảnh báo Man Utd phải giành ít nhất 4 điểm trong hai trận sân nhà cuối năm gặp Nottingham Forest và Sunderland để trụ lại Ngoại hạng Anh.",
+    "thumbnail_url": "https://vcdn1-thethao.vnecdn.net/2026/12/21/a-nh-ma-n-hi-nh-lu-c-179787053-5371-6252-1797870653.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=tmOnqbUhKWSGSvw7UMtC5w",
+    "link": "https://vnexpress.net/man-utd-dung-truoc-hai-tran-quan-trong-nhat-trong-20-nam-5158661.html",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 +0700",
+    "createAt": "2026-12-21T17:00:00.000Z",
+    "thumbnail_blurhash": "L89QQ,~Vxt$c03R8w]R,K=EcE4S7"
+  },
+  {
+    "id": "https://vnexpress.net/nu-vo-si-gay-tranh-cai-gioi-tinh-bi-chan-duong-bao-ve-hc-vang-olympic-5158660.html",
+    "category_id": "sports",
+    "category_name": "Thể thao",
+    "source": "VnExpress",
+    "title": "Nữ võ sĩ gây tranh cãi giới tính bị chặn đường bảo vệ HC vàng Olympic",
+    "description": "VĐV muốn tranh tài ở nội dung nữ tại Olympic Los Angeles 2028 sẽ phải xét nghiệm gene SRY, quy định có thể khiến nhà vô địch quyền Anh Imane Khelif không thể bảo vệ HC vàng.",
+    "thumbnail_url": "https://vcdn1-thethao.vnecdn.net/2026/12/21/a-nh-ma-n-hi-nh-lu-c-179786842-5093-2887-1797868622.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Jk1RUVmrNfwJoYJIxJ9YZg",
+    "link": "https://vnexpress.net/nu-vo-si-gay-tranh-cai-gioi-tinh-bi-chan-duong-bao-ve-hc-vang-olympic-5158660.html",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 +0700",
+    "createAt": "2026-12-21T17:00:00.000Z",
+    "thumbnail_blurhash": "LAE33exv00D%00M|_N-;00w^xvM{"
+  },
+  {
+    "id": "https://vnexpress.net/messi-on-chua-cha-toi-da-thay-toi-vo-dich-world-cup-5158632.html",
+    "category_id": "sports",
+    "category_name": "Thể thao",
+    "source": "VnExpress",
+    "title": "Messi: 'Ơn Chúa, cha tôi đã thấy tôi vô địch World Cup'",
+    "description": "Lionel Messi cho biết vẫn nhớ cuộc sống ở đội tuyển, nhưng thanh thản với quyết định chia tay Argentina, đồng thời kể về quãng thời gian cha bệnh nặng tại World Cup 2026.",
+    "thumbnail_url": "https://vcdn1-thethao.vnecdn.net/2026/12/21/a-nh-ma-n-hi-nh-lu-c-179785850-2112-2453-1797858526.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Q6P4Yik_a2SZ7MtrbqjfvQ",
+    "link": "https://vnexpress.net/messi-on-chua-cha-toi-da-thay-toi-vo-dich-world-cup-5158632.html",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 +0700",
+    "createAt": "2026-12-21T17:00:00.000Z",
+    "thumbnail_blurhash": "LFG[Zp_3~q?bxH%#xuxt?v.8ads8"
+  },
+  {
+    "id": "https://vnexpress.net/pacer-ca-nhan-gay-tranh-cai-o-cac-giai-marathon-trung-quoc-5158026.html",
+    "category_id": "sports",
+    "category_name": "Thể thao",
+    "source": "VnExpress",
+    "title": "Pacer cá nhân gây tranh cãi ở các giải marathon Trung Quốc",
+    "description": "Dịch vụ thuê pacer chạy kèm đang phổ biến tại Trung Quốc, nhưng những vụ tiếp tế trái phép, chiếm đường hay xô đẩy VĐV khác làm dấy lên tranh cãi về tính công bằng.",
+    "thumbnail_url": "https://vcdn1-thethao.vnecdn.net/2026/12/19/marathon-jpeg-1797688186-2124-1797688490.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=fQGQOC7sWkk97P-mR-OGUw",
+    "link": "https://vnexpress.net/pacer-ca-nhan-gay-tranh-cai-o-cac-giai-marathon-trung-quoc-5158026.html",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 +0700",
+    "createAt": "2026-12-21T17:00:00.000Z",
+    "thumbnail_blurhash": "LSG[ECR*9ab_~WRQNFoyk*a0a0xZ"
   }
 ]
