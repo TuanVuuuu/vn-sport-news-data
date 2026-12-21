@@ -687,5 +687,44 @@
     "published_at": "Mon, 21 Dec 2026 19:11:19 +0700",
     "createAt": "2026-12-21T12:11:19.000Z",
     "thumbnail_blurhash": "LxJko-?bkCRP~qx]WBWBxuM{ayt7"
+  },
+  {
+    "id": "https://vnexpress.net/pho-thu-tuong-israel-duoc-bao-ve-o-cap-cao-nhat-vi-nguy-co-am-sat-5158619.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Phó thủ tướng Israel được bảo vệ ở cấp cao nhất vì nguy cơ ám sát",
+    "description": "Mức độ bảo vệ dành cho Phó thủ tướng Israel Yair Golan được nâng lên cấp cao nhất do \"những mối đe dọa ám sát\" của người biểu tình cực hữu nhằm vào ông.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/AFP20261220E32U8WMv1HighResIsr-1153-1275-1797856301.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=htOsTlMJblUsh1puSKh8Gg",
+    "link": "https://vnexpress.net/pho-thu-tuong-israel-duoc-bao-ve-o-cap-cao-nhat-vi-nguy-co-am-sat-5158619.html",
+    "published_at": "Mon, 21 Dec 2026 19:59:15 +0700",
+    "createAt": "2026-12-21T12:59:15.000Z",
+    "thumbnail_blurhash": "LA9jWKO_A0XT?HxbELk7VXMwV?aJ"
+  },
+  {
+    "id": "https://vnexpress.net/giao-vien-trung-quoc-gay-phan-no-vi-mang-hoc-sinh-lay-them-com-5158604.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Giáo viên Trung Quốc gây phẫn nộ vì mắng học sinh lấy thêm cơm",
+    "description": "3 giáo viên trung học ở miền trung Trung Quốc bị chuyển công tác sau khi mắng mỏ một học sinh vì lấy hai bát cơm, khiến em bật khóc.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/8c6392973c6746af93e4b4c04844ad-9777-4023-1797851102.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=WcisLOrVbcYSLDeJj-kwfw",
+    "link": "https://vnexpress.net/giao-vien-trung-quoc-gay-phan-no-vi-mang-hoc-sinh-lay-them-com-5158604.html",
+    "published_at": "Mon, 21 Dec 2026 20:00:00 +0700",
+    "createAt": "2026-12-21T13:00:00.000Z",
+    "thumbnail_blurhash": "LFEoxyRN9GRi~WR4S6IT%3aJxuM_"
+  },
+  {
+    "id": "https://vnexpress.net/khat-kho-doi-la-vi-mac-ket-tren-may-bay-my-giua-bang-tuyet-5158511.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Khát khô, đói lả vì mắc kẹt trên máy bay Mỹ giữa băng tuyết",
+    "description": "Tuyết phủ kín sân bay Seattle khiến hàng trăm chuyến bay bị hoãn, hủy và nhiều hành khách mắc kẹt hơn 6 tiếng phi cơ.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/sea-san-bay-my-1797845461-8161-1797845520.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=OhjVcfqNx--_dO-QYKSa-Q",
+    "link": "https://vnexpress.net/khat-kho-doi-la-vi-mac-ket-tren-may-bay-my-giua-bang-tuyet-5158511.html",
+    "published_at": "Mon, 21 Dec 2026 20:00:00 +0700",
+    "createAt": "2026-12-21T13:00:00.000Z",
+    "thumbnail_blurhash": "LXOWZ}s;NHxu~qt7fkofNFWUj[fk"
   }
 ]
