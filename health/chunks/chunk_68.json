@@ -999,5 +999,31 @@
     "published_at": "Mon, 21 Dec 2026 13:00:00 +0700",
     "createAt": "2026-12-21T06:00:00.000Z",
     "thumbnail_blurhash": "LSIh~y?KO9o7}%%Yxbt2NDt7erWT"
+  },
+  {
+    "id": "https://vnexpress.net/benh-man-tinh-lam-tang-nguy-co-tram-cam-the-nao-5158405.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Bệnh mạn tính làm tăng nguy cơ trầm cảm thế nào",
+    "description": "Bệnh mạn tính như tiểu đường, tim mạch thường đi kèm những thay đổi về thể chất và áp lực điều trị kéo dài có thể làm tăng nguy cơ trầm cảm.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/21/tramcam-1797826282-6468-1797826292.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=_Tgivxp1jB0HetsiPnFqtw",
+    "link": "https://vnexpress.net/benh-man-tinh-lam-tang-nguy-co-tram-cam-the-nao-5158405.html",
+    "published_at": "Mon, 21 Dec 2026 14:00:00 +0700",
+    "createAt": "2026-12-21T07:00:00.000Z",
+    "thumbnail_blurhash": "LfKK=;01.8?b_Nt8Sjozt6xvn,WA"
+  },
+  {
+    "id": "https://vnexpress.net/mau-chay-nguoc-trong-tinh-mach-vung-chau-nguoi-phu-nu-5158251.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Máu chảy ngược trong tĩnh mạch vùng chậu người phụ nữ",
+    "description": "Người phụ nữ 38 tuổi đau bụng do vùng chậu giãn lớn kèm dòng máu trào ngược trong tĩnh mạch sinh dục trái, được bác sĩ can thiệp nút mạch.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/21/image001-1797813432-6507-1797813583.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=UM22Vj4guP6b0LdT3No_fw",
+    "link": "https://vnexpress.net/mau-chay-nguoc-trong-tinh-mach-vung-chau-nguoi-phu-nu-5158251.html",
+    "published_at": "Mon, 21 Dec 2026 14:00:00 +0700",
+    "createAt": "2026-12-21T07:00:00.000Z",
+    "thumbnail_blurhash": "LZNn8b~q_NVX_3RoROkXRiazWAo#"
   }
 ]
