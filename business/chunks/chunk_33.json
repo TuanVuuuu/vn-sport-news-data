@@ -284,5 +284,31 @@
     "published_at": "Mon, 21 Dec 2026 08:06:00 +0700",
     "createAt": "2026-12-21T01:06:00.000Z",
     "thumbnail_blurhash": "LKHd{Ixa00R+E3a}xZaf00R*~Vof"
+  },
+  {
+    "id": "https://vnexpress.net/thuong-vien-my-thong-qua-du-luat-kiem-soat-xuat-khau-chip-ai-5158298.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Thượng viện Mỹ thông qua dự luật kiểm soát xuất khẩu chip AI",
+    "description": "Giới chức Mỹ đang gấp rút tìm cách siết xuất khẩu chip sau bê bối ngoại tình của CEO Nvidia Jensen Huang.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/21/f68e0a25-e099a1-b1a7f0a934bbf-3980-4611-1797821635.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=-MAbCqYZwWdeInsEq2ZtAA",
+    "link": "https://vnexpress.net/thuong-vien-my-thong-qua-du-luat-kiem-soat-xuat-khau-chip-ai-5158298.html",
+    "published_at": "Mon, 21 Dec 2026 10:47:07 +0700",
+    "createAt": "2026-12-21T03:47:07.000Z",
+    "thumbnail_blurhash": "L22?Q$yZH;WE%%tmWAkYI8ay%$tm"
+  },
+  {
+    "id": "https://vnexpress.net/pho-thu-tuong-yeu-cau-evn-phan-dau-giam-gia-dien-5158360.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Phó thủ tướng yêu cầu EVN phấn đấu giảm giá điện",
+    "description": "Phó thủ tướng Thường trực Phạm Gia Túc yêu cầu EVN xây dựng kế hoạch năm 2027 bảo đảm không thiếu điện, và phấn đấu giảm giá.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/21/IMG9575-1797828015-5485-1797828019.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Gpo4Ce9mL5sGXCQ1JUHjRQ",
+    "link": "https://vnexpress.net/pho-thu-tuong-yeu-cau-evn-phan-dau-giam-gia-dien-5158360.html",
+    "published_at": "Mon, 21 Dec 2026 11:33:44 +0700",
+    "createAt": "2026-12-21T04:33:44.000Z",
+    "thumbnail_blurhash": "L+G[gKkc%MW9%NoiR:ocadadWAf5"
   }
 ]
