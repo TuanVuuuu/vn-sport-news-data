@@ -375,5 +375,31 @@
     "published_at": "Mon, 21 Dec 2026 12:43:17 +0700",
     "createAt": "2026-12-21T05:43:17.000Z",
     "thumbnail_blurhash": "LNEBNds:EM-T}=j[I;kAadR*j]WX"
+  },
+  {
+    "id": "https://vnexpress.net/giai-nhan-hong-lau-mong-mim-cuoi-giua-doi-giong-to-5158493.html",
+    "category_id": "entertainment",
+    "category_name": "Giải trí",
+    "source": "VnExpress",
+    "title": "Giai nhân 'Hồng lâu mộng': Mỉm cười giữa đời giông tố",
+    "description": "Trong khe hở của sự tuyệt vọng vì nợ nần và bệnh tật, diễn viên Trung Quốc An Văn nói cô chọn \"tự cứu bản thân\".",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/21/van9-jfif-1797843453-1181-1797844180.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=yWU8AsCiiM_FvuUeCyKz4A",
+    "link": "https://vnexpress.net/giai-nhan-hong-lau-mong-mim-cuoi-giua-doi-giong-to-5158493.html",
+    "published_at": "Mon, 21 Dec 2026 19:00:00 +0700",
+    "createAt": "2026-12-21T12:00:00.000Z",
+    "thumbnail_blurhash": "LWMaOy4.*0-;5RH@Rikq9GX7%2RP"
+  },
+  {
+    "id": "https://vnexpress.net/canh-than-mat-cua-song-hye-kyo-va-gong-yoo-gay-chu-y-5158595.html",
+    "category_id": "entertainment",
+    "category_name": "Giải trí",
+    "source": "VnExpress",
+    "title": "Cảnh thân mật của Song Hye Kyo và Gong Yoo gây chú ý",
+    "description": "Cảnh hôn giữa Song Hye Kyo và Gong Yoo trong series \"Tantara\" thu hút sự quan tâm khi đánh dấu bước chuyển trong mối quan hệ giữa hai nhân vật.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/21/songhyekyo11794986998099885589-2819-1963-1797847410.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Qv7nnLGqygiEJ6JOxDj0zg",
+    "link": "https://vnexpress.net/canh-than-mat-cua-song-hye-kyo-va-gong-yoo-gay-chu-y-5158595.html",
+    "published_at": "Mon, 21 Dec 2026 19:43:08 +0700",
+    "createAt": "2026-12-21T12:43:08.000Z",
+    "thumbnail_blurhash": "L5Fqah5W00.4005j~p#m]p1J~B={"
   }
 ]
