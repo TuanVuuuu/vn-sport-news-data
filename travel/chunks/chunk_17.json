@@ -284,5 +284,31 @@
     "published_at": "Mon, 21 Dec 2026 07:00:00 +0700",
     "createAt": "2026-12-21T00:00:00.000Z",
     "thumbnail_blurhash": "L9CZ9KHq01_4]~sDMw?F?F$~IXoz"
+  },
+  {
+    "id": "https://vnexpress.net/vi-sao-nguoi-viet-di-han-quoc-nhieu-thu-7-the-gioi-5157680.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "Vì sao người Việt đi Hàn Quốc nhiều thứ 7 thế giới?",
+    "description": "Từng bị xem là điểm đến xa xỉ, Hàn Quốc năm nay đón hơn nửa triệu lượt khách Việt trong 10 tháng, nhiều người quay lại lần hai, lần ba.",
+    "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2026/12/18/han-1797587311-2618-1797587335.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=2XVlwKPl7OsJZeM3hblpMA",
+    "link": "https://vnexpress.net/vi-sao-nguoi-viet-di-han-quoc-nhieu-thu-7-the-gioi-5157680.html",
+    "published_at": "Mon, 21 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-21T01:00:00.000Z",
+    "thumbnail_blurhash": "LGI;*L0000o~uPD%R--;_N9FVrx^"
+  },
+  {
+    "id": "https://vnexpress.net/san-bang-va-bien-may-o-6-do-c-tren-dinh-fansipan-5158272.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "Săn băng và biển mây ở -6 độ C trên đỉnh Fansipan",
+    "description": "Nhiệt độ xuống dưới 0 độ C, khiến nóc nhà Đông Dương Fansipan xuất hiện lớp băng mỏng giữa biển mây sớm 21/12.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/3-1797819446.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=bpXvjAK8ZJH0ABMNtNZt1A",
+    "link": "https://vnexpress.net/san-bang-va-bien-may-o-6-do-c-tren-dinh-fansipan-5158272.html",
+    "published_at": "Mon, 21 Dec 2026 09:18:16 +0700",
+    "createAt": "2026-12-21T02:18:16.000Z",
+    "thumbnail_blurhash": "LH8qstRjROM{yGt8V?WA4ot8t7xu"
   }
 ]
