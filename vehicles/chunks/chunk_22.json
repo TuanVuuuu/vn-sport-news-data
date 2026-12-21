@@ -1168,5 +1168,31 @@
     "published_at": "Mon, 21 Dec 2026 06:00:00 +0700",
     "createAt": "2026-12-20T23:00:00.000Z",
     "thumbnail_blurhash": "LlHB}ONH%Lt7~qIoM{oL?a%LWYt7"
+  },
+  {
+    "id": "https://vnexpress.net/mazda-cx-5-street-sports-km-07-ban-do-duong-pho-5158138.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Mazda CX-5 Street Sports KM-07 - bản độ đường phố",
+    "description": "Mẫu crossover cỡ C thế hệ mới nhận gói độ chính hãng tập trung vào khí động học, khung gầm.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/20/mazdacx5autoexe1-1797757235-5610-1797758852.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=He-ZbCe-UDbyF8FtlMvbcA",
+    "link": "https://vnexpress.net/mazda-cx-5-street-sports-km-07-ban-do-duong-pho-5158138.html",
+    "published_at": "Mon, 21 Dec 2026 06:30:00 +0700",
+    "createAt": "2026-12-20T23:30:00.000Z",
+    "thumbnail_blurhash": "LGF$9JET~W~W}+4:M_?HNHogE2WC"
+  },
+  {
+    "id": "https://vnexpress.net/cach-cac-nuoc-phat-vi-pham-giao-thong-theo-muc-do-5157194.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Cách các nước phạt vi phạm giao thông theo mức độ",
+    "description": "Đức cảnh cáo lỗi nhẹ, Nhật Bản dùng vé xanh với khoản tiền cố định, còn Phần Lan tính tiền phạt dựa trên thu nhập người vi phạm.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/eef9d76dbec-jpeg-1797487478-3720-1797487623.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=T2RyhTfmprsOB5zHTKgBdQ",
+    "link": "https://vnexpress.net/cach-cac-nuoc-phat-vi-pham-giao-thong-theo-muc-do-5157194.html",
+    "published_at": "Mon, 21 Dec 2026 07:00:00 +0700",
+    "createAt": "2026-12-21T00:00:00.000Z",
+    "thumbnail_blurhash": "LFCtbOIAIn00-B?w8^NI-osk8^IU"
   }
 ]
