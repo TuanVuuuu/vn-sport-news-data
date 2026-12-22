@@ -323,5 +323,31 @@
     "published_at": "Tue, 22 Dec 2026 19:00:00 +0700",
     "createAt": "2026-12-22T12:00:00.000Z",
     "thumbnail_blurhash": "LpIq+QIAR+oz_4IoRjxtXUbcRij["
+  },
+  {
+    "id": "https://vnexpress.net/honda-super-cub-110-lite-gianh-giai-xe-may-cua-nam-2026-tai-nhat-ban-5158892.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Honda Super Cub 110 Lite giành giải Xe máy của năm 2026 tại Nhật Bản",
+    "description": "Super Cub 110 Lite thắng giải vượt qua 52 đề cử, giành số điểm cao nhất từ bình chọn trực tuyến và hội đồng giám khảo.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/22/honda-super-cub-lite-179792375-1273-9461-1797924221.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=P_cpjEXJj0b4Ix7smuouYA",
+    "link": "https://vnexpress.net/honda-super-cub-110-lite-gianh-giai-xe-may-cua-nam-2026-tai-nhat-ban-5158892.html",
+    "published_at": "Wed, 23 Dec 2026 05:00:00 +0700",
+    "createAt": "2026-12-22T22:00:00.000Z",
+    "thumbnail_blurhash": "LJK-nF%M?c%MD%M{D%t6_4%MxZM{"
+  },
+  {
+    "id": "https://vnexpress.net/toyota-nop-bang-sang-che-chuyen-lan-dung-nhip-nhac-5158950.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Toyota nộp bằng sáng chế chuyển làn đúng nhịp nhạc",
+    "description": "Bằng sáng chế mới ở mức công bố, nhưng có hai công dụng chính và có thể ứng dụng vào thực tế.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/22/toyotabangsangche2-1797927375-7856-1797927488.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=blIcRsz-9KYmhOPU4pXSpg",
+    "link": "https://vnexpress.net/toyota-nop-bang-sang-che-chuyen-lan-dung-nhip-nhac-5158950.html",
+    "published_at": "Wed, 23 Dec 2026 05:32:00 +0700",
+    "createAt": "2026-12-22T22:32:00.000Z",
+    "thumbnail_blurhash": "LKRysg-;t7?b~qWBWBfQ%MofofRj"
   }
 ]
