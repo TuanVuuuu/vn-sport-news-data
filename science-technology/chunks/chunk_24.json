@@ -609,5 +609,31 @@
     "published_at": "Tue, 22 Dec 2026 13:00:00 +0700",
     "createAt": "2026-12-22T06:00:00.000Z",
     "thumbnail_blurhash": "LHMt5Y+E0{1l~qSQx]gNOZInxYt7"
+  },
+  {
+    "id": "https://vnexpress.net/anthropic-openai-ra-mo-hinh-moi-giua-bao-tranh-luan-5158865.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Anthropic, OpenAI ra mô hình mới giữa 'bão' tranh luận",
+    "description": "Anthropic và OpenAI công bố các mô hình mới ngay sau khi vấp phải nhiều ý kiến trái chiều liên quan đến an toàn AI.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/22/dsc00358jpg-1797916918-9843-1797917827.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=xdS9QdtD_eJezqKGNhiGzQ",
+    "link": "https://vnexpress.net/anthropic-openai-ra-mo-hinh-moi-giua-bao-tranh-luan-5158865.html",
+    "published_at": "Tue, 22 Dec 2026 14:05:49 +0700",
+    "createAt": "2026-12-22T07:05:49.000Z",
+    "thumbnail_blurhash": "LOJj@_E100s,c[r=$jofElVsxGtQ"
+  },
+  {
+    "id": "https://vnexpress.net/thu-tuong-neu-sau-nhiem-vu-trong-tam-cua-khoa-hoc-cong-nghe-nam-2027-5158891.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Thủ tướng nêu sáu nhiệm vụ trọng tâm của khoa học công nghệ năm 2027",
+    "description": "Thủ tướng Lê Minh Hưng ghi nhận những đóng góp của ngành khoa học công nghệ, yêu cầu tạo chuyển biến đột phá trong năm sau, chuyển hóa thể chế, nguồn lực thành sản phẩm, giá trị cụ thể.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/22/huy-copy-1797922798-5375-1797922889.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=28jmc6j-tSoiqoaSjWVXzA",
+    "link": "https://vnexpress.net/thu-tuong-neu-sau-nhiem-vu-trong-tam-cua-khoa-hoc-cong-nghe-nam-2027-5158891.html",
+    "published_at": "Tue, 22 Dec 2026 14:20:48 +0700",
+    "createAt": "2026-12-22T07:20:48.000Z",
+    "thumbnail_blurhash": "L79%rK^-0000v{RiEmWVELR*-V%2"
   }
 ]
