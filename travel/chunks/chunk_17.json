@@ -388,5 +388,31 @@
     "published_at": "Tue, 22 Dec 2026 07:00:00 +0700",
     "createAt": "2026-12-22T00:00:00.000Z",
     "thumbnail_blurhash": "LFK-kBi]%N~q00-;D$8_00%N-pof"
+  },
+  {
+    "id": "https://vnexpress.net/noi-khach-ngu-trong-phong-lanh-am-5-do-c-5158755.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "Nơi khách ngủ trong phòng lạnh âm 5 độ C",
+    "description": "Khu nghỉ mới của khách sạn Icehotel làm từ 2.000 tấn băng, đem đến trải nghiệm qua đêm trong căn phòng lạnh tới âm 5 độ C.",
+    "thumbnail_url": "https://i1-dulich.vnecdn.net/2026/12/22/ARTSUI-2-1-1797909882.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=eVFVkn3LWCXyOakwiIQF0A",
+    "link": "https://vnexpress.net/noi-khach-ngu-trong-phong-lanh-am-5-do-c-5158755.html",
+    "published_at": "Tue, 22 Dec 2026 12:17:00 +0700",
+    "createAt": "2026-12-22T05:17:00.000Z",
+    "thumbnail_blurhash": null
+  },
+  {
+    "id": "https://vnexpress.net/ben-trong-nha-hang-co-nhat-the-gioi-o-chau-au-5158796.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "Bên trong nhà hàng cổ nhất thế giới ở châu Âu",
+    "description": "Sau hơn 300 năm hoạt động, nhà hàng ở Madrid vẫn giữ chân thực khách bằng món lợn sữa quay, chiếc lò nướng trăm tuổi và kho tàng kỷ vật của những người nổi tiếng.",
+    "thumbnail_url": "https://i1-dulich.vnecdn.net/2026/12/22/botin-1797917053.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=CTlCaJySvjc0N8x7BT0D0A",
+    "link": "https://vnexpress.net/ben-trong-nha-hang-co-nhat-the-gioi-o-chau-au-5158796.html",
+    "published_at": "Tue, 22 Dec 2026 12:24:21 +0700",
+    "createAt": "2026-12-22T05:24:21.000Z",
+    "thumbnail_blurhash": "LMF#Baoe4;M}~9od9aoffjoJNHa}"
   }
 ]
