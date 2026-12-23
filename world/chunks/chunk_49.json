@@ -1116,5 +1116,57 @@
     "published_at": "Wed, 23 Dec 2026 07:46:08 +0700",
     "createAt": "2026-12-23T00:46:08.000Z",
     "thumbnail_blurhash": "LNCq^~oy5SV[}qNdI;sm9vI;xZ$%"
+  },
+  {
+    "id": "https://vnexpress.net/ong-trump-my-israel-chua-co-ke-hoach-tan-cong-iran-5159112.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Ông Trump: Mỹ - Israel chưa có kế hoạch tấn công Iran",
+    "description": "Tổng thống Trump gặp tân Thủ tướng Israel Gadi Eisenkot, tuyên bố hai nước chưa có kế hoạch hành động quân sự mới nhằm vào Iran.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/gadi-trump-1797988391-2007-1797988591.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=3v4A1zcwOWLrsSLQ724MbQ",
+    "link": "https://vnexpress.net/ong-trump-my-israel-chua-co-ke-hoach-tan-cong-iran-5159112.html",
+    "published_at": "Wed, 23 Dec 2026 08:51:40 +0700",
+    "createAt": "2026-12-23T01:51:40.000Z",
+    "thumbnail_blurhash": "LWE{bC%$byoi~XxvR:t7RjRQRjaz"
+  },
+  {
+    "id": "https://vnexpress.net/nguoi-trung-quoc-do-xo-den-song-san-tien-xu-thoi-duong-5159105.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Người Trung Quốc đổ xô đến sông săn tiền xu thời Đường",
+    "description": "Một dự án nạo vét sông ở tây nam Trung Quốc đã biến thành cuộc săn kho báu sau khi phát hiện ra lượng lớn tiền xu cổ.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/tq-tien-co-1797989911-4648-1797990020.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=MdMkRS3Z98ENCeNstk2xyQ",
+    "link": "https://vnexpress.net/nguoi-trung-quoc-do-xo-den-song-san-tien-xu-thoi-duong-5159105.html",
+    "published_at": "Wed, 23 Dec 2026 09:07:00 +0700",
+    "createAt": "2026-12-23T02:07:00.000Z",
+    "thumbnail_blurhash": "LDFi7458D+%N~pM}xBIV?H%Mt5WZ"
+  },
+  {
+    "id": "https://vnexpress.net/tong-thong-my-mua-re-cong-trinh-tram-tuoi-de-mo-rong-nha-trang-5159094.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Tổng thống Mỹ 'mua rẻ' công trình trăm tuổi để mở rộng Nhà Trắng",
+    "description": "Chính quyền Mỹ bán tòa nhà trụ sở Hội Chữ thập Đỏ nước này cho quỹ thư viện tổng thống của ông Trump với giá 25 triệu USD.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/to-a-nha-jpeg-1797984739-3422-1797985211.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ubzep228iG22Z4QUIBGVDQ",
+    "link": "https://vnexpress.net/tong-thong-my-mua-re-cong-trinh-tram-tuoi-de-mo-rong-nha-trang-5159094.html",
+    "published_at": "Wed, 23 Dec 2026 09:15:10 +0700",
+    "createAt": "2026-12-23T02:15:10.000Z",
+    "thumbnail_blurhash": "LzFP$@-;f,NG.TtRogt7yEofazs:"
+  },
+  {
+    "id": "https://vnexpress.net/tan-thu-tuong-israel-tang-ong-trump-cay-oliu-lam-tu-vo-rocket-hamas-5159118.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Tân Thủ tướng Israel tặng ông Trump cây ôliu làm từ vỏ rocket Hamas",
+    "description": "Thủ tướng Eisenkot tặng Tổng thống Trump cây ôliu làm từ vỏ rocket Hamas bắn vào Israel, phần đế là hòn đá tại Gaza, nơi con trai ông tử trận.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/4096x40961-1797990155-2696-1797990677.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=gsFc_sLmp7RCoNnHkVQCDA",
+    "link": "https://vnexpress.net/tan-thu-tuong-israel-tang-ong-trump-cay-oliu-lam-tu-vo-rocket-hamas-5159118.html",
+    "published_at": "Wed, 23 Dec 2026 09:27:53 +0700",
+    "createAt": "2026-12-23T02:27:53.000Z",
+    "thumbnail_blurhash": "LpM@WLD%t7of~qM{M{oL%MayM{oe"
   }
 ]
