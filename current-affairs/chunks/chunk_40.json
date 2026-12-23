@@ -1181,5 +1181,31 @@
     "published_at": "Thu, 24 Dec 2026 00:00:00 +0700",
     "createAt": "2026-12-23T17:00:00.000Z",
     "thumbnail_blurhash": "LnLN.4%MM{ax~qWBt7xutRa#tRM{"
+  },
+  {
+    "id": "https://vnexpress.net/giai-nen-cho-giao-thong-tp-hcm-5158372.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "'Giải nén' cho giao thông TP HCM",
+    "description": "Để giảm lượng xe vào trung tâm, quy hoạch tổng thể TP HCM tầm nhìn 100 năm thiết kế mạng lưới giao thông toả về các hướng để phương tiện không còn phải đi qua vùng lõi.",
+    "thumbnail_url": "https://i1-vnexpress.vnecdn.net/2026/12/23/20261223215535-1798037811-5563-1798037822.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=aVJyhFXR4x3wFmWSt2Xnmg",
+    "link": "https://vnexpress.net/giai-nen-cho-giao-thong-tp-hcm-5158372.html",
+    "published_at": "Thu, 24 Dec 2026 05:00:00 +0700",
+    "createAt": "2026-12-23T22:00:00.000Z",
+    "thumbnail_blurhash": "LHQT1C.9OY-S~WIUSLDj9GIUNZM|"
+  },
+  {
+    "id": "https://vnexpress.net/nut-giao-rung-sac-mo-duong-ket-noi-can-gio-voi-mien-tay-5159315.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Nút giao Rừng Sác mở đường kết nối Cần Giờ với miền Tây",
+    "description": "Hàng trăm thiết bị, phương tiện và nhân công được huy động thi công nút giao Rừng Sác, mở hướng kết nối mới từ miền Tây đến Cần Giờ qua cao tốc Bến Lức - Long Thành.",
+    "thumbnail_url": "https://i1-vnexpress.vnecdn.net/2026/12/23/4-1798020649.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=XxcZruSK9DsQXmlKP5X1Vw",
+    "link": "https://vnexpress.net/nut-giao-rung-sac-mo-duong-ket-noi-can-gio-voi-mien-tay-5159315.html",
+    "published_at": "Thu, 24 Dec 2026 06:00:00 +0700",
+    "createAt": "2026-12-23T23:00:00.000Z",
+    "thumbnail_blurhash": "LbGSW1T1X4t6.TS%ocn%t-R.niWA"
   }
 ]
