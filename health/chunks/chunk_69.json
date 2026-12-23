@@ -908,5 +908,31 @@
     "published_at": "Wed, 23 Dec 2026 14:12:59 +0700",
     "createAt": "2026-12-23T07:12:59.000Z",
     "thumbnail_blurhash": "LLCiak554,~XI9xatRRjIm%3xbEJ"
+  },
+  {
+    "id": "https://vnexpress.net/bac-si-chi-cach-bao-ve-mat-khi-thuong-su-dung-may-tinh-5159326.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Bác sĩ chỉ cách bảo vệ mắt khi thường sử dụng máy tính",
+    "description": "Điều chỉnh khoảng cách, ánh sáng, tư thế làm việc và cho mắt nghỉ ngơi hợp lý giúp giảm khó chịu, hạn chế mắc bệnh mắt khi dùng máy tính nhiều giờ.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/23/1797919881947a02725b0db60e5563-1118-4840-1798011959.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=h-avkFqEDWePW7ymSCn8sg",
+    "link": "https://vnexpress.net/bac-si-chi-cach-bao-ve-mat-khi-thuong-su-dung-may-tinh-5159326.html",
+    "published_at": "Wed, 23 Dec 2026 15:00:00 +0700",
+    "createAt": "2026-12-23T08:00:00.000Z",
+    "thumbnail_blurhash": "LCHek50M9G4nF~~p%14T9Ztmx]%0"
+  },
+  {
+    "id": "https://vnexpress.net/vi-sao-nguoi-thua-can-de-thoai-hoa-khop-5159312.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Vì sao người thừa cân dễ thoái hóa khớp?",
+    "description": "Trọng lượng cơ thể tăng khiến khớp gối chịu tải lớn hơn, trong khi mô mỡ thúc đẩy phản ứng viêm, ảnh hưởng đến sụn khớp và xương dưới sụn.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/23/bac-si-dang-kiem-tra-khop-goi-6936-6615-1798012908.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=KYdtmb_PsCI6v-ZTkEaqeA",
+    "link": "https://vnexpress.net/vi-sao-nguoi-thua-can-de-thoai-hoa-khop-5159312.html",
+    "published_at": "Wed, 23 Dec 2026 15:00:00 +0700",
+    "createAt": "2026-12-23T08:00:00.000Z",
+    "thumbnail_blurhash": "LLJkvENF0K-;~q%g-=R3%3%4%hx]"
   }
 ]
