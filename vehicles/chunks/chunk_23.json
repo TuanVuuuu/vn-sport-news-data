@@ -492,5 +492,31 @@
     "published_at": "Wed, 23 Dec 2026 18:30:00 +0700",
     "createAt": "2026-12-23T11:30:00.000Z",
     "thumbnail_blurhash": "LbHxc@-o~WM|?vSdShR%xGIBRPni"
+  },
+  {
+    "id": "https://vnexpress.net/dat-bike-mo-rong-chinh-sach-len-doi-tang-quyen-loi-chu-xe-weaver-5158687.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Dat Bike mở rộng chính sách lên đời, tăng quyền lợi chủ xe Weaver",
+    "description": "Dat Bike mở rộng danh mục xe áp dụng chương trình thu cũ đổi mới sang toàn bộ phiên bản Quantum S và Era, giữ mức hỗ trợ đến 20 triệu đồng.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/3-1798005076-2752-1798005157.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=HmC1_3_g_6vppd04DyBrsg",
+    "link": "https://vnexpress.net/dat-bike-mo-rong-chinh-sach-len-doi-tang-quyen-loi-chu-xe-weaver-5158687.html",
+    "published_at": "Wed, 23 Dec 2026 19:00:00 +0700",
+    "createAt": "2026-12-23T12:00:00.000Z",
+    "thumbnail_blurhash": "LKHUX*~W?H^jI8R*9arr56NHR.kY"
+  },
+  {
+    "id": "https://vnexpress.net/co-hoi-nhan-gan-200-xe-may-yamaha-dip-cuoi-nam-5159429.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Cơ hội nhận gần 200 xe máy Yamaha dịp cuối năm",
+    "description": "Người dùng mua xe Yamaha có cơ hội nhận ưu đãi và quà tặng riêng, tham gia quay thưởng trúng 198 xe máy PG-1 ABS và Gear phiên bản cao cấp, từ 1/12 đến 31/1/2027.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/1-1798020797-4322-1798020833.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=_FY4M68XQE3rpodWgoqJKg",
+    "link": "https://vnexpress.net/co-hoi-nhan-gan-200-xe-may-yamaha-dip-cuoi-nam-5159429.html",
+    "published_at": "Wed, 23 Dec 2026 20:00:00 +0700",
+    "createAt": "2026-12-23T13:00:00.000Z",
+    "thumbnail_blurhash": "LCCPehR$AC-88wo#9Z%MysNH-VJ8"
   }
 ]
