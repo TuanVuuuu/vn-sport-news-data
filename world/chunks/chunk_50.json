@@ -167,5 +167,31 @@
     "published_at": "Wed, 23 Dec 2026 20:00:00 +0700",
     "createAt": "2026-12-23T13:00:00.000Z",
     "thumbnail_blurhash": "LHByBPpI6k}@xDR*R+$%58xG-ASf"
+  },
+  {
+    "id": "https://vnexpress.net/phu-nu-iran-lan-dau-duoc-cap-bang-lai-xe-may-5159377.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Phụ nữ Iran lần đầu được cấp bằng lái xe máy",
+    "description": "Chính sách cấp bằng lái xe máy cho phụ nữ bắt đầu được triển khai tại Iran, kỳ vọng giúp nữ giới tăng quyền tự chủ trong cuộc sống.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/iran-1798020016-4788-1798020871.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=JqGB-_95b8WzzMxBp_05vQ",
+    "link": "https://vnexpress.net/phu-nu-iran-lan-dau-duoc-cap-bang-lai-xe-may-5159377.html",
+    "published_at": "Wed, 23 Dec 2026 21:00:00 +0700",
+    "createAt": "2026-12-23T14:00:00.000Z",
+    "thumbnail_blurhash": "L9CZqz?wyE_38wITIAxBI9oft6s."
+  },
+  {
+    "id": "https://vnexpress.net/cau-trong-yeu-o-kiev-te-liet-vi-ten-lua-dan-dao-nga-5159379.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Cầu trọng yếu ở Kiev tê liệt vì tên lửa đạn đạo Nga",
+    "description": "Cầu Pivnichnyi ở thủ đô Kiev của Ukraine trúng hai tên lửa đạn đạo của Nga, có thể là Iskander-M, khiến giao thông qua đây tê liệt.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/assetskyivindependent-17980346-1183-6638-1798034691.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=fvWdNs4OoXPy4EoGol0XEw",
+    "link": "https://vnexpress.net/cau-trong-yeu-o-kiev-te-liet-vi-ten-lua-dan-dao-nga-5159379.html",
+    "published_at": "Wed, 23 Dec 2026 21:04:51 +0700",
+    "createAt": "2026-12-23T14:04:51.000Z",
+    "thumbnail_blurhash": "LvI#$7%MWCt7~qxukCt7WAofofoe"
   }
 ]
