@@ -1025,5 +1025,31 @@
     "published_at": "Wed, 23 Dec 2026 18:00:00 +0700",
     "createAt": "2026-12-23T11:00:00.000Z",
     "thumbnail_blurhash": "LQIOkZ~Xnc?b%%-=?a-;^*jsM~n~"
+  },
+  {
+    "id": "https://vnexpress.net/robot-mo-2-trong-1-chua-phi-dai-tuyen-tien-liet-tui-thua-bang-quang-5159412.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Robot mổ '2 trong 1' chữa phì đại tuyến tiền liệt, túi thừa bàng quang",
+    "description": "Tuyến tiền liệt to gấp đôi bình thường kèm túi thừa bàng quang khiến ông Ngọc bị bí tiểu cấp, được bác sĩ phẫu thuật bằng robot.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/23/hinh-1798018423-3988-1798018466.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=3p5UDEJb0fC55HyzYpYjSg",
+    "link": "https://vnexpress.net/robot-mo-2-trong-1-chua-phi-dai-tuyen-tien-liet-tui-thua-bang-quang-5159412.html",
+    "published_at": "Wed, 23 Dec 2026 19:00:00 +0700",
+    "createAt": "2026-12-23T12:00:00.000Z",
+    "thumbnail_blurhash": "LeJJ0w?b$It7~ot7NMt7?CWFWsac"
+  },
+  {
+    "id": "https://vnexpress.net/be-hai-tuoi-suy-ho-hap-do-tay-chan-mieng-5159283.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Bé hai tuổi suy hô hấp do tay chân miệng",
+    "description": "Năm ngày sau buổi chơi ở nhà banh, bé Minh, 2 tuổi, bị tay chân miệng chuyển nặng, suy hô hấp, phải cấp cứu.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/23/tre-dieu-tri-tcm-tai-bv-nhi-do-3292-2819-1798001640.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=gwyueH8Gjf-YCqDkCDcqRA",
+    "link": "https://vnexpress.net/be-hai-tuoi-suy-ho-hap-do-tay-chan-mieng-5159283.html",
+    "published_at": "Wed, 23 Dec 2026 19:00:00 +0700",
+    "createAt": "2026-12-23T12:00:00.000Z",
+    "thumbnail_blurhash": "LEHx$$00i{^P9D%MS1tS~q?bt7R*"
   }
 ]
