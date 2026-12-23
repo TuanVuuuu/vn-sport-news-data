@@ -778,5 +778,31 @@
     "published_at": "Wed, 23 Dec 2026 14:47:16 +0700",
     "createAt": "2026-12-23T07:47:16.000Z",
     "thumbnail_blurhash": "LrKm;F?bR5%M~qx]SOx]xvofayof"
+  },
+  {
+    "id": "https://vnexpress.net/chung-khoan-khop-lenh-thap-nhat-mot-nam-ruoi-5159401.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Chứng khoán khớp lệnh thấp nhất một năm rưỡi",
+    "description": "Khớp lệnh trên sàn chứng khoán TP HCM hôm nay chưa tới 6.700 tỷ đồng, thấp nhất từ giữa tháng 4/2025, cho thấy nhà đầu tư đang thận trọng cao độ.",
+    "thumbnail_url": "https://i1-kinhdoanh.vnecdn.net/2026/12/23/wm1-wm1-cg2a9238-1798016765-3954-1798016776.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=s4FNzsHiErerQT95tO23pQ",
+    "link": "https://vnexpress.net/chung-khoan-khop-lenh-thap-nhat-mot-nam-ruoi-5159401.html",
+    "published_at": "Wed, 23 Dec 2026 16:43:19 +0700",
+    "createAt": "2026-12-23T09:43:19.000Z",
+    "thumbnail_blurhash": "LC9HkdF|R6?Ibp%gsANKyGain4oz"
+  },
+  {
+    "id": "https://vnexpress.net/de-nghi-dong-nhanh-ma-so-thue-cho-nguoi-khong-con-no-5159406.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Đề nghị đóng nhanh mã số thuế cho người không còn nợ",
+    "description": "Hội Tư vấn thuế đề xuất miễn phạt, lệ phí môn bài và đóng nhanh mã số thuế cho hộ kinh doanh, doanh nghiệp không còn nợ thuế, doanh thu.",
+    "thumbnail_url": "https://i1-kinhdoanh.vnecdn.net/2026/12/23/HUY-7120-3481-1798019010.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=F_6Oy-nRR-QO7gUtppSKqQ",
+    "link": "https://vnexpress.net/de-nghi-dong-nhanh-ma-so-thue-cho-nguoi-khong-con-no-5159406.html",
+    "published_at": "Wed, 23 Dec 2026 16:45:20 +0700",
+    "createAt": "2026-12-23T09:45:20.000Z",
+    "thumbnail_blurhash": "LHGl0J~p8^wI:Q9FNG$*:%.8%##:"
   }
 ]
