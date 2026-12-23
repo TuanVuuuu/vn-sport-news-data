@@ -869,5 +869,44 @@
     "published_at": "Wed, 23 Dec 2026 16:00:00 +0700",
     "createAt": "2026-12-23T09:00:00.000Z",
     "thumbnail_blurhash": "LNKesMEhad#SGwT1-VRP^$xvxVIU"
+  },
+  {
+    "id": "https://vnexpress.net/nguoi-dan-can-duoc-cung-cap-day-du-thong-tin-khi-phat-trien-dien-hat-nhan-5159352.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "'Người dân cần được cung cấp đầy đủ thông tin khi phát triển điện hạt nhân'",
+    "description": "Theo chuyên gia, để chương trình hạt nhân thành công, rất cần sự ủng hộ của công chúng, vì thế cần truyền thông đầy đủ về lợi ích, những rủi ro cần kiểm soát và cách thức đánh giá an toàn.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/d36b5b494a69c5379c782-17980256-6537-1704-1798026699.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=S4ZHJ1wzEw3-qeHjlz8jGQ",
+    "link": "https://vnexpress.net/nguoi-dan-can-duoc-cung-cap-day-du-thong-tin-khi-phat-trien-dien-hat-nhan-5159352.html",
+    "published_at": "Wed, 23 Dec 2026 18:51:58 +0700",
+    "createAt": "2026-12-23T11:51:58.000Z",
+    "thumbnail_blurhash": "LmE|D0TLa#t7.Tx[oeoe%gxWjZay"
+  },
+  {
+    "id": "https://vnexpress.net/jensen-huang-len-ke-hoach-cho-truong-hop-khan-cap-5159459.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Jensen Huang lên kế hoạch cho trường hợp khẩn cấp",
+    "description": "CEO Nvidia Jensen Huang cho biết, công ty lập kế hoạch kế nhiệm nhằm đề phòng trường hợp khẩn cấp, chẳng hạn ông bị xe buýt đâm.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/afp20261203baileynvidiace26120-6153-6531-1798026359.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=MQH1zOoCXtN7OHoOLnDEeQ",
+    "link": "https://vnexpress.net/jensen-huang-len-ke-hoach-cho-truong-hop-khan-cap-5159459.html",
+    "published_at": "Wed, 23 Dec 2026 19:00:00 +0700",
+    "createAt": "2026-12-23T12:00:00.000Z",
+    "thumbnail_blurhash": "L6AcYrkV00~V-QE14;s:1On$]#X8"
+  },
+  {
+    "id": "https://vnexpress.net/asus-mo-rong-kenh-ban-le-cai-tien-san-pham-5158831.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Asus mở rộng kênh bán lẻ, cải tiến sản phẩm",
+    "description": "Asus lần đầu mở Business Store - kênh phân phối máy tính doanh nghiệp, đồng thời phát triển sản phẩm tích hợp AI, tăng độ bền, bảo mật.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/dsc09754-1797994359-4437-1798018314.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Uc4cTikJ0Kwr1LyPy-2-ig",
+    "link": "https://vnexpress.net/asus-mo-rong-kenh-ban-le-cai-tien-san-pham-5158831.html",
+    "published_at": "Wed, 23 Dec 2026 19:00:00 +0700",
+    "createAt": "2026-12-23T12:00:00.000Z",
+    "thumbnail_blurhash": "LdC%:Zs;RPtS?^oKV@t7W9aejYjY"
   }
 ]
