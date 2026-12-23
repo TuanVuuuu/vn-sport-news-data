@@ -687,5 +687,44 @@
     "published_at": "Wed, 23 Dec 2026 08:09:06 +0700",
     "createAt": "2026-12-23T01:09:06.000Z",
     "thumbnail_blurhash": "LKH0*GX-K6X8}@Vsn6Ri%Lr=e:SK"
+  },
+  {
+    "id": "https://vnexpress.net/30-nam-tu-mo-rong-den-ho-tro-chuoi-cung-ung-cua-masan-5159129.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "30 năm từ mở rộng đến hỗ trợ chuỗi cung ứng của Masan",
+    "description": "Trong quá trình phát triển mạng lưới kết nối các đơn vị sản xuất, cung ứng và bán lẻ, Masan còn hỗ trợ nhóm này ứng dụng công nghệ, tăng năng lực quản trị, mở rộng thị trường.",
+    "thumbnail_url": "https://i1-kinhdoanh.vnecdn.net/2026/12/23/hang-hoa-viet-hien-dang-chiem-4340-9124-1797990452.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TAAG5Ku02twgfzRsMfY5zw",
+    "link": "https://vnexpress.net/30-nam-tu-mo-rong-den-ho-tro-chuoi-cung-ung-cua-masan-5159129.html",
+    "published_at": "Wed, 23 Dec 2026 09:00:00 +0700",
+    "createAt": "2026-12-23T02:00:00.000Z",
+    "thumbnail_blurhash": "LIIhdBPExTr@X28wn3yD9uNew}xu"
+  },
+  {
+    "id": "https://vnexpress.net/h-fele-vao-top-10-bang-xep-hang-doanh-nghiep-tao-gia-tri-5159108.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Häfele vào top 10 bảng xếp hạng doanh nghiệp tạo giá trị",
+    "description": "Häfele Việt Nam vào top 10 \"Doanh nghiệp tạo giá trị hàng đầu Việt Nam\" và \"Nơi làm việc tốt nhất\" ngành Vật liệu xây dựng – Nhóm nội thất, công bố ngày 17/12.",
+    "thumbnail_url": "https://i1-kinhdoanh.vnecdn.net/2026/12/23/pppws-1797988429-8643-1797988447.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=WkgspIr34f5yBeV-uYwSCA",
+    "link": "https://vnexpress.net/h-fele-vao-top-10-bang-xep-hang-doanh-nghiep-tao-gia-tri-5159108.html",
+    "published_at": "Wed, 23 Dec 2026 09:00:00 +0700",
+    "createAt": "2026-12-23T02:00:00.000Z",
+    "thumbnail_blurhash": "Lm99v-W@XmbKp3j^jpWER5kBi_jY"
+  },
+  {
+    "id": "https://vnexpress.net/lpbank-lay-y-kien-co-dong-ve-tang-von-dieu-le-5159097.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "LPBank lấy ý kiến cổ đông về tăng vốn điều lệ",
+    "description": "LPBank dự kiến lấy ý kiến cổ đông bằng văn bản trong quý I/2027 về phương án tăng vốn điều lệ, hướng đến củng cố năng lực tài chính và mở rộng hoạt động kinh doanh.",
+    "thumbnail_url": "https://i1-kinhdoanh.vnecdn.net/2026/12/23/anh-1797985738-1479-1797989819.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ycw9AO2XCVjzMEAnZq5JSQ",
+    "link": "https://vnexpress.net/lpbank-lay-y-kien-co-dong-ve-tang-von-dieu-le-5159097.html",
+    "published_at": "Wed, 23 Dec 2026 09:00:00 +0700",
+    "createAt": "2026-12-23T02:00:00.000Z",
+    "thumbnail_blurhash": "LYE_ze,C9[Kj?1$*OFK6JES%s,r^"
   }
 ]
