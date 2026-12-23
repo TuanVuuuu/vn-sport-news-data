@@ -518,5 +518,31 @@
     "published_at": "Wed, 23 Dec 2026 20:00:00 +0700",
     "createAt": "2026-12-23T13:00:00.000Z",
     "thumbnail_blurhash": "LCCPehR$AC-88wo#9Z%MysNH-VJ8"
+  },
+  {
+    "id": "https://vnexpress.net/mercedes-sprinter-sap-tro-lai-viet-nam-sau-14-nam-5159358.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Mercedes Sprinter sắp trở lại Việt Nam sau 14 năm",
+    "description": "Mẫu xe van cỡ lớn của Mercedes dự kiến bán ở Việt Nam từ tháng 4/2027, nhập Đức, máy dầu 2 lít với cấu hình 11 hoặc 16 chỗ.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/1740017532047-1798015522-1758-1798016109.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=lxo31Pk5C7t8WiaiPpIgTQ",
+    "link": "https://vnexpress.net/mercedes-sprinter-sap-tro-lai-viet-nam-sau-14-nam-5159358.html",
+    "published_at": "Thu, 24 Dec 2026 05:00:00 +0700",
+    "createAt": "2026-12-23T22:00:00.000Z",
+    "thumbnail_blurhash": "LNGu?-t7-;of0KM{IUaz~qofs:j@"
+  },
+  {
+    "id": "https://vnexpress.net/my-muon-cong-nghe-phanh-tu-dong-khan-cap-bot-nhay-5159269.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Mỹ muốn công nghệ phanh tự động khẩn cấp bớt nhạy",
+    "description": "NHTSA muốn nới tiêu chuẩn phanh tự động sau cảnh báo hệ thống quá nhạy, dễ phanh nhầm và gây va chạm phía sau.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/8cd775dd-ac22b-b8b7c97dc32be72-9332-1553-1798000799.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=l5rYqqbmiP1XUd-VRWk_tg",
+    "link": "https://vnexpress.net/my-muon-cong-nghe-phanh-tu-dong-khan-cap-bot-nhay-5159269.html",
+    "published_at": "Thu, 24 Dec 2026 05:27:00 +0700",
+    "createAt": "2026-12-23T22:27:00.000Z",
+    "thumbnail_blurhash": "LmIYe2M{s,xu.SWARjRj?wt6RkkD"
   }
 ]
