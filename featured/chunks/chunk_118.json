@@ -973,5 +973,44 @@
     "published_at": "Wed, 23 Dec 2026 05:00:00 +0700",
     "createAt": "2026-12-22T22:00:00.000Z",
     "thumbnail_blurhash": "LHB3$v-=D*aJ_N-;RjM{tSozxaR*"
+  },
+  {
+    "id": "https://vnexpress.net/bong-da-italy-va-nghich-ly-sau-tuoi-17-5158887.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Bóng đá Italy và nghịch lý sau tuổi 17",
+    "description": "Italy vừa vô địch World Cup U17, nhưng nền bóng đá hàng đầu thế giới này vẫn loay hoay tìm cách giúp những tài năng do chính mình đào tạo có chỗ đứng tại Serie A.",
+    "thumbnail_url": "https://vcdn1-thethao.vnecdn.net/2026/12/22/Screenshot20261222131743-17979-5669-2310-1797921694.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=yRAl4Eek3OnNfFhYodv42g",
+    "link": "https://vnexpress.net/bong-da-italy-va-nghich-ly-sau-tuoi-17-5158887.html",
+    "published_at": "Wed, 23 Dec 2026 00:00:00 +0700",
+    "createAt": "2026-12-22T17:00:00.000Z",
+    "thumbnail_blurhash": "LLGIfc~V-o$+4TxUxFV?OsofRjxt"
+  },
+  {
+    "id": "https://vnexpress.net/vi-sao-dong-tien-chua-bat-day-bat-dong-san-5157448.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Vì sao dòng tiền chưa 'bắt đáy' bất động sản?",
+    "description": "Cho rằng đây là thời điểm phù hợp để bắt đáy bất động sản, nhiều người vẫn trì hoãn giao dịch chờ lãi suất thấp, pháp lý rõ ràng và giá tốt hơn.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/1797668503808d3d169ef9e3d48d57-4351-3986-1797668674.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=HBWv5YK9ds55vPKVi1jKOg",
+    "link": "https://vnexpress.net/vi-sao-dong-tien-chua-bat-day-bat-dong-san-5157448.html",
+    "published_at": "Wed, 23 Dec 2026 00:00:00 +0700",
+    "createAt": "2026-12-22T17:00:00.000Z",
+    "thumbnail_blurhash": "LSHem_R4M_$#}+XUm,V{?a${i_oM"
+  },
+  {
+    "id": "https://vnexpress.net/nguoi-ha-noi-san-tuyet-don-giang-sinh-5159070.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Người Hà Nội 'săn' tuyết đón Giáng sinh",
+    "description": "Cận lễ Giáng sinh, nhiều người đổ về các quán cà phê có phun tuyết nhân tạo và trung tâm thương mại dựng tiểu cảnh mùa đông để chụp ảnh.",
+    "thumbnail_url": "https://vcdn1-giadinh.vnecdn.net/2026/12/22/wm1-img-1797953605-1797953741.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=v0pbB7-_zmKkjmeoVkgMlw",
+    "link": "https://vnexpress.net/nguoi-ha-noi-san-tuyet-don-giang-sinh-5159070.html",
+    "published_at": "Wed, 23 Dec 2026 06:00:00 +0700",
+    "createAt": "2026-12-22T23:00:00.000Z",
+    "thumbnail_blurhash": "LQJRmw.800Ns_Nt7MwMx-;t7WAoz"
   }
 ]
