@@ -1077,5 +1077,44 @@
     "published_at": "Wed, 23 Dec 2026 05:00:00 +0700",
     "createAt": "2026-12-22T22:00:00.000Z",
     "thumbnail_blurhash": "LHB3yn-=E1aJ_N-;RjM{tSozxaR*"
+  },
+  {
+    "id": "https://vnexpress.net/trieu-tien-canh-bao-dua-nhat-ban-vao-tam-ngam-5159088.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Triều Tiên cảnh báo đưa Nhật Bản vào tầm ngắm",
+    "description": "Triều Tiên chỉ trích chiến lược an ninh mới của Nhật Bản, cảnh báo động thái tăng cường quân sự \"liều lĩnh\" này có thể khiến Tokyo thành mục tiêu bị tấn công.",
+    "thumbnail_url": "https://i1-vnexpress.vnecdn.net/2026/12/23/ten-lua-trieu-tien-1797981554-9999-1797982084.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=59PUewfxjPoQFiuZyaUDhw",
+    "link": "https://vnexpress.net/trieu-tien-canh-bao-dua-nhat-ban-vao-tam-ngam-5159088.html",
+    "published_at": "Wed, 23 Dec 2026 07:36:12 +0700",
+    "createAt": "2026-12-23T00:36:12.000Z",
+    "thumbnail_blurhash": "LrKd-~$*IpbIcut7ofWXIVR*ofog"
+  },
+  {
+    "id": "https://vnexpress.net/thanh-pho-lon-thu-7-ukraine-nguy-co-bi-nga-cat-doi-5158969.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Thành phố lớn thứ 7 Ukraine nguy cơ bị Nga cắt đôi",
+    "description": "Thành phố Zaporizhzhia có thể phải hoạt động như hai khu vực riêng biệt, sau khi Nga tập kích loạt cầu nối hai bờ sông Dnieper, theo quan chức Ukraine.",
+    "thumbnail_url": "https://i1-vnexpress.vnecdn.net/2026/12/22/nh-1797932861-2997-1797933175.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=BErGrNG7KCKzmCnHpvveUg",
+    "link": "https://vnexpress.net/thanh-pho-lon-thu-7-ukraine-nguy-co-bi-nga-cat-doi-5158969.html",
+    "published_at": "Wed, 23 Dec 2026 07:45:17 +0700",
+    "createAt": "2026-12-23T00:45:17.000Z",
+    "thumbnail_blurhash": "L38Dwzno0LXmk;9tR6~CT0NGV?-U"
+  },
+  {
+    "id": "https://vnexpress.net/nga-tap-kich-kiev-bang-loat-ten-lua-dan-dao-5159092.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Nga tập kích Kiev bằng loạt tên lửa đạn đạo",
+    "description": "Giới chức Ukraine cho biết Nga tập kích Kiev bằng tên lửa đạn đạo, khiến một người thiệt mạng, đánh trúng các cơ sở hạ tầng và nhà ở.",
+    "thumbnail_url": "https://i1-vnexpress.vnecdn.net/2026/12/23/tap-kich-kiev-1797985277-9152-1797985712.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=hXqRxznFpEaB1XLoUlEHDA",
+    "link": "https://vnexpress.net/nga-tap-kich-kiev-bang-loat-ten-lua-dan-dao-5159092.html",
+    "published_at": "Wed, 23 Dec 2026 07:46:08 +0700",
+    "createAt": "2026-12-23T00:46:08.000Z",
+    "thumbnail_blurhash": "LNCq^~oy5SV[}qNdI;sm9vI;xZ$%"
   }
 ]
