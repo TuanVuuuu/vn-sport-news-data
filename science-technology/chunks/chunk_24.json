@@ -1051,5 +1051,31 @@
     "published_at": "Thu, 24 Dec 2026 15:00:00 +0700",
     "createAt": "2026-12-24T08:00:00.000Z",
     "thumbnail_blurhash": "LhHwfI%1jFWX~VbIM|of?Ha#NGof"
+  },
+  {
+    "id": "https://vnexpress.net/gs-vo-thanh-nhan-10-nam-mo-duong-cho-ky-thuat-cay-van-tim-5159831.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "GS Võ Thành Nhân - 10 năm 'mở đường' cho kỹ thuật cấy van tim",
+    "description": "9h sáng, GS.TS.BS Võ Thành Nhân bước vào phòng thông tim can thiệp, khoác áo chì nặng gần 10 kg, chuẩn bị thực hiện ca TAVI lần thứ 202     với chiếc van tim lần đầu có mặt ở Việt Nam.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/24/Hnh08Thumb-1798103698-2764-1798103835.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=LLOnkuP7BKqDnMusKfBomw",
+    "link": "https://vnexpress.net/gs-vo-thanh-nhan-10-nam-mo-duong-cho-ky-thuat-cay-van-tim-5159831.html",
+    "published_at": "Thu, 24 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-24T01:00:00.000Z",
+    "thumbnail_blurhash": "LVKoiyNE?Dtm~Noba%t6^gf,Itay"
+  },
+  {
+    "id": "https://vnexpress.net/vnpt-co-them-mang-di-dong-moi-ngoai-vinaphone-5159780.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "VNPT có thêm mạng di động mới ngoài VinaPhone",
+    "description": "VNPT công bố Dayup, thương hiệu di động thứ hai của tập đoàn sau VinaPhone, cho phép người dùng cộng dồn data chưa sử dụng.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/24/dayup-1798099751-4518-1798099788.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=QI_PjMoFImdejAkzjowPuQ",
+    "link": "https://vnexpress.net/vnpt-co-them-mang-di-dong-moi-ngoai-vinaphone-5159780.html",
+    "published_at": "Thu, 24 Dec 2026 15:56:06 +0700",
+    "createAt": "2026-12-24T08:56:06.000Z",
+    "thumbnail_blurhash": "LYMjmb*FrysG?uROogkUxfwjI.ot"
   }
 ]
