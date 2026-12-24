@@ -1,5 +1,5 @@
 {
-  "total_articles": 2829,
+  "total_articles": 2831,
   "files": [
     "chunk_1.json",
     "chunk_2.json",
@@ -38,7 +38,7 @@
     "copyright": "",
     "logo_url": "https://s.vnecdn.net/vnexpress/i/v20/logos/vne_logo_rss.png",
     "link": "https://vnexpress.net/rss/phap-luat.rss",
-    "last_updated": "Thu, 24 Dec 2026 07:31:42 +0700"
+    "last_updated": "Thu, 24 Dec 2026 10:01:44 +0700"
   },
-  "last_updated": "2026-12-24T03:01:44.529Z"
+  "last_updated": "2026-12-24T03:11:35.874Z"
 }
