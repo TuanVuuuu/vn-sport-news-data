@@ -219,5 +219,31 @@
     "published_at": "Thu, 24 Dec 2026 18:06:21 +0700",
     "createAt": "2026-12-24T11:06:21.000Z",
     "thumbnail_blurhash": "LHBNAg024p~oDQ%ekoMz57-B%1EL"
+  },
+  {
+    "id": "https://vnexpress.net/ba-tac-hai-tam-tri-khi-thieu-ngu-5159567.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Ba tác hại tâm trí khi thiếu ngủ",
+    "description": "Thiếu ngủ gây uể oải về thể chất và làm suy giảm khả năng điều tiết cảm xúc, rối loạn sự tập trung do mất cân bằng chất dẫn truyền thần kinh ở não.",
+    "thumbnail_url": "https://i1-suckhoe.vnecdn.net/2026/12/24/gemini-generated-image-jpeg-17-3264-4924-1798078528.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=dzmsTCe7E2nCQx35uWSwgg",
+    "link": "https://vnexpress.net/ba-tac-hai-tam-tri-khi-thieu-ngu-5159567.html",
+    "published_at": "Thu, 24 Dec 2026 19:00:00 +0700",
+    "createAt": "2026-12-24T12:00:00.000Z",
+    "thumbnail_blurhash": "L85Y+*$-HrTV.AtQMwnorGWRSwst"
+  },
+  {
+    "id": "https://vnexpress.net/co-nen-choc-vo-not-phong-tay-chan-mieng-de-mau-lanh-5159432.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Có nên chọc vỡ nốt phỏng tay chân miệng để mau lành?",
+    "description": "Con tôi 3 tuổi, mắc tay chân miệng nên mọc nhiều nốt phỏng, đau và ngứa. Tôi có nên chọc vỡ các nốt này cho nhanh khỏi không? (Đinh Thành, 29 tuổi, TP HCM)",
+    "thumbnail_url": "https://i1-suckhoe.vnecdn.net/2026/12/23/medium-vecteezy-hand-foot-and-2582-7467-1798020683.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=MwDVGpFNliaqRIKdku6xQw",
+    "link": "https://vnexpress.net/co-nen-choc-vo-not-phong-tay-chan-mieng-de-mau-lanh-5159432.html",
+    "published_at": "Thu, 24 Dec 2026 19:00:00 +0700",
+    "createAt": "2026-12-24T12:00:00.000Z",
+    "thumbnail_blurhash": "LxN]|go2_Nt7%2jZR*WBNHa}aeWB"
   }
 ]
