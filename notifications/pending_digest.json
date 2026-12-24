@@ -1,6 +1,19 @@
 {
   "featured": [
     {
+      "id": "https://vnexpress.net/vi-dien-tu-do-shark-binh-sang-lap-sap-ngung-hoat-dong-5159726.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Ví điện tử do Shark Bình sáng lập sắp ngừng hoạt động",
+      "description": "Ngân Lượng phát thông báo ngừng cung cấp dịch vụ trung gian thanh toán gồm ví điện tử, cổng thanh toán điện tử, thu hộ và chi hộ từ 9/2/2027.",
+      "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/24/sharkbinh-1798093469-5285-1798093555.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=SoqtW1q723y-MXqJ0iPueA",
+      "link": "https://vnexpress.net/vi-dien-tu-do-shark-binh-sang-lap-sap-ngung-hoat-dong-5159726.html",
+      "published_at": "Thu, 24 Dec 2026 13:53:05 +0700",
+      "createAt": "2026-12-24T06:53:05.000Z",
+      "thumbnail_blurhash": "LlMGao^Y%HxA~QocIrxWbEWER.oc"
+    },
+    {
       "id": "https://vnexpress.net/nu-hanh-khach-nhan-lai-tui-co-gan-5-ty-dong-de-quen-o-tan-son-nhat-5159753.html",
       "category_id": "featured",
       "category_name": "Tin nổi bật",
@@ -116,6 +129,32 @@
       "published_at": "Thu, 24 Dec 2026 20:51:53 +0700",
       "createAt": "2026-12-24T13:51:53.000Z",
       "thumbnail_blurhash": "LGEeAC~UX-}?tR%1%2ba0%RQ#,9]"
+    },
+    {
+      "id": "https://vnexpress.net/de-xuat-cam-dung-nhua-mot-lan-tai-quan-ca-phe-hang-an-tu-cuoi-nam-2030-5159898.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Đề xuất cấm dùng nhựa một lần tại quán cà phê, hàng ăn từ cuối năm 2030",
+      "description": "Ống hút, thìa, bát, đĩa nhựa… dùng một lần được đề xuất dừng sử dụng tại chỗ ở các cơ sở F&amp;B, từ 31/12/2030, thay vì hạn chế sản xuất và nhập khẩu.",
+      "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/24/ong-hut-1798115407-7514-1798115445.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=-gMHGlP6O0Lv4e7lnpbqcg",
+      "link": "https://vnexpress.net/de-xuat-cam-dung-nhua-mot-lan-tai-quan-ca-phe-hang-an-tu-cuoi-nam-2030-5159898.html",
+      "published_at": "Thu, 24 Dec 2026 21:51:14 +0700",
+      "createAt": "2026-12-24T14:51:14.000Z",
+      "thumbnail_blurhash": "LYIEtvIoD*W;~qInD%W;?caeVsWB"
+    },
+    {
+      "id": "https://vnexpress.net/91-nganh-nghe-duoc-mien-100-hoc-phi-5159842.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "91 ngành, nghề được miễn 100% học phí",
+      "description": "Sinh viên ở những ngành, nghề khó tuyển nhưng xã hội có nhu cầu như Y, Quốc phòng, Kỹ thuật, Nghệ thuật... thuộc hệ trung cấp, cao đẳng được miễn 100% học phí.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-wm1-233a9301-1798105166-2558-1798106416.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=nBN8xYo0aisK-5vVahQBwg",
+      "link": "https://vnexpress.net/91-nganh-nghe-duoc-mien-100-hoc-phi-5159842.html",
+      "published_at": "Thu, 24 Dec 2026 22:05:04 +0700",
+      "createAt": "2026-12-24T15:05:04.000Z",
+      "thumbnail_blurhash": "LkE{z+%gWEt7~pxsadof?aocadof"
     }
   ]
 }
