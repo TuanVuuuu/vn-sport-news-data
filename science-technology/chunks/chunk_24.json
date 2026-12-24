@@ -986,5 +986,44 @@
     "published_at": "Thu, 24 Dec 2026 08:28:31 +0700",
     "createAt": "2026-12-24T01:28:31.000Z",
     "thumbnail_blurhash": "LVQJ=t~Ba}x]~V%1NHoe=]I@M|xs"
+  },
+  {
+    "id": "https://vnexpress.net/dua-gap-ten-lua-lam-nen-ky-tich-cua-spacex-5159513.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "'Đũa' gắp tên lửa làm nên kỳ tích của SpaceX",
+    "description": "Nhờ tháp phóng với đôi cánh tay cơ khí, còn gọi là \"đũa\", SpaceX bắt thành công cả hai tầng tên lửa Starship, tiến gần mục tiêu tái sử dụng hoàn toàn.",
+    "thumbnail_url": "https://i1-vnexpress.vnecdn.net/2026/12/24/duagap-1798080650-6107-1798080661.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=MZUOHLnuAM8VRVel8ks8Sw&t=image",
+    "link": "https://vnexpress.net/dua-gap-ten-lua-lam-nen-ky-tich-cua-spacex-5159513.html",
+    "published_at": "Thu, 24 Dec 2026 09:48:17 +0700",
+    "createAt": "2026-12-24T02:48:17.000Z",
+    "thumbnail_blurhash": "LdA.r:.m%#tRXVo~o#ozMcRjRjbI"
+  },
+  {
+    "id": "https://vnexpress.net/apple-huong-dan-cach-bao-ve-iphone-duo-5159482.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Apple hướng dẫn cách bảo vệ iPhone Duo",
+    "description": "Apple đăng tài liệu hướng dẫn chi tiết cách bảo vệ iPhone Duo, như không bóc lớp phủ chống chói hay khuyến cáo chi phí sửa chữa có thể lên gần 1.500 USD.",
+    "thumbnail_url": "https://i1-vnexpress.vnecdn.net/2026/12/23/dscf0083-1798033805-5720-1798033833.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=JaF2btixT1o20cZvnVgJ6w",
+    "link": "https://vnexpress.net/apple-huong-dan-cach-bao-ve-iphone-duo-5159482.html",
+    "published_at": "Thu, 24 Dec 2026 10:12:39 +0700",
+    "createAt": "2026-12-24T03:12:39.000Z",
+    "thumbnail_blurhash": "LUM@o{Di?vNy.T.8-;Rk?wW=MwV@"
+  },
+  {
+    "id": "https://vnexpress.net/mo-hinh-openai-moi-dang-khuay-dong-nganh-game-the-nao-5159415.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Mô hình OpenAI mới đang khuấy động ngành game thế nào",
+    "description": "Mô hình GPT-6.3 Astra mới của OpenAI giúp một người có thể tạo ra trò chơi 3D trong vài giờ thay vì một đội ngũ phát triển làm trong vài tuần.",
+    "thumbnail_url": "https://i1-vnexpress.vnecdn.net/2026/12/23/thumb-1798018744.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=-kaWouneXz0WVr7joEqMEA",
+    "link": "https://vnexpress.net/mo-hinh-openai-moi-dang-khuay-dong-nganh-game-the-nao-5159415.html",
+    "published_at": "Thu, 24 Dec 2026 10:30:00 +0700",
+    "createAt": "2026-12-24T03:30:00.000Z",
+    "thumbnail_blurhash": "LNBDf:?aDhD%_N%MIAITXpSQROng"
   }
 ]
