@@ -388,5 +388,31 @@
     "published_at": "Thu, 24 Dec 2026 00:01:00 +0700",
     "createAt": "2026-12-23T17:01:00.000Z",
     "thumbnail_blurhash": "LZLWd_o}%G-.?wW?%1tRKkNIozX9"
+  },
+  {
+    "id": "https://vnexpress.net/nu-du-khach-nhat-bang-qua-ma-tran-xe-co-o-sai-gon-5159172.html",
+    "category_id": "relax",
+    "category_name": "Thư giãn",
+    "source": "VnExpress",
+    "title": "Nữ du khách Nhật băng qua 'ma trận' xe cộ ở Sài Gòn",
+    "description": "Giữa dòng xe máy, ô tô và xe buýt tấp nập, hai nữ du khách Nhật dắt tay nhau băng qua đường khiến dân mạng 'nín thở'.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/cab2a04c894a49fb9dbf4979edbe7b-5056-1446-1797994024.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=UFG7X3di-GZ3UygdXP42cA&t=image",
+    "link": "https://vnexpress.net/nu-du-khach-nhat-bang-qua-ma-tran-xe-co-o-sai-gon-5159172.html",
+    "published_at": "Thu, 24 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-24T01:00:00.000Z",
+    "thumbnail_blurhash": "LK8z[sx_R+xv.Axws=kD-?tSogWV"
+  },
+  {
+    "id": "https://vnexpress.net/ca-kiem-goi-la-kiem-ngu-vay-ca-heo-goi-la-gi-5158348.html",
+    "category_id": "relax",
+    "category_name": "Thư giãn",
+    "source": "VnExpress",
+    "title": "Cá kiếm gọi là kiếm ngư, vậy cá heo gọi là gì?",
+    "description": "Cá hèo là một loài cá gắn liền với biển cả và trí thông minh. Bạn có biết cách gọi bằng Hán Việt của nó?",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/gemini-generated-image-1797822-3428-9387-1797822717.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=3pXKd0A7Q9mZ19wGhG-yyg",
+    "link": "https://vnexpress.net/ca-kiem-goi-la-kiem-ngu-vay-ca-heo-goi-la-gi-5158348.html",
+    "published_at": "Thu, 24 Dec 2026 09:07:52 +0700",
+    "createAt": "2026-12-24T02:07:52.000Z",
+    "thumbnail_blurhash": "LL6TLLRkMxt8*0R*V?ofV?fkoIax"
   }
 ]

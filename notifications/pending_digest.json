@@ -1,3 +1,69 @@
 {
-  "featured": []
+  "featured": [
+    {
+      "id": "https://vnexpress.net/thong-nhap-khau-mini-hut-khach-dip-giang-sinh-5159478.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Thông nhập khẩu mini hút khách dịp Giáng sinh",
+      "description": "Thay vì chi tiền triệu mua cây nguyên gốc, nhiều người chọn thông Đan Mạch mini, ghép cành giá 350.000-900.000 đồng để trang trí bàn làm việc hoặc làm quà Giáng sinh.",
+      "thumbnail_url": "https://vcdn1-giadinh.vnecdn.net/2026/12/23/1798027210822-1798044006-4706-1798044063.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=L-DXDO2x5YEq80NETazQ2A",
+      "link": "https://vnexpress.net/thong-nhap-khau-mini-hut-khach-dip-giang-sinh-5159478.html",
+      "published_at": "Thu, 24 Dec 2026 06:28:00 +0700",
+      "createAt": "2026-12-23T23:28:00.000Z",
+      "thumbnail_blurhash": "LBF}$YDN^+v#|s?b9Z%M8__3E1OD"
+    },
+    {
+      "id": "https://vnexpress.net/rodri-va-bai-giang-chien-thuat-ngay-giua-tran-dau-cua-barca-5159508.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Rodri và bài giảng chiến thuật ngay giữa trận đấu của Barca",
+      "description": "Khẩu hình của Rodri trong trận Barca thắng Real Sociedad 3-0 ở vòng 17 La Liga cho thấy tiền vệ này chỉ đạo đồng đội như một HLV trên sân, mải mê đến mức không biết đội nhà sắp mất người.",
+      "thumbnail_url": "https://vcdn1-thethao.vnecdn.net/2026/12/24/AFP20261220DPPI40227262043v1Hi-4429-1561-1798046070.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=PwF7h9IKMh_FOLl3TEIzoQ",
+      "link": "https://vnexpress.net/rodri-va-bai-giang-chien-thuat-ngay-giua-tran-dau-cua-barca-5159508.html",
+      "published_at": "Thu, 24 Dec 2026 06:42:24 +0700",
+      "createAt": "2026-12-23T23:42:24.000Z",
+      "thumbnail_blurhash": "L2CP9Y^i00020J~V*@020F9c-vV="
+    },
+    {
+      "id": "https://vnexpress.net/vi-sao-biet-danh-cau-thu-bong-da-ngay-cang-that-truyen-5159512.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Vì sao biệt danh cầu thủ bóng đá ngày càng thất truyền?",
+      "description": "Bóng đá từng có những \"Đoàn tàu tốc hành\", \"Bức tường\" hay \"Đuôi ngựa Thần thánh\", nhưng nghệ thuật đặt biệt danh đang dần lụi tàn ngay cả ở Brazil, xứ sở của những cái tên đậm chất đường phố, nơi cầu thủ giờ muốn được gọi bằng tên thật.",
+      "thumbnail_url": "https://vcdn1-thethao.vnecdn.net/2026/12/24/aa33e7fdd8ed41cfbd814958df3139-1896-2765-1798069634.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=cvhh9LU-QtbK7tGB8nYqRw",
+      "link": "https://vnexpress.net/vi-sao-biet-danh-cau-thu-bong-da-ngay-cang-that-truyen-5159512.html",
+      "published_at": "Thu, 24 Dec 2026 06:47:28 +0700",
+      "createAt": "2026-12-23T23:47:28.000Z",
+      "thumbnail_blurhash": "LIDS%sxZTgIUx|-.jcx95FR.s*$|"
+    },
+    {
+      "id": "https://vnexpress.net/nguoi-viet-chi-tien-gap-doi-cho-ung-dung-ai-nam-2026-5159492.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Người Việt chi tiền gấp đôi cho ứng dụng AI năm 2026",
+      "description": "Người Việt chi khoảng 36,2 triệu USD cho các ứng dụng AI tạo sinh năm nay, gấp hai lần năm ngoái, trong đó gần một nửa dành cho ChatGPT.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/ai-vie-t-nam-1798043808-8922-1798044098.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Mtu-882VvNIG-UG9ZCXH2Q",
+      "link": "https://vnexpress.net/nguoi-viet-chi-tien-gap-doi-cho-ung-dung-ai-nam-2026-5159492.html",
+      "published_at": "Thu, 24 Dec 2026 08:28:31 +0700",
+      "createAt": "2026-12-24T01:28:31.000Z",
+      "thumbnail_blurhash": "LVQJ=t~Ba}x]~V%1NHoe=]I@M|xs"
+    },
+    {
+      "id": "https://vnexpress.net/nhieu-nguoi-vuong-thu-tuc-thue-duoc-go-hoan-xuat-canh-5159514.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Nhiều người vướng thủ tục thuế được gỡ hoãn xuất cảnh",
+      "description": "Nhiều người vướng nghĩa vụ thuế của doanh nghiệp ngừng hoạt động hoặc phản ánh bị mạo danh được hủy tạm hoãn xuất cảnh, dù hồ sơ chưa xử lý xong.",
+      "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/24/wm1-wm1-huyxuatcanh-1798078093-6162-1798078166.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qgUvDYTlKBUJL8skwrQKSA",
+      "link": "https://vnexpress.net/nhieu-nguoi-vuong-thu-tuc-thue-duoc-go-hoan-xuat-canh-5159514.html",
+      "published_at": "Thu, 24 Dec 2026 08:30:00 +0700",
+      "createAt": "2026-12-24T01:30:00.000Z",
+      "thumbnail_blurhash": "LFIFCz9J00x@Wzw8.9X14mW%?d-;"
+    }
+  ]
 }
