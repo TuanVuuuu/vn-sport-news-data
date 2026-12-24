@@ -960,5 +960,31 @@
     "published_at": "Thu, 24 Dec 2026 05:00:00 +0700",
     "createAt": "2026-12-23T22:00:00.000Z",
     "thumbnail_blurhash": "LCG[NLr?_2~B00tR8_DO%~M_-obw"
+  },
+  {
+    "id": "https://vnexpress.net/tay-ninh-xin-lap-khu-thu-nghiem-uav-quoc-gia-5159324.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Tây Ninh xin lập khu thử nghiệm UAV quốc gia",
+    "description": "Tây Ninh đề xuất Chính phủ chọn làm nơi lập khu thử nghiệm bay quốc gia về máy bay không người lái (UAV).",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/minh-hoa-1798009191-7308-1798009315.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ph3sXLNpfeJ1H3kXXLzefQ",
+    "link": "https://vnexpress.net/tay-ninh-xin-lap-khu-thu-nghiem-uav-quoc-gia-5159324.html",
+    "published_at": "Thu, 24 Dec 2026 07:00:00 +0700",
+    "createAt": "2026-12-24T00:00:00.000Z",
+    "thumbnail_blurhash": "LPONB_~Wxv~pIV%MIURjt7RkM_Io"
+  },
+  {
+    "id": "https://vnexpress.net/nguoi-viet-chi-tien-gap-doi-cho-ung-dung-ai-nam-2026-5159492.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Người Việt chi tiền gấp đôi cho ứng dụng AI năm 2026",
+    "description": "Người Việt chi khoảng 36,2 triệu USD cho các ứng dụng AI tạo sinh năm nay, gấp hai lần năm ngoái, trong đó gần một nửa dành cho ChatGPT.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/ai-vie-t-nam-1798043808-8922-1798044098.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Mtu-882VvNIG-UG9ZCXH2Q",
+    "link": "https://vnexpress.net/nguoi-viet-chi-tien-gap-doi-cho-ung-dung-ai-nam-2026-5159492.html",
+    "published_at": "Thu, 24 Dec 2026 08:28:31 +0700",
+    "createAt": "2026-12-24T01:28:31.000Z",
+    "thumbnail_blurhash": "LVQJ=t~Ba}x]~V%1NHoe=]I@M|xs"
   }
 ]
