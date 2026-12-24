@@ -258,5 +258,31 @@
     "published_at": "Thu, 24 Dec 2026 20:00:00 +0700",
     "createAt": "2026-12-24T13:00:00.000Z",
     "thumbnail_blurhash": "LBKv{k.lQS=zKhn5^+.87zVHX,xa"
+  },
+  {
+    "id": "https://vnexpress.net/ba-loi-ich-cua-tra-xanh-voi-suc-khoe-than-5159408.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Ba lợi ích của trà xanh với sức khỏe thận",
+    "description": "Trà xanh giàu chất chống oxy hóa, đồng thời bổ sung nước cho cơ thể, có thể hỗ trợ bảo vệ chức năng thận, hạn chế nguy cơ hình thành sỏi.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/23/tra-xanh-1798017349-8862-1798017476.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=gvviKBwGFp65e0oZ6jHztQ",
+    "link": "https://vnexpress.net/ba-loi-ich-cua-tra-xanh-voi-suc-khoe-than-5159408.html",
+    "published_at": "Fri, 25 Dec 2026 00:04:00 +0700",
+    "createAt": "2026-12-24T17:04:00.000Z",
+    "thumbnail_blurhash": "LdL4c%-;-=xv~WaeIVofbwRjsmV@"
+  },
+  {
+    "id": "https://vnexpress.net/meo-giup-de-ngu-lai-sau-thuc-day-di-tieu-5159385.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Mẹo giúp dễ ngủ lại sau thức dậy đi tiểu",
+    "description": "Một số cách như hạn chế ánh sáng, hít thở chậm và thư giãn cơ thể giúp giảm tỉnh táo, hỗ trợ dễ trở lại giấc ngủ sau gián đoạn giấc ngủ vì tiểu đêm.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/23/thuc-giac3-1798015592-3196-1798015611.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=_z5RgEAxBPhA3HUG__ltdg",
+    "link": "https://vnexpress.net/meo-giup-de-ngu-lai-sau-thuc-day-di-tieu-5159385.html",
+    "published_at": "Fri, 25 Dec 2026 01:00:00 +0700",
+    "createAt": "2026-12-24T18:00:00.000Z",
+    "thumbnail_blurhash": "L98Dt+}*$xJB%ixZoHWU9vESR*w["
   }
 ]
