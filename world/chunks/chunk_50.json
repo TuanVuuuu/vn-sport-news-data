@@ -219,5 +219,31 @@
     "published_at": "Thu, 24 Dec 2026 05:00:00 +0700",
     "createAt": "2026-12-23T22:00:00.000Z",
     "thumbnail_blurhash": "LLBy~:?dbfIW~Vs*M{M|-lMwRiRk"
+  },
+  {
+    "id": "https://vnexpress.net/cuoc-dau-noi-bo-khien-hai-co-quan-an-ninh-ukraine-chia-sung-vao-nhau-5158466.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Cuộc đấu nội bộ khiến hai cơ quan an ninh Ukraine chĩa súng vào nhau",
+    "description": "Chiến dịch truy quét tham nhũng đang đẩy các điều tra viên Ukraine vào thế đối đầu trực diện với Cơ quan An ninh, làm rạn nứt nội bộ Kiev.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/media-zenfs-1798035377-6361-1798035715.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=HguQc-iGbxf25eaKaQS7Uw",
+    "link": "https://vnexpress.net/cuoc-dau-noi-bo-khien-hai-co-quan-an-ninh-ukraine-chia-sung-vao-nhau-5158466.html",
+    "published_at": "Thu, 24 Dec 2026 06:00:00 +0700",
+    "createAt": "2026-12-23T23:00:00.000Z",
+    "thumbnail_blurhash": "LJBg0rx=oMxb~Uk6oys:?DW9s;s;"
+  },
+  {
+    "id": "https://vnexpress.net/nha-may-phat-no-tao-cau-lua-trong-dem-o-trung-quoc-5159510.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Nhà máy phát nổ tạo cầu lửa trong đêm ở Trung Quốc",
+    "description": "Một vụ nổ xảy ra tại nhà máy hóa chất ở miền bắc Trung Quốc khiến ít nhất hai người thiệt mạng và gây hỏa hoạn nghiêm trọng.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/24/958281621219063596153755111916-1246-5225-1798067995.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=QfsLtByRaK89nXBBKaPPrA",
+    "link": "https://vnexpress.net/nha-may-phat-no-tao-cau-lua-trong-dem-o-trung-quoc-5159510.html",
+    "published_at": "Thu, 24 Dec 2026 06:20:09 +0700",
+    "createAt": "2026-12-23T23:20:09.000Z",
+    "thumbnail_blurhash": "LYGjELO?Fext|FNGI;WBRksmxDWC"
   }
 ]
