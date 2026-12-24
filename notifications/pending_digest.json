@@ -1,3 +1,30 @@
 {
-  "featured": []
+  "featured": [
+    {
+      "id": "https://vnexpress.net/the-gioi-ruc-ro-sac-mau-don-giang-sinh-2026-5159597.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Thế giới rực rỡ sắc màu đón Giáng sinh 2026",
+      "description": "Đường phố tại nhiều quốc gia trên thế giới được trang trí rực rỡ sắc màu để chào đón Giáng sinh năm 2026.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/24/ap26356604793563-1798085811.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=xdEHVXyYvDM62UyfMhDHyg",
+      "link": "https://vnexpress.net/the-gioi-ruc-ro-sac-mau-don-giang-sinh-2026-5159597.html",
+      "published_at": "Thu, 24 Dec 2026 11:37:48 +0700",
+      "createAt": "2026-12-24T04:37:48.000Z",
+      "thumbnail_blurhash": "L8A^E~Rh,+%hDz-:%%Sc-=xu^+NH"
+    },
+    {
+      "id": "https://vnexpress.net/shark-thuy-bi-tuyen-an-chung-than-boi-thuong-5-870-ty-dong-5159381.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Shark Thủy bị tuyên án chung thân, bồi thường 5.870 tỷ đồng",
+      "description": "Ông Thủy bị xác định chủ mưu vụ lừa đảo cực lớn với hơn 10.000 bị hại, chiếm đoạt 8.400 tỷ đồng nhưng khắc phục không đáng kể, nên cần xử nghiêm.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-wm1-e33f82897d15fd4ba4042-1798-7324-5170-1798088674.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=KbINUZfF2vcum_Y_4KQBLg",
+      "link": "https://vnexpress.net/shark-thuy-bi-tuyen-an-chung-than-boi-thuong-5-870-ty-dong-5159381.html",
+      "published_at": "Thu, 24 Dec 2026 12:06:41 +0700",
+      "createAt": "2026-12-24T05:06:41.000Z",
+      "thumbnail_blurhash": "L#Kx0B%3x?t7~TbIxuoftSNIoft7"
+    }
+  ]
 }
