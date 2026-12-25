@@ -596,5 +596,57 @@
     "published_at": "Fri, 25 Dec 2026 13:00:00 +0700",
     "createAt": "2026-12-25T06:00:00.000Z",
     "thumbnail_blurhash": "LXI}t~NJS6WY_Ns:t8W=?bazWBjZ"
+  },
+  {
+    "id": "https://vnexpress.net/cac-phuong-phap-lam-mo-tan-nhang-5160153.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Các phương pháp làm mờ tàn nhang",
+    "description": "Tàn nhang có thể cải thiện bằng cách dùng kem bôi giảm sắc tố, laser, peel da hoặc công nghệ ánh sáng, tùy mức độ tổn thương và đặc điểm da.",
+    "thumbnail_url": "https://i1-suckhoe.vnecdn.net/2026/12/25/anh-1798178317-2537-1798178402.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=NlvFKxKe3L4CickBnC1m6A",
+    "link": "https://vnexpress.net/cac-phuong-phap-lam-mo-tan-nhang-5160153.html",
+    "published_at": "Fri, 25 Dec 2026 14:00:00 +0700",
+    "createAt": "2026-12-25T07:00:00.000Z",
+    "thumbnail_blurhash": "LVMax7?dIuxa?uRjR.xtInxtM{t7"
+  },
+  {
+    "id": "https://vnexpress.net/an-so-huyet-co-cai-thien-sinh-ly-nam-5160151.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Ăn sò huyết có cải thiện sinh lý nam?",
+    "description": "Tôi nghe nói ăn sò huyết thường xuyên tốt cho sinh lý. Điều này có cơ sở khoa học không hay chỉ là quan niệm truyền miệng? (Thanh Toàn, TP HCM)",
+    "thumbnail_url": "https://i1-suckhoe.vnecdn.net/2026/12/25/nen-bo-sung-so-huyet-vao-che-d-2213-2142-1798178094.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=eYITRKYxFnqOnSP0i0ClLA",
+    "link": "https://vnexpress.net/an-so-huyet-co-cai-thien-sinh-ly-nam-5160151.html",
+    "published_at": "Fri, 25 Dec 2026 14:00:00 +0700",
+    "createAt": "2026-12-25T07:00:00.000Z",
+    "thumbnail_blurhash": "LGM~kB_$yZyq=3$jK6cE=gvgIVcD"
+  },
+  {
+    "id": "https://vnexpress.net/thit-lon-ca-kho-o-tiem-banh-mi-nhiem-khuan-salmonella-khien-gan-200-nguoi-ngo-doc-5160152.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Thịt lợn, cá khô ở tiệm bánh mì nhiễm khuẩn Salmonella khiến gần 200 người ngộ độc",
+    "description": "Kết quả kiểm nghiệm cho thấy mẫu thịt lợn, cá khô tẩm ướp tại tiệm bánh mì ở xã Đức Minh dương tính với vi khuẩn Salmonella, gây ngộ độc cho gần 200 người ăn.",
+    "thumbnail_url": "https://i1-suckhoe.vnecdn.net/2026/12/25/benh-nhan-dieu-tri-tai-benh-vi-8395-6268-1798179644.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=2KVeWGCBI2ASrS7b3VbHgw",
+    "link": "https://vnexpress.net/thit-lon-ca-kho-o-tiem-banh-mi-nhiem-khuan-salmonella-khien-gan-200-nguoi-ngo-doc-5160152.html",
+    "published_at": "Fri, 25 Dec 2026 14:00:31 +0700",
+    "createAt": "2026-12-25T07:00:31.000Z",
+    "thumbnail_blurhash": "LmIOw=%1xvkD?wtSofadr=nibIj@"
+  },
+  {
+    "id": "https://vnexpress.net/dua-trai-tim-hien-vuot-nghin-km-dem-giang-sinh-ve-tp-hcm-cuu-be-trai-5160154.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Đưa trái tim hiến vượt nghìn km đêm Giáng sinh về TP HCM cứu bé trai",
+    "description": "Một người ở Phú Thọ chết não hiến tạng, trái tim được bác sĩ vận chuyển xuyên đêm Giáng sinh vượt hơn 1.500 km vào TP HCM ghép cho bé trai 13 tuổi.",
+    "thumbnail_url": "https://i1-suckhoe.vnecdn.net/2026/12/25/a-nh-viber-1798179919-6561-1798180307.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=VIX7BBbW8fm4pkPkIcLI8w",
+    "link": "https://vnexpress.net/dua-trai-tim-hien-vuot-nghin-km-dem-giang-sinh-ve-tp-hcm-cuu-be-trai-5160154.html",
+    "published_at": "Fri, 25 Dec 2026 14:35:20 +0700",
+    "createAt": "2026-12-25T07:35:20.000Z",
+    "thumbnail_blurhash": "LIE3bk%f9ZRO_NkWtRxuxExb-pog"
   }
 ]
