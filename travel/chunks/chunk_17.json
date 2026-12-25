@@ -674,5 +674,31 @@
     "published_at": "Fri, 25 Dec 2026 11:58:28 +0700",
     "createAt": "2026-12-25T04:58:28.000Z",
     "thumbnail_blurhash": "LBCj8%x]M..7_JMyi|.7MlxbD%bc"
+  },
+  {
+    "id": "https://vnexpress.net/tau-hoi-nuoc-thap-nien-1960-dua-khach-vuot-deo-hai-van-5159809.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "Tàu hơi nước thập niên 1960 đưa khách vượt đèo Hải Vân",
+    "description": "Đoàn tàu Revolution Express dùng đầu máy hơi nước phục chế dự kiến khai thác tuyến Đà Nẵng - Huế đầu năm 2027, sau các đợt chạy thử.",
+    "thumbnail_url": "https://i1-dulich.vnecdn.net/2026/12/25/anh-man-hinh-luc-1798173867-9620-1798174213.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=icojdPRw70wvSz7mRbZ8FA",
+    "link": "https://vnexpress.net/tau-hoi-nuoc-thap-nien-1960-dua-khach-vuot-deo-hai-van-5159809.html",
+    "published_at": "Fri, 25 Dec 2026 14:51:57 +0700",
+    "createAt": "2026-12-25T07:51:57.000Z",
+    "thumbnail_blurhash": "LGEeuk_1atxTBWNeE0xs~VxaD*M}"
+  },
+  {
+    "id": "https://vnexpress.net/ong-gia-noel-ao-xam-trong-mua-giang-sinh-am-dam-o-nhat-5160046.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "Ông già Noel áo xám trong mùa Giáng sinh ảm đạm ở Nhật",
+    "description": "Ông già Noel đổi áo đỏ sang xám, bánh kem không có trang trí, tiệc cuối năm ngắn lại khi người Nhật thắt chặt chi tiêu mùa lễ hội.",
+    "thumbnail_url": "https://i1-dulich.vnecdn.net/2026/12/25/1-1798168066-9159-1798168235.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=NdN04kUrkwYyHFjzVzdE7Q",
+    "link": "https://vnexpress.net/ong-gia-noel-ao-xam-trong-mua-giang-sinh-am-dam-o-nhat-5160046.html",
+    "published_at": "Fri, 25 Dec 2026 15:12:11 +0700",
+    "createAt": "2026-12-25T08:12:11.000Z",
+    "thumbnail_blurhash": "LWA^thneIUWYXYV:fSfmXDoHt7og"
   }
 ]
