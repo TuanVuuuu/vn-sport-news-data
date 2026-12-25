@@ -518,5 +518,31 @@
     "published_at": "Fri, 25 Dec 2026 12:47:24 +0700",
     "createAt": "2026-12-25T05:47:24.000Z",
     "thumbnail_blurhash": "LkNA0ZC8IVxG-;X9bJoz_NsTs:sl"
+  },
+  {
+    "id": "https://vnexpress.net/vi-sao-cum-de-lay-lan-trong-mua-lanh-5160103.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "Vì sao cúm dễ lây lan trong mùa lạnh?",
+    "description": "Nhiệt độ thấp, độ ẩm không khí giảm và thói quen sinh hoạt trong không gian kín tạo điều kiện để virus cúm lây lan.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/25/image001-1798173545-7592-1798173692.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=TakWEqRGHUmuGJ6sd5bb-w",
+    "link": "https://vnexpress.net/vi-sao-cum-de-lay-lan-trong-mua-lanh-5160103.html",
+    "published_at": "Fri, 25 Dec 2026 13:00:00 +0700",
+    "createAt": "2026-12-25T06:00:00.000Z",
+    "thumbnail_blurhash": "LQM%TVuiVyrrNDspVqMxW+-WITRj"
+  },
+  {
+    "id": "https://vnexpress.net/hon-300-000-mui-vaccine-tay-chan-mieng-duoc-tiem-trong-ba-thang-5160045.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "Hơn 300.000 mũi vaccine tay chân miệng được tiêm trong ba tháng",
+    "description": "Hệ thống Tiêm chủng VNVC triển khai hơn 300.000 mũi vaccine tay chân miệng trong 90 ngày, đồng thời dành 9 tỷ đồng hỗ trợ chi phí tiêm chủng cho trẻ em cả nước.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/25/5x3-1798168502-9191-1798169290.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=h8v9-ouWtWNvRFnfddzQdg",
+    "link": "https://vnexpress.net/hon-300-000-mui-vaccine-tay-chan-mieng-duoc-tiem-trong-ba-thang-5160045.html",
+    "published_at": "Fri, 25 Dec 2026 13:00:00 +0700",
+    "createAt": "2026-12-25T06:00:00.000Z",
+    "thumbnail_blurhash": "LXI}t~NJS6WY_Ns:t8W=?bazWBjZ"
   }
 ]
