@@ -180,5 +180,44 @@
     "published_at": "Fri, 25 Dec 2026 06:05:49 +0700",
     "createAt": "2026-12-24T23:05:49.000Z",
     "thumbnail_blurhash": "LXF=?ikB%MM{~qIot7WA_3IUogoJ"
+  },
+  {
+    "id": "https://vnexpress.net/nguoi-muon-suc-the-gioi-lam-cong-nghe-cao-viet-nam-5159917.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Người 'mượn sức' thế giới làm công nghệ cao Việt Nam",
+    "description": "Sau hơn 20 năm cầm súng, ông Phạm Chánh Trực bước vào mặt trận kinh tế bằng việc lặn lội sang Đài Loan, Pháp, Mỹ tìm cách kéo dòng vốn ngoại về vùng đất hoang hóa đầy bom mìn của TP HCM.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/24/NDMthumbPhamChanhTruc1200x800-8742-7747-1798123252.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Tl1873Bzz_2y-CKF2_9mMg",
+    "link": "https://vnexpress.net/nguoi-muon-suc-the-gioi-lam-cong-nghe-cao-viet-nam-5159917.html",
+    "published_at": "Fri, 25 Dec 2026 06:00:00 +0700",
+    "createAt": "2026-12-24T23:00:00.000Z",
+    "thumbnail_blurhash": "LGF#B#v100_4D4%Ntln3RPofxuRj"
+  },
+  {
+    "id": "https://vnexpress.net/nam-sinh-am-25-000-usd-tien-thuong-cua-microsoft-5159918.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Nam sinh 'ẵm' 25.000 USD tiền thưởng của Microsoft",
+    "description": "Không học chuyên ngành Công nghệ thông tin nhưng Quốc Việt phát hiện hai lỗ hổng bảo mật riêng biệt, được Microsoft trao thưởng tổng cộng 25.000 USD.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/quoc-viet-1798132660-8860-1798132894.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=EsGq7tCN-16PVEHSuMxn_g",
+    "link": "https://vnexpress.net/nam-sinh-am-25-000-usd-tien-thuong-cua-microsoft-5159918.html",
+    "published_at": "Fri, 25 Dec 2026 06:05:00 +0700",
+    "createAt": "2026-12-24T23:05:00.000Z",
+    "thumbnail_blurhash": "LtGlbc-=xujF?w%NbIWB%gkCoLae"
+  },
+  {
+    "id": "https://vnexpress.net/may-bay-my-cho-gan-200-nguoi-truot-khoi-duong-lan-5159951.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Máy bay Mỹ chở gần 200 người trượt khỏi đường lăn",
+    "description": "Máy bay Delta Air Lines trượt khỏi đường lăn sân bay bang Minnesota giữa trời tuyết rơi dày, khi chuẩn bị cất cánh trong dịp Giáng sinh.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/delta-minneapolis-runway-webp-3831-5701-1798159823.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=3VlQdgzeg0vapU1Qcywpdw",
+    "link": "https://vnexpress.net/may-bay-my-cho-gan-200-nguoi-truot-khoi-duong-lan-5159951.html",
+    "published_at": "Fri, 25 Dec 2026 07:28:03 +0700",
+    "createAt": "2026-12-25T00:28:03.000Z",
+    "thumbnail_blurhash": "LII~3|-;Rjs;?wj[ayjZ%hRjt7t7"
   }
 ]
