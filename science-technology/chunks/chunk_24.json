@@ -1220,5 +1220,31 @@
     "published_at": "Fri, 25 Dec 2026 13:46:26 +0700",
     "createAt": "2026-12-25T06:46:26.000Z",
     "thumbnail_blurhash": "L59jiz^j000fvJxaX;D$57IT~C_4"
+  },
+  {
+    "id": "https://vnexpress.net/noi-lo-sinh-vien-nganh-ban-dan-kho-tim-viec-5160161.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Nỗi lo sinh viên ngành bán dẫn khó tìm việc",
+    "description": "Số lượng tuyển dụng chưa nhiều, trong khi AI có thể làm thay một số công đoạn, khiến các chuyên gia lo sinh viên bán dẫn khó tìm việc.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-wm1-lq-03792-1798182855-5867-1798183156.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=zZuT79IWmIx5hS2e0AM6HA",
+    "link": "https://vnexpress.net/noi-lo-sinh-vien-nganh-ban-dan-kho-tim-viec-5160161.html",
+    "published_at": "Fri, 25 Dec 2026 14:30:38 +0700",
+    "createAt": "2026-12-25T07:30:38.000Z",
+    "thumbnail_blurhash": "LVFs73bxMzM|?wD+%Lf*?cM|xuM{"
+  },
+  {
+    "id": "https://vnexpress.net/chu-tich-samsung-viet-nam-ai-can-thich-ung-voi-con-nguoi-5160179.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Chủ tịch Samsung Việt Nam: 'AI cần thích ứng với con người'",
+    "description": "Khi AI ngày càng thông minh, các nhà sản xuất cần phát triển để công nghệ này chủ động giúp đỡ người dùng, thay vì bắt họ học cách thích ứng, theo Chủ tịch, kiêm CEO Hyung Bin Joo.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/jooo-1798184310-5840-1798184369.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=TI_Daz1tRmnE--VRtNT8gQ",
+    "link": "https://vnexpress.net/chu-tich-samsung-viet-nam-ai-can-thich-ung-voi-con-nguoi-5160179.html",
+    "published_at": "Fri, 25 Dec 2026 15:00:00 +0700",
+    "createAt": "2026-12-25T08:00:00.000Z",
+    "thumbnail_blurhash": "LQHoOR_4~V%L^*-:WFIr%KM{t7WE"
   }
 ]
