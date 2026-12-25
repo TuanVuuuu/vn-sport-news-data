@@ -1272,5 +1272,31 @@
     "published_at": "Fri, 25 Dec 2026 17:00:00 +0700",
     "createAt": "2026-12-25T10:00:00.000Z",
     "thumbnail_blurhash": "Le8tDSVsVfV{yzfEaSfCkdaljffU"
+  },
+  {
+    "id": "https://vnexpress.net/vneid-them-tien-ich-tim-lo-trinh-dat-ve-phuong-tien-giao-thong-5160282.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "VNeID thêm tiện ích tìm lộ trình, đặt vé phương tiện giao thông",
+    "description": "Nền tảng giao thông tập trung trên VNeID cho phép người dân tìm lộ trình liên hoàn, tra cứu và đặt vé nhiều loại phương tiện, hướng tới kết nối các chặng di chuyển trên một ứng dụng.",
+    "thumbnail_url": "https://i1-vnexpress.vnecdn.net/2026/12/25/wm1-wm1-lq-07932-2-1798195029-7842-1798195673.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=EYZgSKmeC0Gj0xM9aggkzw",
+    "link": "https://vnexpress.net/vneid-them-tien-ich-tim-lo-trinh-dat-ve-phuong-tien-giao-thong-5160282.html",
+    "published_at": "Fri, 25 Dec 2026 18:34:14 +0700",
+    "createAt": "2026-12-25T11:34:14.000Z",
+    "thumbnail_blurhash": "LEDmE;.A008^D[EB%fVpDka*.9xu"
+  },
+  {
+    "id": "https://vnexpress.net/openai-co-the-sap-mo-cua-hang-ban-thiet-bi-phan-cung-5160086.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "OpenAI có thể sắp mở cửa hàng bán thiết bị phần cứng",
+    "description": "OpenAI đăng hai tin tuyển dụng, tìm người phụ trách chiến lược bán lẻ và trưng bày sản phẩm, trong bối cảnh sắp tung ra phần cứng mới.",
+    "thumbnail_url": "https://i1-vnexpress.vnecdn.net/2026/12/25/20260629t000000z2040865915mt1n-4335-9736-1798171589.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=2lYQguD07fFuSBoIK74rag",
+    "link": "https://vnexpress.net/openai-co-the-sap-mo-cua-hang-ban-thiet-bi-phan-cung-5160086.html",
+    "published_at": "Fri, 25 Dec 2026 19:00:00 +0700",
+    "createAt": "2026-12-25T12:00:00.000Z",
+    "thumbnail_blurhash": "L271G@~V0f57aKD%Naxu009a^k%1"
   }
 ]

@@ -791,5 +791,31 @@
     "published_at": "Fri, 25 Dec 2026 18:00:00 +0700",
     "createAt": "2026-12-25T11:00:00.000Z",
     "thumbnail_blurhash": "LDJ7+r^Z0803^%^z~49x~TM|--kl"
+  },
+  {
+    "id": "https://vnexpress.net/bac-si-nhat-goi-y-5-thuc-pham-quen-thuoc-ngua-cum-5160022.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Bác sĩ Nhật gợi ý 5 thực phẩm quen thuộc ngừa cúm",
+    "description": "Chuyên gia Nhật Bản gợi ý 5 thực phẩm bình dân giúp làm ấm người, bảo vệ niêm mạc mũi họng, ngừa cúm hiệu quả.",
+    "thumbnail_url": "https://i1-suckhoe.vnecdn.net/2026/12/25/00-1798165571-7804-1798165914.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=3zjka--5QWwt2SdCtnpUbA",
+    "link": "https://vnexpress.net/bac-si-nhat-goi-y-5-thuc-pham-quen-thuoc-ngua-cum-5160022.html",
+    "published_at": "Fri, 25 Dec 2026 10:00:00 +0700",
+    "createAt": "2026-12-25T03:00:00.000Z",
+    "thumbnail_blurhash": "LNEU-_VY+|-o{*=Kn#sC$z$ir]Na"
+  },
+  {
+    "id": "https://vnexpress.net/dieu-gi-xay-ra-voi-duong-huyet-khi-an-khuya-5160104.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Điều gì xảy ra với đường huyết khi ăn khuya?",
+    "description": "Ăn muộn sau 20h-21h có thể khiến đường huyết dao động, năng lượng có xu hướng tích trữ thành mỡ làm tăng nguy cơ kháng insulin.",
+    "thumbnail_url": "https://i1-suckhoe.vnecdn.net/2026/12/25/353f8d53-e8f4fb57-a8671192d700-1352-5980-1798171951.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=iLbQJbZcfPBsfpYL5gGB6g",
+    "link": "https://vnexpress.net/dieu-gi-xay-ra-voi-duong-huyet-khi-an-khuya-5160104.html",
+    "published_at": "Fri, 25 Dec 2026 19:00:00 +0700",
+    "createAt": "2026-12-25T12:00:00.000Z",
+    "thumbnail_blurhash": "L8Kv.+Xf0X_20I?ZaK?t0E0XD%I_"
   }
 ]
