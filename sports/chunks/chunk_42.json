@@ -492,5 +492,31 @@
     "published_at": "Fri, 25 Dec 2026 10:29:09 +0700",
     "createAt": "2026-12-25T03:29:09.000Z",
     "thumbnail_blurhash": "L597U|-m0f0h0NkraIVr599w^i~9"
+  },
+  {
+    "id": "https://vnexpress.net/dang-ky-chay-marathon-chi-duoc-chay-18-km-5160077.html",
+    "category_id": "sports",
+    "category_name": "Thể thao",
+    "source": "VnExpress",
+    "title": "Đăng ký chạy marathon, chỉ được chạy 18 km",
+    "description": "Sự cố kép về thời tiết và xe dẫn đường khiến nhiều runner chỉ được chạy khoảng 18 km tại Pisa Marathon hôm 20/12.",
+    "thumbnail_url": "https://vcdn1-thethao.vnecdn.net/2026/12/25/pisa-1798168962-4416-1798170263.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=nETuWE4iViPeq1nxvqO31A",
+    "link": "https://vnexpress.net/dang-ky-chay-marathon-chi-duoc-chay-18-km-5160077.html",
+    "published_at": "Fri, 25 Dec 2026 10:45:47 +0700",
+    "createAt": "2026-12-25T03:45:47.000Z",
+    "thumbnail_blurhash": "LjHLl4IBRjt7_NM{Riof%gRPV@of"
+  },
+  {
+    "id": "https://vnexpress.net/nam-than-dien-kinh-quach-cong-linh-sap-ket-hon-5159991.html",
+    "category_id": "sports",
+    "category_name": "Thể thao",
+    "source": "VnExpress",
+    "title": "'Nam thần điền kinh' Quách Công Linh sắp kết hôn",
+    "description": "Sau hơn hai năm công khai hẹn hò, cựu tuyển thủ điền kinh Quách Công Lịch và hoa khôi bóng chuyền Phạm Thị Nguyệt Anh chuẩn bị tổ chức lễ cưới.",
+    "thumbnail_url": "https://vcdn1-thethao.vnecdn.net/2026/12/25/1-1798162534.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=SwXsrzukXpf-JQAkAN35MQ",
+    "link": "https://vnexpress.net/nam-than-dien-kinh-quach-cong-linh-sap-ket-hon-5159991.html",
+    "published_at": "Fri, 25 Dec 2026 10:47:11 +0700",
+    "createAt": "2026-12-25T03:47:11.000Z",
+    "thumbnail_blurhash": "LFGlYF%M004-00%MtSM|00D%_4%N"
   }
 ]
