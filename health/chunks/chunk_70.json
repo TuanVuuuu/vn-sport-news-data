@@ -765,5 +765,31 @@
     "published_at": "Fri, 25 Dec 2026 17:00:00 +0700",
     "createAt": "2026-12-25T10:00:00.000Z",
     "thumbnail_blurhash": "LDL:tn^b0BR:%wEOR7bv4|^c},ES"
+  },
+  {
+    "id": "https://vnexpress.net/dieu-gi-xay-ra-voi-huyet-ap-khi-cang-thang-5160033.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Điều gì xảy ra với huyết áp khi căng thẳng?",
+    "description": "Căng thẳng khiến cơ thể kích hoạt phản ứng tự vệ, giải phóng hormone căng thẳng, làm tim đập nhanh, mạch máu co lại, khiến huyết áp tăng tạm thời.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/25/do-huye-t-a-p-1798167004-7348-1798167033.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=qj2QErXK_Z0YTGRxvsH4zg",
+    "link": "https://vnexpress.net/dieu-gi-xay-ra-voi-huyet-ap-khi-cang-thang-5160033.html",
+    "published_at": "Fri, 25 Dec 2026 18:00:00 +0700",
+    "createAt": "2026-12-25T11:00:00.000Z",
+    "thumbnail_blurhash": "LWJ[MBrC?wEMM{tSWrM_Rje:V?ja"
+  },
+  {
+    "id": "https://vnexpress.net/bi-hoi-chung-ruot-kich-thich-co-the-an-qua-bo-5159967.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Bị hội chứng ruột kích thích có thể ăn quả bơ?",
+    "description": "Quả bơ giàu chất xơ và chất béo tốt nhưng chứa polyol, một nhóm carbohydrate có thể gây đầy hơi ở người mắc hội chứng ruột kích thích.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/25/386516844-1798160131-4337-1798160193.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=jXNNF4MX8xlQMPFX6X7yZQ",
+    "link": "https://vnexpress.net/bi-hoi-chung-ruot-kich-thich-co-the-an-qua-bo-5159967.html",
+    "published_at": "Fri, 25 Dec 2026 18:00:00 +0700",
+    "createAt": "2026-12-25T11:00:00.000Z",
+    "thumbnail_blurhash": "LDJ7+r^Z0803^%^z~49x~TM|--kl"
   }
 ]
