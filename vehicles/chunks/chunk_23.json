@@ -921,5 +921,44 @@
     "published_at": "Sat, 26 Dec 2026 05:00:00 +0700",
     "createAt": "2026-12-25T22:00:00.000Z",
     "thumbnail_blurhash": "L8FYcJ0f9a=Z.8Di%gMx00~W?v4U"
+  },
+  {
+    "id": "https://vnexpress.net/oto-roi-tu-tang-8-bai-do-xe-tu-dong-5160180.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Ôtô rơi từ tầng 8 bãi đỗ xe tự động",
+    "description": "Sự cố xảy ra tại bãi đỗ xe cao tầng ở thành phố Trường Sa hôm 23/12 gây ra sự hỗn loạn, may mắn không có thương vong.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/China2-1798185519-6655-1798185650.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=oaMQn4712mVTLDgjyq7y-w",
+    "link": "https://vnexpress.net/oto-roi-tu-tang-8-bai-do-xe-tu-dong-5160180.html",
+    "published_at": "Sat, 26 Dec 2026 06:00:00 +0700",
+    "createAt": "2026-12-25T23:00:00.000Z",
+    "thumbnail_blurhash": "LLF~Q]tmadM|~px^s.f,xtM|s:M|"
+  },
+  {
+    "id": "https://vnexpress.net/khach-viet-mua-suv-sieu-sang-bentley-torcal-can-cho-toi-2028-moi-nhan-xe-5160242.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Khách Việt mua SUV siêu sang Bentley Torcal cần chờ tới 2028 mới nhận xe",
+    "description": "Khách Việt có thể đặt hàng mẫu xe thuần điện đầu tiên của Bentley từ tháng 12/2026 nhưng sớm nhất đến 2028 mới nhận được hàng.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/iris9-1798194124-7398-1798194613.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=3r58st3NQSm5BC_ReT2biQ",
+    "link": "https://vnexpress.net/khach-viet-mua-suv-sieu-sang-bentley-torcal-can-cho-toi-2028-moi-nhan-xe-5160242.html",
+    "published_at": "Sat, 26 Dec 2026 06:30:00 +0700",
+    "createAt": "2026-12-25T23:30:00.000Z",
+    "thumbnail_blurhash": "LNFYZGWBtmS4E2Rkj]WB_Nt7aJjF"
+  },
+  {
+    "id": "https://vnexpress.net/phong-nhu-bay-nguoi-di-xe-may-dam-do-mot-xe-may-khac-5160172.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Phóng như bay, người đi xe máy đâm đổ một xe máy khác",
+    "description": "Lấn làn vượt qua ôtô, người đi xe máy phóng như bay qua ngã ba, đâm ngã một người đi xe máy khác, hôm 25/12 tại Ngô Quyền.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/40bcfe85238d431395370a8eb321ed-5734-6156-1798183128.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=RbkVFjDD7CPIqPEggkhT7Q&t=image",
+    "link": "https://vnexpress.net/phong-nhu-bay-nguoi-di-xe-may-dam-do-mot-xe-may-khac-5160172.html",
+    "published_at": "Sat, 26 Dec 2026 07:30:00 +0700",
+    "createAt": "2026-12-26T00:30:00.000Z",
+    "thumbnail_blurhash": "L9A^?*$wwH_N~lpFSw-;-:SuS_%M"
   }
 ]
