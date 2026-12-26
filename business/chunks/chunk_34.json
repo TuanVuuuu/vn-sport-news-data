@@ -115,5 +115,31 @@
     "published_at": "Sat, 26 Dec 2026 00:03:00 +0700",
     "createAt": "2026-12-25T17:03:00.000Z",
     "thumbnail_blurhash": "L56k0Ixu00E0~Bja0yS4s8bHENR*"
+  },
+  {
+    "id": "https://vnexpress.net/gia-ot-lao-doc-nong-dan-lo-thua-lo-nang-5160095.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Giá ớt lao dốc, nông dân lo thua lỗ nặng",
+    "description": "Ớt chín đầu vụ đông giảm còn 9.000-10.000 đồng mỗi kg, chỉ bằng khoảng một phần mười cùng kỳ năm ngoái, khiến nông dân nguy cơ thua lỗ.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/25/12-1798171098-7631-1798171459.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=o-xbflTCg-DLZ4UxsOdtKw",
+    "link": "https://vnexpress.net/gia-ot-lao-doc-nong-dan-lo-thua-lo-nang-5160095.html",
+    "published_at": "Sat, 26 Dec 2026 07:23:37 +0700",
+    "createAt": "2026-12-26T00:23:37.000Z",
+    "thumbnail_blurhash": "LJEokwrHSwOp}sS|OqWUD.XPbbn6"
+  },
+  {
+    "id": "https://vnexpress.net/khach-gui-tiet-kiem-agribank-co-co-hoi-trung-thuong-mot-ty-dong-5160332.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Khách gửi tiết kiệm Agribank có cơ hội trúng thưởng một tỷ đồng",
+    "description": "Agribank triển khai chương trình tiết kiệm dự thưởng với hơn 3.300 giải thưởng, tổng giá trị gần 9 tỷ đồng dành cho khách hàng cá nhân, trong đó giải thưởng lớn nhất là một tỷ đồng.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/25/anh-1798205106-1484-1798205345.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=6HHCIc1rqCmFLBLH7y6Drg",
+    "link": "https://vnexpress.net/khach-gui-tiet-kiem-agribank-co-co-hoi-trung-thuong-mot-ty-dong-5160332.html",
+    "published_at": "Sat, 26 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-26T01:00:00.000Z",
+    "thumbnail_blurhash": "LUKKHCZh4:In?^I:tSXM-=V@M_o}"
   }
 ]
