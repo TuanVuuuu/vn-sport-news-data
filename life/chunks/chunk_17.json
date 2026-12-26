@@ -557,5 +557,31 @@
     "published_at": "Sat, 26 Dec 2026 19:00:00 +0700",
     "createAt": "2026-12-26T12:00:00.000Z",
     "thumbnail_blurhash": "LOE{ISInV@tS~Wf#bbsq%fx[ozV@"
+  },
+  {
+    "id": "https://vnexpress.net/khoac-ao-moi-cho-diem-truong-vung-cao-lai-chau-5160598.html",
+    "category_id": "life",
+    "category_name": "Đời sống",
+    "source": "VnExpress",
+    "title": "Khoác áo mới cho điểm trường vùng cao Lai Châu",
+    "description": "Ngày 26/12, gần 90 học sinh người Mông điểm trường Tô Y Phìn, phường Đoàn Kết nhận những phòng học mới khang trang, nhà vệ sinh được cải tạo.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/a-nh-ma-n-hi-nh-lu-c-179830196-2977-1250-1798302080.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=bKWVTErbO69iiXRrzHqaIA",
+    "link": "https://vnexpress.net/khoac-ao-moi-cho-diem-truong-vung-cao-lai-chau-5160598.html",
+    "published_at": "Sat, 26 Dec 2026 23:53:28 +0700",
+    "createAt": "2026-12-26T16:53:28.000Z",
+    "thumbnail_blurhash": "LVIz;:I.4,-pT}VsI9bcpvaeV@R,"
+  },
+  {
+    "id": "https://vnexpress.net/tho-xay-mac-nhieu-ao-quay-bat-ngu-qua-dem-ret-5160587.html",
+    "category_id": "life",
+    "category_name": "Đời sống",
+    "source": "VnExpress",
+    "title": "Thợ xây mặc nhiều áo, quây bạt ngủ qua đêm rét",
+    "description": "Thiếu đệm và chăn dày, những người thợ xây ngoại tỉnh ở Hà Nội mặc nhiều lớp áo, quây bạt quanh giường để ngủ qua đợt rét đậm cuối tháng 12.",
+    "thumbnail_url": "https://vcdn1-giadinh.vnecdn.net/2026/12/26/1798292552330ef38eecf6a382757c-9903-5479-1798296975.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=xeRzCC5sPvsA0gOmq8T8ww",
+    "link": "https://vnexpress.net/tho-xay-mac-nhieu-ao-quay-bat-ngu-qua-dem-ret-5160587.html",
+    "published_at": "Sun, 27 Dec 2026 00:00:29 +0700",
+    "createAt": "2026-12-26T17:00:29.000Z",
+    "thumbnail_blurhash": "LLF$FZ%3NY01_4%MsoM_-:ogNaso"
   }
 ]
