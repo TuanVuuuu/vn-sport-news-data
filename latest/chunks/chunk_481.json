@@ -323,5 +323,31 @@
     "published_at": "Sat, 26 Dec 2026 15:00:00 +0700",
     "createAt": "2026-12-26T08:00:00.000Z",
     "thumbnail_blurhash": "LmJZuE~9NGWBIpxGxtRjWVWCxZt6"
+  },
+  {
+    "id": "https://vnexpress.net/oto-5-cho-bi-tau-hoa-tong-khi-di-vao-duong-cam-5160518.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "Ôtô 5 chỗ bị tàu hỏa tông khi đi vào đường cấm",
+    "description": "Ôtô 5 chỗ đi vào đường cấm ở khu gian Cầu Giát - Yên Lý, bị tàu hàng tông văng vài mét, một người bị thương nhẹ, tài xế thoát nạn.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/hien-truong-tai-nan-duong-sat-7247-1617-1798269531.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=2THwR-iBRH3QOctpZ5UfgA",
+    "link": "https://vnexpress.net/oto-5-cho-bi-tau-hoa-tong-khi-di-vao-duong-cam-5160518.html",
+    "published_at": "Sat, 26 Dec 2026 14:41:59 +0700",
+    "createAt": "2026-12-26T07:41:59.000Z",
+    "thumbnail_blurhash": "L+J8U}j[Rjay~Xayofof%Mofa|j["
+  },
+  {
+    "id": "https://vnexpress.net/bau-troi-kiev-sang-ruc-trong-don-tap-kich-cua-nga-5160517.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "Bầu trời Kiev sáng rực trong đòn tập kích của Nga",
+    "description": "Các đợt tập kích của Nga rạng sáng 26/12 diễn ra sau đợt ngừng bắn kéo dài 48 giờ nhân dịp Giáng sinh vừa kết thúc, ít nhất 11 người bị thương, nhiều khu vực mất điện, nước.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/OSINTtechnical2136614053548081-8136-2676-1798268881.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=m1PgDAWoJvtHU3LhzJXAYw&t=image",
+    "link": "https://vnexpress.net/bau-troi-kiev-sang-ruc-trong-don-tap-kich-cua-nga-5160517.html",
+    "published_at": "Sat, 26 Dec 2026 15:08:33 +0700",
+    "createAt": "2026-12-26T08:08:33.000Z",
+    "thumbnail_blurhash": "LC2QH7Z}VrVXu6Z~V@aIbwjEf7e-"
   }
 ]

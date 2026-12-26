@@ -1038,5 +1038,31 @@
     "published_at": "Sat, 26 Dec 2026 11:43:20 +0700",
     "createAt": "2026-12-26T04:43:20.000Z",
     "thumbnail_blurhash": "LcEM5kt7WXoe_Nt7juoK?vofazWB"
+  },
+  {
+    "id": "https://vnexpress.net/con-gai-ong-kim-jong-un-truot-tuyet-tai-khu-nghi-duong-moi-5160493.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Con gái ông Kim Jong-un trượt tuyết tại khu nghỉ dưỡng mới",
+    "description": "Kim Ju-ae, con gái lãnh đạo Triều Tiên Kim Jong-un, thể hiện kỹ năng trượt tuyết khi dự lễ khánh thành một khu nghỉ dưỡng mới gần Trung Quốc.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/anh2-1798266107-4927-1798266328.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=FvGX1ekeHstIfUlLYQNdMQ",
+    "link": "https://vnexpress.net/con-gai-ong-kim-jong-un-truot-tuyet-tai-khu-nghi-duong-moi-5160493.html",
+    "published_at": "Sat, 26 Dec 2026 14:18:09 +0700",
+    "createAt": "2026-12-26T07:18:09.000Z",
+    "thumbnail_blurhash": "L7LXiG4T%N_44n00D$WB004T4Tax"
+  },
+  {
+    "id": "https://vnexpress.net/dam-cuoi-gay-chu-y-voi-cua-hoi-mon-4-5-trieu-usd-5160501.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Đám cưới gây chú ý với của hồi môn 4,5 triệu USD",
+    "description": "Một đám cưới ở Nội Mông đang thu hút nhiều bình luận trên mạng xã hội với màn trao của hồi môn lên tới 4,5 triệu USD cho cô dâu.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/anh1-1798268290-3804-1798268494.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=o7hZvFhVcf41F6lCwQMgkg",
+    "link": "https://vnexpress.net/dam-cuoi-gay-chu-y-voi-cua-hoi-mon-4-5-trieu-usd-5160501.html",
+    "published_at": "Sat, 26 Dec 2026 14:54:03 +0700",
+    "createAt": "2026-12-26T07:54:03.000Z",
+    "thumbnail_blurhash": "LMG[H2tk9FRP4TRjtloM.ls9S~x]"
   }
 ]
