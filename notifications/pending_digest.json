@@ -1,3 +1,82 @@
 {
-  "featured": []
+  "featured": [
+    {
+      "id": "https://vnexpress.net/ha-noi-xuong-9-do-tp-hcm-22-5-do-c-5160634.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Hà Nội xuống 9 độ, TP HCM 22,5 độ C",
+      "description": "Sáng 27/12, nhiệt độ thấp nhất Hà Nội xuống 9,2 độ, TP HCM 22,5 độ C, trong khi 5 trạm khí tượng ở miền Bắc ghi nhận dưới 5 độ C.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/27/dsc04779-1798336445-6643-1798336452.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=kVwQsjQgmAPLyxeQLICGKw",
+      "link": "https://vnexpress.net/ha-noi-xuong-9-do-tp-hcm-22-5-do-c-5160634.html",
+      "published_at": "Sun, 27 Dec 2026 09:48:32 +0700",
+      "createAt": "2026-12-27T02:48:32.000Z",
+      "thumbnail_blurhash": "LWLD[dMd*J%#Or%MMyWEADRjv$Vs"
+    },
+    {
+      "id": "https://vnexpress.net/runner-khoac-chan-bac-giu-am-sau-cuoc-dua-duoi-10-do-c-5160650.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Runner khoác chăn bạc giữ ấm sau cuộc đua dưới 10 độ C",
+      "description": "Khoác chăn bạc, quây quanh đống lửa sưởi ấm… là cách hàng nghìn runner chống rét sau khi chinh phục đường chạy 42 km tại VnExpress Marathon 2026.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/27/sequence0200000000still001-179-7042-6515-1798341277.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ZpEDxEWqNpcsZnD07QTl5g",
+      "link": "https://vnexpress.net/runner-khoac-chan-bac-giu-am-sau-cuoc-dua-duoi-10-do-c-5160650.html",
+      "published_at": "Sun, 27 Dec 2026 10:16:41 +0700",
+      "createAt": "2026-12-27T03:16:41.000Z",
+      "thumbnail_blurhash": "LRJ*xK?HIopK_NR5x]tl.9R5t7t7"
+    },
+    {
+      "id": "https://vnexpress.net/ai-phat-hien-chi-tiet-bi-bo-qua-58-nam-trong-anh-apollo-8-5160608.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "AI phát hiện chi tiết bị bỏ qua 58 năm trong ảnh Apollo 8",
+      "description": "Nhờ trí tuệ nhân tạo, một nhà nghiên cứu phát hiện tàu vũ trụ Apollo 8 có thể đã tình cờ chụp được ánh sáng từ một vụ thử hạt nhân của Trung Quốc năm 1968.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/27/apollo-1798309106-5432-1798309224.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=NZkxhAydJLOaGQ4JZLOdXw",
+      "link": "https://vnexpress.net/ai-phat-hien-chi-tiet-bi-bo-qua-58-nam-trong-anh-apollo-8-5160608.html",
+      "published_at": "Sun, 27 Dec 2026 11:00:00 +0700",
+      "createAt": "2026-12-27T04:00:00.000Z",
+      "thumbnail_blurhash": "L45$PUkD00oytRj[V@ae4Tj[?^V@"
+    },
+    {
+      "id": "https://vnexpress.net/gap-su-co-ma-doc-benh-vien-o-tp-hcm-gian-doan-kham-benh-5160658.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Gặp sự cố mã độc, bệnh viện ở TP HCM gián đoạn khám bệnh",
+      "description": "Sự cố mã độc khiến hệ thống phần mềm Bệnh viện Nguyễn Tri Phương, TP HCM, bị chậm, ảnh hưởng một số khâu khám chữa bệnh phải chuyển sang quy trình thủ công.",
+      "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/27/233a4339-1798343447-3121-1798343490.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ARJsr6IzLAO0MqmfbN_niA",
+      "link": "https://vnexpress.net/gap-su-co-ma-doc-benh-vien-o-tp-hcm-gian-doan-kham-benh-5160658.html",
+      "published_at": "Sun, 27 Dec 2026 11:00:41 +0700",
+      "createAt": "2026-12-27T04:00:41.000Z",
+      "thumbnail_blurhash": "LaFFvz~XIUD$-;xve.S0R%axoLfl"
+    },
+    {
+      "id": "https://vnexpress.net/tennis-va-nhung-trat-tu-dao-chieu-trong-nam-2026-5159960.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Tennis và những trật tự đảo chiều trong năm 2026",
+      "description": "Alexander Zverev lần đầu lên số một, Carlos Alcaraz chinh phục lịch sử ở tuổi 22, còn Jannik Sinner trải qua hai thái cực của vinh quang và chấn thương, trong một năm quần vợt chứng kiến những cuộc đổi ngôi.",
+      "thumbnail_url": "https://vcdn1-thethao.vnecdn.net/2026/12/25/Thumb-5x3-1798159370.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=u1sNgw4xwQQXy1Ofz9PmTA",
+      "link": "https://vnexpress.net/tennis-va-nhung-trat-tu-dao-chieu-trong-nam-2026-5159960.html",
+      "published_at": "Sun, 27 Dec 2026 11:03:14 +0700",
+      "createAt": "2026-12-27T04:03:14.000Z",
+      "thumbnail_blurhash": "LLJ*I]M_4s%i.TsYT0O+bxxbbcbX"
+    },
+    {
+      "id": "https://vnexpress.net/hoa-minzy-dien-ao-dai-cung-dan-mau-giua-troi-dong-5160669.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Hòa Minzy diễn áo dài cùng dàn mẫu giữa trời đông",
+      "description": "Ca sĩ Hòa Minzy lần đầu trình diễn ca khúc \"Áo dài Việt Nam\", kết hợp catwalk cùng 20 người mẫu tại sân vận động Mỹ Đình giữa thời tiết 13 độ C.",
+      "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/27/bo-suu-tap-Muon-mau-cua-nha-thiet-ke-Tran-Phuong-Hoa-21-1798343812.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ffdJE47ID35S4x1D0MaAvg",
+      "link": "https://vnexpress.net/hoa-minzy-dien-ao-dai-cung-dan-mau-giua-troi-dong-5160669.html",
+      "published_at": "Sun, 27 Dec 2026 11:44:18 +0700",
+      "createAt": "2026-12-27T04:44:18.000Z",
+      "thumbnail_blurhash": "LpG%$[X8ImS$%jSgaLxXxvS2jdxV"
+    }
+  ]
 }
