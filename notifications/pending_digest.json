@@ -1,3 +1,56 @@
 {
-  "featured": []
+  "featured": [
+    {
+      "id": "https://vnexpress.net/cac-nuoc-chuan-bi-cho-kich-ban-72-gio-mat-ket-noi-5159609.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Các nước chuẩn bị cho kịch bản '72 giờ mất kết nối'",
+      "description": "Tiền mặt, radio chạy pin, nước uống và thực phẩm đủ dùng ba ngày trở thành khuyến cáo quen thuộc ở nhiều nước, nhằm phòng tránh nguy cơ tấn công mạng và thiên tai làm tê liệt dịch vụ.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/24/dsc00486-jpg-1798110559-2969-1798110730.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=YWbmwvtfsFrRDspcyjiQpg",
+      "link": "https://vnexpress.net/cac-nuoc-chuan-bi-cho-kich-ban-72-gio-mat-ket-noi-5159609.html",
+      "published_at": "Sun, 27 Dec 2026 05:00:00 +0700",
+      "createAt": "2026-12-26T22:00:00.000Z",
+      "thumbnail_blurhash": "LCKb]y^k5R~C0PsAjEIo5TRkNFEL"
+    },
+    {
+      "id": "https://vnexpress.net/quy-nha-o-cho-nguoi-chua-du-tien-mua-hoat-dong-the-nao-5160342.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Quỹ nhà ở cho người chưa đủ tiền mua hoạt động thế nào?",
+      "description": "Từ tháng 7/2027, người dân chưa đủ tiền mua nhà có thể thuê dài hạn từ quỹ nhà ở do địa phương lập, hoạt động không vì lợi nhuận với mức giá dựa trên thu nhập và chi phí cơ bản.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/GraphicThumbngang-1798206356-4184-1798207115.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=SusXOCWbpIfQrzzvNMbl1Q",
+      "link": "https://vnexpress.net/quy-nha-o-cho-nguoi-chua-du-tien-mua-hoat-dong-the-nao-5160342.html",
+      "published_at": "Sun, 27 Dec 2026 06:00:00 +0700",
+      "createAt": "2026-12-26T23:00:00.000Z",
+      "thumbnail_blurhash": "LlH{WUtRB;kq~1oIouoct9j]wcjZ"
+    },
+    {
+      "id": "https://vnexpress.net/nha-trong-ngo-giam-gia-ty-dong-van-e-5160548.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Nhà trong ngõ giảm giá tỷ đồng vẫn ế",
+      "description": "Cuối năm, nhiều chủ nhà trong ngõ chấp nhận giảm giá từ vài trăm triệu đến hơn một tỷ đồng để tìm người mua, song vẫn khó bán.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/wm1-wm1-img-1798276786-1920-1798277274.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=2lfTGu4n_DfVuQCrv-IL5A",
+      "link": "https://vnexpress.net/nha-trong-ngo-giam-gia-ty-dong-van-e-5160548.html",
+      "published_at": "Sun, 27 Dec 2026 07:00:00 +0700",
+      "createAt": "2026-12-27T00:00:00.000Z",
+      "thumbnail_blurhash": "LKFiSz~WIVx]f4-:?bxu-;NGD%ae"
+    },
+    {
+      "id": "https://vnexpress.net/san-may-tren-ho-hoa-binh-5159566.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Săn mây trên hồ Hòa Bình",
+      "description": "Cách Hà Nội khoảng 130 km, Bakhan được du khách ví vừa như Hạ Long trên cao vừa như Tà Xùa.",
+      "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2026/12/25/955798631-n-1798193778.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TIHXu10nMToPjRRuJJAwcQ",
+      "link": "https://vnexpress.net/san-may-tren-ho-hoa-binh-5159566.html",
+      "published_at": "Sun, 27 Dec 2026 07:00:00 +0700",
+      "createAt": "2026-12-27T00:00:00.000Z",
+      "thumbnail_blurhash": "LyJto0ESNGn#~9I[RkoJwFbcbcof"
+    }
+  ]
 }
