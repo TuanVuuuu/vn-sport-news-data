@@ -1,6 +1,19 @@
 {
   "featured": [
     {
+      "id": "https://vnexpress.net/ba-cach-de-thoat-hang-nha-dat-khi-thi-truong-tram-lang-5156971.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Ba cách để 'thoát hàng' nhà đất khi thị trường trầm lắng",
+      "description": "Không phải cứ giảm giá sâu hay nhờ nhiều môi giới là nhà sẽ dễ bán hơn. Chuyên gia chỉ ra cách lựa chọn bất động sản cần bán và tận dụng môi giới để tăng khả năng tìm được người mua.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/16/thumbtccn16X926-1797434686-4689-1797434756.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=q8fXtDkOVM4y2AGhSaQsdQ",
+      "link": "https://vnexpress.net/ba-cach-de-thoat-hang-nha-dat-khi-thi-truong-tram-lang-5156971.html",
+      "published_at": "Sun, 27 Dec 2026 06:00:00 +0700",
+      "createAt": "2026-12-26T23:00:00.000Z",
+      "thumbnail_blurhash": "LKCke8R7]sx[lvafo@ayKHt6Toba"
+    },
+    {
       "id": "https://vnexpress.net/tien-dao-bundesliga-ghi-tuyet-pham-tren-san-phui-viet-nam-5160699.html",
       "category_id": "featured",
       "category_name": "Tin nổi bật",
@@ -66,6 +79,19 @@
       "thumbnail_blurhash": "LSI4,?tR_1%L~UofR*t6NGjZjGja"
     },
     {
+      "id": "https://vnexpress.net/khanh-thanh-du-an-ngan-trieu-lon-nhat-tp-hcm-5160765.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Khánh thành dự án ngăn triều lớn nhất TP HCM",
+      "description": "Sau 10 năm triển khai, dự án ngăn triều 10.000 tỷ đồng ở TP HCM khánh thành chiều 27/12, giảm ngập cho 570 km2 khu vực nội đô, nơi có hơn 6,5 triệu người sinh sống.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/27/IMG5726-1798372335-2371-1798372528.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=I7zLgAznNH_pI65ib2XAFQ",
+      "link": "https://vnexpress.net/khanh-thanh-du-an-ngan-trieu-lon-nhat-tp-hcm-5160765.html",
+      "published_at": "Sun, 27 Dec 2026 18:55:58 +0700",
+      "createAt": "2026-12-27T11:55:58.000Z",
+      "thumbnail_blurhash": "L?Knl6t6WBt7?wWCWBj]%gofa#oe"
+    },
+    {
       "id": "https://vnexpress.net/ha-noi-to-chuc-loat-chuong-trinh-don-nam-moi-2027-5160753.html",
       "category_id": "featured",
       "category_name": "Tin nổi bật",
@@ -103,6 +129,32 @@
       "published_at": "Sun, 27 Dec 2026 21:13:14 +0700",
       "createAt": "2026-12-27T14:13:14.000Z",
       "thumbnail_blurhash": "LTEMOU-pR*t8%iR*Riog~qt7IUj["
+    },
+    {
+      "id": "https://vnexpress.net/anh-nguoi-giao-do-an-dap-xe-giua-bao-tuyet-o-nhat-gay-chu-y-5160779.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Ảnh người giao đồ ăn đạp xe giữa bão tuyết ở Nhật gây chú ý",
+      "description": "Giữa lúc tàu xe ở Sapporo ngừng chạy vì tuyết, một người vẫn đạp xe giao đồ ăn, được ví như \"nhà thám hiểm\".",
+      "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2026/12/27/hab5k7ab0aah7al-jpeg-179837989-9874-7333-1798379940.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=O55A_ozVY5t6Hgz_qQVmgw",
+      "link": "https://vnexpress.net/anh-nguoi-giao-do-an-dap-xe-giua-bao-tuyet-o-nhat-gay-chu-y-5160779.html",
+      "published_at": "Sun, 27 Dec 2026 21:19:07 +0700",
+      "createAt": "2026-12-27T14:19:07.000Z",
+      "thumbnail_blurhash": "LFNdant8_3?c~qf7M{ay-;kBIUWB"
+    },
+    {
+      "id": "https://vnexpress.net/ukraine-lan-dau-tap-kich-nga-bang-ten-lua-dan-dao-noi-dia-5160782.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Ukraine lần đầu tập kích Nga bằng tên lửa đạn đạo nội địa",
+      "description": "Tổng thống Zelensky cho biết Ukraine lần đầu dùng hoàn toàn vũ khí nội địa, trong đó có tên lửa đạn đạo, để tập kích lãnh thổ Nga.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/27/55631871781372696214c-17983806-4244-3312-1798380745.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=4zaWOlFjagS6VBMm148OaQ",
+      "link": "https://vnexpress.net/ukraine-lan-dau-tap-kich-nga-bang-ten-lua-dan-dao-noi-dia-5160782.html",
+      "published_at": "Sun, 27 Dec 2026 21:28:31 +0700",
+      "createAt": "2026-12-27T14:28:31.000Z",
+      "thumbnail_blurhash": "LcF?6Do~M{xu_4aeWBf+axWAazj["
     }
   ]
 }
