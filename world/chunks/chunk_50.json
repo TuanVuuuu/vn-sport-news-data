@@ -1129,5 +1129,31 @@
     "published_at": "Sun, 27 Dec 2026 07:10:38 +0700",
     "createAt": "2026-12-27T00:10:38.000Z",
     "thumbnail_blurhash": "LjF6B.InR:$*_MInWGxayERijcxa"
+  },
+  {
+    "id": "https://vnexpress.net/khoanh-khac-ong-trump-lo-ve-mat-kien-nhan-khi-chup-anh-cung-khach-5160435.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Khoảnh khắc ông Trump lộ vẻ mất kiên nhẫn khi chụp ảnh cùng khách",
+    "description": "Ông Trump tỏ ra sốt ruột khi một số khách mời nữ xin chụp ảnh chung trong buổi lễ Giáng sinh tại khu nghỉ dưỡng Mar-a-Lago.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/ap26358810075290-1798260982-9691-1798261059.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=NgoD6bNJ-ir9RNDhh6hXHA",
+    "link": "https://vnexpress.net/khoanh-khac-ong-trump-lo-ve-mat-kien-nhan-khi-chup-anh-cung-khach-5160435.html",
+    "published_at": "Sun, 27 Dec 2026 08:30:11 +0700",
+    "createAt": "2026-12-27T01:30:11.000Z",
+    "thumbnail_blurhash": "LGASrT%19[={}@xZJ8%1ocofoNj]"
+  },
+  {
+    "id": "https://vnexpress.net/uav-nga-xam-nhap-vung-troi-lao-xuong-lanh-tho-quoc-gia-nato-5160630.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "'UAV Nga' xâm nhập vùng trời, lao xuống lãnh thổ quốc gia NATO",
+    "description": "Quân đội Ba Lan thông báo UAV Nga bay vào không phận trong khoảng hai phút rưỡi rồi rơi xuống khu vực gần biên giới Ukraine.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/27/uav-nga-1798335000-9105-1798335091.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=lkEdu-C1g2lFtSaN7fxKEw",
+    "link": "https://vnexpress.net/uav-nga-xam-nhap-vung-troi-lao-xuong-lanh-tho-quoc-gia-nato-5160630.html",
+    "published_at": "Sun, 27 Dec 2026 09:24:52 +0700",
+    "createAt": "2026-12-27T02:24:52.000Z",
+    "thumbnail_blurhash": "L9EfHDROI8-;_MR*j]of8^x]%hIn"
   }
 ]
