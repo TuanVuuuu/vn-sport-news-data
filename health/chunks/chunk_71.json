@@ -258,5 +258,31 @@
     "published_at": "Sun, 27 Dec 2026 11:00:41 +0700",
     "createAt": "2026-12-27T04:00:41.000Z",
     "thumbnail_blurhash": "LaFFvz~XIUD$-;xve.S0R%axoLfl"
+  },
+  {
+    "id": "https://vnexpress.net/dieu-gi-xay-ra-khi-phu-nu-nhiem-virus-hpv-52-5160541.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Điều gì xảy ra khi phụ nữ nhiễm virus HPV 52?",
+    "description": "Virus HPV 52 có khả năng gây biến đổi tế bào cổ tử cung, dẫn đến tổn thương tiền ung thư và ung thư nếu tình trạng nhiễm kéo dài.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/27/image001-1798326546-6465-1798327000.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=_UfuTsTcncz5paQT0fOrEg",
+    "link": "https://vnexpress.net/dieu-gi-xay-ra-khi-phu-nu-nhiem-virus-hpv-52-5160541.html",
+    "published_at": "Sun, 27 Dec 2026 12:00:00 +0700",
+    "createAt": "2026-12-27T05:00:00.000Z",
+    "thumbnail_blurhash": "LlK1j{~XIU%Nk8s:i{V@$|ROIUah"
+  },
+  {
+    "id": "https://vnexpress.net/vi-sao-nguoi-lon-tuoi-an-it-nhung-van-de-tang-mo-bung-5160346.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Vì sao người lớn tuổi ăn ít nhưng vẫn dễ tăng mỡ bụng?",
+    "description": "Người lớn tuổi vẫn có thể tích tụ mỡ bụng dù ăn ít do tốc độ chuyển hóa giảm, khối lượng cơ suy giảm, thay đổi nội tiết và ít vận động.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/26/da-u-phu-1798248175-7657-1798248531.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=em4CICTQ5x--Gn2VL3mrXw",
+    "link": "https://vnexpress.net/vi-sao-nguoi-lon-tuoi-an-it-nhung-van-de-tang-mo-bung-5160346.html",
+    "published_at": "Sun, 27 Dec 2026 12:00:00 +0700",
+    "createAt": "2026-12-27T05:00:00.000Z",
+    "thumbnail_blurhash": "L5GaUh0200.R{viwyXt80.^kHXD*"
   }
 ]
