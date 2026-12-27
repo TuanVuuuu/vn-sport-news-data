@@ -232,5 +232,57 @@
     "published_at": "Sun, 27 Dec 2026 07:00:00 +0700",
     "createAt": "2026-12-27T00:00:00.000Z",
     "thumbnail_blurhash": "LBN-KB.A|;~VGbNG^Ks%?bs:M{R-"
+  },
+  {
+    "id": "https://vnexpress.net/iraq-canh-bao-dung-nam-dam-thep-voi-dan-quan-than-iran-5160625.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "Iraq cảnh báo dùng 'nắm đấm thép' với dân quân thân Iran",
+    "description": "Cơ quan Chống khủng bố Iraq cảnh cáo nhóm vũ trang Kataib Hezbollah, sau khi dân quân thân Iran yêu cầu người dân Baghdad tránh xa đại sứ quán Mỹ.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/27/da-n-qua-n-iraq-jpeg-179832943-9423-5959-1798329580.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=SZm8P14Y1S7Kbl74Hng5Hg",
+    "link": "https://vnexpress.net/iraq-canh-bao-dung-nam-dam-thep-voi-dan-quan-than-iran-5160625.html",
+    "published_at": "Sun, 27 Dec 2026 07:10:38 +0700",
+    "createAt": "2026-12-27T00:10:38.000Z",
+    "thumbnail_blurhash": "LjF6B.InR:$*_MInWGxayERijcxa"
+  },
+  {
+    "id": "https://vnexpress.net/gia-chip-nho-co-the-ha-nhiet-nam-2027-5159483.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "Giá chip nhớ có thể hạ nhiệt năm 2027",
+    "description": "Việc Mỹ siết quy định nhằm ngăn công ty Trung Quốc thuê GPU từ xa đang gây áp lực lên các nhà cung cấp dịch vụ đám mây, kéo theo dự báo nguồn cung NAND dư thừa nhẹ và giá RAM dần giảm từ năm sau.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/hk-1798033961-6060-1798034012.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=Mv9nJF6AxRl5kA8iOOGn7A",
+    "link": "https://vnexpress.net/gia-chip-nho-co-the-ha-nhiet-nam-2027-5159483.html",
+    "published_at": "Sun, 27 Dec 2026 07:30:00 +0700",
+    "createAt": "2026-12-27T00:30:00.000Z",
+    "thumbnail_blurhash": "LGGG*9.9^7-WAc#r$*S#}rX8I:WB"
+  },
+  {
+    "id": "https://vnexpress.net/ket-qua-vnexpress-marathon-hai-phong-2026-duc-tho-vo-dich-5160614.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "Phạm Đức Thọ phá kỷ lục cá nhân marathon dù gặp sự cố",
+    "description": "Runner 44 tuổi Phạm Đức Thọ nhất 42km VnExpress Marathon Hải Phòng sau 2 tiếng 28 phút 1 giây, phá kỷ lục cá nhân dù bị rớt gel dọc đường.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/27/1798326606729-g898338433356351-3834-2796-1798331354.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=UXuEBoiqyf33sWPaN6lnqg",
+    "link": "https://vnexpress.net/ket-qua-vnexpress-marathon-hai-phong-2026-duc-tho-vo-dich-5160614.html",
+    "published_at": "Sun, 27 Dec 2026 07:30:00 +0700",
+    "createAt": "2026-12-27T00:30:00.000Z",
+    "thumbnail_blurhash": "LEE2kN-;TM%M00M{xbaf~8%N${xt"
+  },
+  {
+    "id": "https://vnexpress.net/ba-ung-vien-vao-chung-ket-ca-si-mat-na-2026-5160616.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "Ba ứng viên vào chung kết 'Ca sĩ mặt nạ 2026'",
+    "description": "Khỉ Xù Mì, Báo Berry, Mad Long vào chung kết \"Ca sĩ mặt nạ 2026\", còn Cậu Tư Lành (Phạm Anh Duy) dừng chân ở bán kết.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/27/ngvinQunquncasmtn2026-17983252-5196-6351-1798325842.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TB3WUW1kGaWrwZPgkiJNUA",
+    "link": "https://vnexpress.net/ba-ung-vien-vao-chung-ket-ca-si-mat-na-2026-5160616.html",
+    "published_at": "Sun, 27 Dec 2026 07:36:49 +0700",
+    "createAt": "2026-12-27T00:36:49.000Z",
+    "thumbnail_blurhash": "L9IyOlBI05{h*$B;,9Rl+FAs-Waf"
   }
 ]
