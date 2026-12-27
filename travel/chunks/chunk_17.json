@@ -817,5 +817,31 @@
     "published_at": "Sun, 27 Dec 2026 09:42:07 +0700",
     "createAt": "2026-12-27T02:42:07.000Z",
     "thumbnail_blurhash": "L79?Oej=00WG0dR-=}xY0Jso~DW-"
+  },
+  {
+    "id": "https://vnexpress.net/cho-lon-xua-song-lai-trong-dem-o-cho-binh-tay-5160610.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "Chợ Lớn xưa sống lại trong đêm ở chợ Bình Tây",
+    "description": "Với vé từ 529.000 đồng, khán giả ngồi giữa ngôi chợ gần trăm tuổi, xem chuyện người Hoa, Việt, Chăm, Khmer cùng dựng nên Chợ Lớn.",
+    "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2026/12/27/233a9965-1798339209.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=8bOOrbKYg2jZGs5VRHsMSw",
+    "link": "https://vnexpress.net/cho-lon-xua-song-lai-trong-dem-o-cho-binh-tay-5160610.html",
+    "published_at": "Sun, 27 Dec 2026 09:42:07 +0700",
+    "createAt": "2026-12-27T02:42:07.000Z",
+    "thumbnail_blurhash": "L79?Oej=00WG0dR-=}xY0Jso~DW-"
+  },
+  {
+    "id": "https://vnexpress.net/dem-truyen-nen-chiem-bai-xa-li-nghin-nam-o-nghe-an-5160606.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "Đêm truyền nến, chiêm bái xá lị nghìn năm ở Nghệ An",
+    "description": "Đêm diễn thực cảnh \"Ánh Từ Quang\" ở Nghệ An mời khán giả cùng tụng kinh, truyền nến, rồi chiêm bái hộp đựng xá lị Phật hơn 1.000 năm tuổi.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/27/hinh-jpg-1798340721.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=CPyfe3WvoujulwWrilT9Wg",
+    "link": "https://vnexpress.net/dem-truyen-nen-chiem-bai-xa-li-nghin-nam-o-nghe-an-5160606.html",
+    "published_at": "Sun, 27 Dec 2026 10:59:38 +0700",
+    "createAt": "2026-12-27T03:59:38.000Z",
+    "thumbnail_blurhash": "LWJjb,zn-DM|}?sqWCoeMdS*NGx["
   }
 ]
