@@ -1,5 +1,5 @@
 {
-  "total_articles": 6999,
+  "total_articles": 7003,
   "files": [
     "chunk_1.json",
     "chunk_2.json",
@@ -70,7 +70,8 @@
     "chunk_67.json",
     "chunk_68.json",
     "chunk_69.json",
-    "chunk_70.json"
+    "chunk_70.json",
+    "chunk_71.json"
   ],
   "channel": {
     "title": "Sức khỏe - VnExpress RSS",
@@ -79,7 +80,7 @@
     "copyright": "",
     "logo_url": "https://s.vnecdn.net/vnexpress/i/v20/logos/vne_logo_rss.png",
     "link": "https://vnexpress.net/rss/suc-khoe.rss",
-    "last_updated": "Sun, 27 Dec 2026 04:51:20 +0700"
+    "last_updated": "Sun, 27 Dec 2026 07:01:31 +0700"
   },
-  "last_updated": "2026-12-27T00:01:31.923Z"
+  "last_updated": "2026-12-27T00:11:30.433Z"
 }
