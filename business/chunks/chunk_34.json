@@ -284,5 +284,31 @@
     "published_at": "Sun, 27 Dec 2026 09:00:00 +0700",
     "createAt": "2026-12-27T02:00:00.000Z",
     "thumbnail_blurhash": "LlJPfir;RgxZ%ioIngoe}Ht7WVjZ"
+  },
+  {
+    "id": "https://vnexpress.net/hai-ngan-hang-dau-tien-duoc-cap-phep-o-trung-tam-tai-chinh-5160651.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Hai ngân hàng đầu tiên được cấp phép ở trung tâm tài chính",
+    "description": "Techcombank International và MB Global vừa được cấp phép thành lập và hoạt động tại Trung tâm tài chính quốc tế Việt Nam tại TP HCM (VIFC-HCMC).",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/27/wm1-wm1-dji-d-1798342361-7179-1798342502.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=zU8cTSWu2w2nLVaECGyPCw",
+    "link": "https://vnexpress.net/hai-ngan-hang-dau-tien-duoc-cap-phep-o-trung-tam-tai-chinh-5160651.html",
+    "published_at": "Sun, 27 Dec 2026 11:07:31 +0700",
+    "createAt": "2026-12-27T04:07:31.000Z",
+    "thumbnail_blurhash": "LqG034kXWDf,t:WBjYWXS*R*j?a{"
+  },
+  {
+    "id": "https://vnexpress.net/do-choi-ai-boi-thu-o-trung-quoc-5160641.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Đồ chơi AI bội thu ở Trung Quốc",
+    "description": "Doanh số đồ chơi AI tăng vọt, mang về hàng tỷ USD tại Trung Quốc, nơi phụ huynh bận rộn cần sản phẩm có thể trò chuyện cùng con.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/27/fuzozo-en-pdp-studio-group-squ-7578-1273-1798339903.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=BvRhoFHoQ0YInQPrq_r1Nw",
+    "link": "https://vnexpress.net/do-choi-ai-boi-thu-o-trung-quoc-5160641.html",
+    "published_at": "Sun, 27 Dec 2026 11:48:13 +0700",
+    "createAt": "2026-12-27T04:48:13.000Z",
+    "thumbnail_blurhash": "LUPGNrV?-=-;-=kCt7xu.To#RPkC"
   }
 ]
