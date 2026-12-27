@@ -856,5 +856,44 @@
     "published_at": "Sun, 27 Dec 2026 16:48:43 +0700",
     "createAt": "2026-12-27T09:48:43.000Z",
     "thumbnail_blurhash": "LWIEz^I9~q%1~qMxRjt6oMRPIUWB"
+  },
+  {
+    "id": "https://vnexpress.net/ben-trong-cho-mai-moi-cua-phu-huynh-trung-quoc-5160447.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Bên trong 'chợ mai mối' của phụ huynh Trung Quốc",
+    "description": "Cuối tuần, hàng nghìn phụ huynh Trung Quốc mang sơ yếu lý lịch của con ra công viên tìm bạn đời, trong khi người trong cuộc mải mê làm việc hoặc không hay biết.",
+    "thumbnail_url": "https://vcdn1-giadinh.vnecdn.net/2026/12/26/untitled-1798256021-8407-1798256104.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=IgwuDutr8gT-KesaDWqOBg",
+    "link": "https://vnexpress.net/ben-trong-cho-mai-moi-cua-phu-huynh-trung-quoc-5160447.html",
+    "published_at": "Sun, 27 Dec 2026 14:34:05 +0700",
+    "createAt": "2026-12-27T07:34:05.000Z",
+    "thumbnail_blurhash": "LJGSJw-;~qROD$M{D%s;IAR*M{a#"
+  },
+  {
+    "id": "https://vnexpress.net/israel-ha-sat-tham-muu-truong-hezbollah-5160760.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Israel hạ sát tham mưu trưởng Hezbollah",
+    "description": "Quân đội Israel không kích khu vực gần thủ đô Beirut của Lebanon, hạ sát tham mưu trưởng kiêm chỉ huy cánh vũ trang của Hezbollah.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/27/55631871781372696213a-17983687-1902-2768-1798369156.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=E0nFECASBBL0MxXegrMXhQ",
+    "link": "https://vnexpress.net/israel-ha-sat-tham-muu-truong-hezbollah-5160760.html",
+    "published_at": "Sun, 27 Dec 2026 18:14:04 +0700",
+    "createAt": "2026-12-27T11:14:04.000Z",
+    "thumbnail_blurhash": "LSI4,?tR_1%L~UofR*t6NGjZjGja"
+  },
+  {
+    "id": "https://vnexpress.net/ha-noi-to-chuc-loat-chuong-trinh-don-nam-moi-2027-5160753.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Hà Nội tổ chức loạt chương trình đón năm mới 2027",
+    "description": "Hà Nội sẽ bắn pháo hoa tại 5 địa điểm, tổ chức đại nhạc hội đếm ngược tại Hồ Gươm và Mỹ Đình, miễn phí tham quan 17 di tích, danh thắng ngày đầu năm mới.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/27/Phaohoa-1798366061-6425-1798366171.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=IVRCjTANTC9cxEWvid1gPQ",
+    "link": "https://vnexpress.net/ha-noi-to-chuc-loat-chuong-trinh-don-nam-moi-2027-5160753.html",
+    "published_at": "Sun, 27 Dec 2026 19:04:07 +0700",
+    "createAt": "2026-12-27T12:04:07.000Z",
+    "thumbnail_blurhash": "L78Mt9s;0JI-r|s9I,Na0xbb}ur@"
   }
 ]
