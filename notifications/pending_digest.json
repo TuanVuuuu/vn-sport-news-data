@@ -1,3 +1,82 @@
 {
-  "featured": []
+  "featured": [
+    {
+      "id": "https://vnexpress.net/cu-ba-gan-100-tuoi-o-ha-tinh-van-chay-bo-va-me-xem-quyen-anh-5160220.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Cụ bà gần 100 tuổi ở Hà Tĩnh vẫn chạy bộ và mê xem quyền anh",
+      "description": "Ở tuổi 99, cụ Nguyễn Thị Huynh (cụ Tứ) ở Hà Tĩnh vẫn dậy từ 4h chạy bộ, làm việc nhà, thích du lịch, luôn yêu đời và thu hút gần 700.000 lượt theo dõi trên mạng xã hội.",
+      "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/27/cutu1-1798309903-9772-1798311260.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=jYyeW6rOlPwqjX2CYlIqPg",
+      "link": "https://vnexpress.net/cu-ba-gan-100-tuoi-o-ha-tinh-van-chay-bo-va-me-xem-quyen-anh-5160220.html",
+      "published_at": "Mon, 28 Dec 2026 06:00:00 +0700",
+      "createAt": "2026-12-27T23:00:00.000Z",
+      "thumbnail_blurhash": "LzI5uaERogxa.9WCRjjY.AW?Wqof"
+    },
+    {
+      "id": "https://vnexpress.net/noi-lo-chua-den-tuoi-huu-da-mat-viec-5157599.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Nỗi lo chưa đến tuổi hưu đã mất việc",
+      "description": "Phải làm việc đến 60-62 tuổi mới được nghỉ hưu nhưng nhiều lao động quanh tuổi 40 đã mất việc và khó tìm chỗ làm mới vì bị chê nhiều tuổi.",
+      "thumbnail_url": "https://vcdn1-giadinh.vnecdn.net/2026/12/28/img-jpg-1798396036-2635-1798396077.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=h2aLObxvFvs9KlnpG4YIzw",
+      "link": "https://vnexpress.net/noi-lo-chua-den-tuoi-huu-da-mat-viec-5157599.html",
+      "published_at": "Mon, 28 Dec 2026 06:29:00 +0700",
+      "createAt": "2026-12-27T23:29:00.000Z",
+      "thumbnail_blurhash": "LNK^{Q-=?^-nC+OAD%NH~Vm,I;Mx"
+    },
+    {
+      "id": "https://vnexpress.net/khach-viet-choang-ngop-khi-di-bo-tren-cay-cau-cao-nhat-the-gioi-5157173.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Khách Việt choáng ngợp khi đi bộ trên cây cầu cao nhất thế giới",
+      "description": "Giữa cầu Hoa Giang lộng gió, anh Trường định dừng bước khi tới đoạn sàn kính nhìn thẳng xuống vực sâu hơn 600 m.",
+      "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2026/12/20/screenshot20261220at233829-179-6070-3330-1797784861.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=F3OGlu3_GrYwKp9_Fb3Jpw",
+      "link": "https://vnexpress.net/khach-viet-choang-ngop-khi-di-bo-tren-cay-cau-cao-nhat-the-gioi-5157173.html",
+      "published_at": "Mon, 28 Dec 2026 09:00:00 +0700",
+      "createAt": "2026-12-28T02:00:00.000Z",
+      "thumbnail_blurhash": "L9A.lG*Iy=HtY-S5O@MyMKs;rEyB"
+    },
+    {
+      "id": "https://vnexpress.net/khoanh-khac-con-gai-ong-kim-jong-un-truot-tuyet-gay-an-tuong-5160898.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Khoảnh khắc con gái ông Kim Jong-un trượt tuyết gây ấn tượng",
+      "description": "Video con gái lãnh đạo Triều Tiên trượt tuyết ở khu nghỉ dưỡng mới khiến nhiều người ấn tượng, đánh giá cao kỹ năng của cô.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/kim-1798428684-4253-1798428809.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=vJwYuAqa0FnxObuxGN2-Aw",
+      "link": "https://vnexpress.net/khoanh-khac-con-gai-ong-kim-jong-un-truot-tuyet-gay-an-tuong-5160898.html",
+      "published_at": "Mon, 28 Dec 2026 10:49:24 +0700",
+      "createAt": "2026-12-28T03:49:24.000Z",
+      "thumbnail_blurhash": "LIJ8kiM{?b-;00oeM_WB_N%MITWB"
+    },
+    {
+      "id": "https://vnexpress.net/song-bieu-tinh-bao-loan-thanh-phep-thu-som-voi-tan-thu-tuong-israel-5160838.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Sóng biểu tình bạo loạn thành phép thử sớm với tân Thủ tướng Israel",
+      "description": "Mới nhậm chức hai tuần, Thủ tướng Eisenkot đã đối mặt làn sóng biểu tình bạo loạn, khiến liên minh cầm quyền vốn mong manh nay càng thêm chông chênh.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/afp-d4dy7mt-v2-highres-israelp-5498-5811-1798431832.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=xrazOOvgayv_pt8Ia0g3Ng",
+      "link": "https://vnexpress.net/song-bieu-tinh-bao-loan-thanh-phep-thu-som-voi-tan-thu-tuong-israel-5160838.html",
+      "published_at": "Mon, 28 Dec 2026 12:01:19 +0700",
+      "createAt": "2026-12-28T05:01:19.000Z",
+      "thumbnail_blurhash": "LvB3,}R?Iz%1tWfzWVngXBfmjDax"
+    },
+    {
+      "id": "https://vnexpress.net/dien-mao-17-km-vanh-dai-3-tp-hcm-ngay-dau-khai-thac-5160982.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Diện mạo 17 km Vành đai 3 TP HCM ngày đầu khai thác",
+      "description": "Đoạn Vành đai 3 trên cao dài 17 km thông xe sáng 28/12, nối Tân Vạn với cao tốc TP HCM - Long Thành - Dầu Giây, mở hướng đi mới cho khu đông thành phố.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/wm1-1798437287313-d6f3512d8d61c179521a2858cd69933a-1798439231.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ORuNAwq1gwZ5cGxQZ0RHkg",
+      "link": "https://vnexpress.net/dien-mao-17-km-vanh-dai-3-tp-hcm-ngay-dau-khai-thac-5160982.html",
+      "published_at": "Mon, 28 Dec 2026 12:33:26 +0700",
+      "createAt": "2026-12-28T05:33:26.000Z",
+      "thumbnail_blurhash": "LsEC|Kt7jYof_4ofofof?bt7s:j["
+    }
+  ]
 }
