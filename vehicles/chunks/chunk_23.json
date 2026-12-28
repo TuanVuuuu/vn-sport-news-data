@@ -1181,5 +1181,31 @@
     "published_at": "Mon, 28 Dec 2026 11:15:00 +0700",
     "createAt": "2026-12-28T04:15:00.000Z",
     "thumbnail_blurhash": "LZF6LVoc-ot7.Tt5WBbI?wf5Rlt7"
+  },
+  {
+    "id": "https://vnexpress.net/oto-boc-chay-truoc-giang-sinh-suyt-thieu-rui-ca-ngoi-nha-5160929.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Ôtô bốc cháy trước Giáng sinh, suýt thiêu rụi cả ngôi nhà",
+    "description": "Chiếc Jaguar I-Pace bất ngờ phát nổ hôm 19/12, khiến ngôi nhà hư hại nghiêm trọng ngay trước khi cả gia đình chuẩn bị đón Giáng sinh.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/JaguarIPace5-1798430091-5839-1798430330.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=JIbVNwEWeQFf2Fu9y8hBqw",
+    "link": "https://vnexpress.net/oto-boc-chay-truoc-giang-sinh-suyt-thieu-rui-ca-ngoi-nha-5160929.html",
+    "published_at": "Mon, 28 Dec 2026 13:16:45 +0700",
+    "createAt": "2026-12-28T06:16:45.000Z",
+    "thumbnail_blurhash": "LBC~#U}j=_?G^h-o$$t7%MIVkBoz"
+  },
+  {
+    "id": "https://vnexpress.net/ba-mau-xe-chau-a-nhan-0-sao-trong-thu-nghiem-an-toan-5161010.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Ba mẫu xe châu Á nhận 0 sao trong thử nghiệm an toàn",
+    "description": "Chương trình đánh giá xe mới của Australia (ANCAP) xếp hạng an toàn 0 sao cho hai mẫu xe Trung Quốc và một của Hàn Quốc.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/GACEmzoom2-1798440360-3820-1798440816.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=maHVo8syrktOrvzgsSndkQ",
+    "link": "https://vnexpress.net/ba-mau-xe-chau-a-nhan-0-sao-trong-thu-nghiem-an-toan-5161010.html",
+    "published_at": "Mon, 28 Dec 2026 14:07:10 +0700",
+    "createAt": "2026-12-28T07:07:10.000Z",
+    "thumbnail_blurhash": "LHGk|4o$~S%MDixZDiRi4.-oNMng"
   }
 ]
