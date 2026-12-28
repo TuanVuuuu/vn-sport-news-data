@@ -557,5 +557,44 @@
     "published_at": "Mon, 28 Dec 2026 15:00:00 +0700",
     "createAt": "2026-12-28T08:00:00.000Z",
     "thumbnail_blurhash": "LKDTL]ogyFtS%jjXRoWYtSawWFof"
+  },
+  {
+    "id": "https://vnexpress.net/140-khach-bi-rut-tien-sau-su-co-an-ninh-mang-maybank-noi-se-hoan-tien-5161086.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "140 khách bị rút tiền sau sự cố an ninh mạng, Maybank nói sẽ hoàn tiền",
+    "description": "Maybank gặp sự cố an ninh mạng dẫn đến 138 khách hàng bị chuyển tiền trái phép tổng cộng 227.000 SGD.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/maybank-singapore-anh-kg-krish-5542-2480-1798445696.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=IkbE0p9ma4pnjnK6ibpuYg",
+    "link": "https://vnexpress.net/140-khach-bi-rut-tien-sau-su-co-an-ninh-mang-maybank-noi-se-hoan-tien-5161086.html",
+    "published_at": "Mon, 28 Dec 2026 15:38:41 +0700",
+    "createAt": "2026-12-28T08:38:41.000Z",
+    "thumbnail_blurhash": "LFHKL8%f0OIu}Pn}I]RQ16R-oLog"
+  },
+  {
+    "id": "https://vnexpress.net/ha-noi-muon-bien-hang-tram-ha-via-he-thanh-bot-bien-chong-ngap-5161061.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Hà Nội muốn biến hàng trăm ha vỉa hè thành 'bọt biển' chống ngập",
+    "description": "Hà Nội đề xuất thí điểm mô hình đô thị bọt biển tại 28 phường, với 40%-80% vỉa hè khu vực được chuyển sang vật liệu thấm nước, giảm ngập.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/ngap-1798442525-5300-1798443013.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=I4ljS1blPMhwze--V27mFw",
+    "link": "https://vnexpress.net/ha-noi-muon-bien-hang-tram-ha-via-he-thanh-bot-bien-chong-ngap-5161061.html",
+    "published_at": "Mon, 28 Dec 2026 15:54:24 +0700",
+    "createAt": "2026-12-28T08:54:24.000Z",
+    "thumbnail_blurhash": "LGDmHxDjMv_4EMDiI9%N_NIUxY.8"
+  },
+  {
+    "id": "https://vnexpress.net/hon-70-co-phieu-cham-san-phien-dau-tuan-5161109.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Hơn 70 cổ phiếu chạm sàn phiên đầu tuần",
+    "description": "Áp lực bán dồn dập khiến hơn 70 cổ phiếu mất hết biên độ trong phiên đầu tuần, còn VN-Index xuống thấp nhất 17 tháng.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/cophieugiam-1798446711-7684-1798446719.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=bs8viAVDNrFnMc10t-KdIw",
+    "link": "https://vnexpress.net/hon-70-co-phieu-cham-san-phien-dau-tuan-5161109.html",
+    "published_at": "Mon, 28 Dec 2026 15:54:29 +0700",
+    "createAt": "2026-12-28T08:54:29.000Z",
+    "thumbnail_blurhash": "L9E.tv00_N?v05IA?b0100bF%K4n"
   }
 ]
