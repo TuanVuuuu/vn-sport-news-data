@@ -375,5 +375,57 @@
     "published_at": "Sun, 27 Dec 2026 22:33:57 +0700",
     "createAt": "2026-12-27T15:33:57.000Z",
     "thumbnail_blurhash": "Le8josVtVfV|y#a-aSfCkdaljffB"
+  },
+  {
+    "id": "https://vnexpress.net/pv-gas-khoi-cong-kho-cang-lng-lon-nhat-ca-nuoc-tai-ha-tinh-5160798.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "PV GAS khởi công kho cảng LNG lớn nhất cả nước tại Hà Tĩnh",
+    "description": "Kho cảng LNG Vũng Áng có vốn đầu tư hơn 30.000 tỷ đồng, công suất thiết kế 3 triệu tấn mỗi năm, dự kiến vận hành từ đầu năm 2030.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/IMG2046-1798410588-2091-1798410594.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=MUuVGpHxPPgMNDnKMtAvXA",
+    "link": "https://vnexpress.net/pv-gas-khoi-cong-kho-cang-lng-lon-nhat-ca-nuoc-tai-ha-tinh-5160798.html",
+    "published_at": "Mon, 28 Dec 2026 05:29:54 +0700",
+    "createAt": "2026-12-27T22:29:54.000Z",
+    "thumbnail_blurhash": "LDI=JZ9Y_3-:x_?wIoxb?vIpxw?b"
+  },
+  {
+    "id": "https://vnexpress.net/vang-bac-du-bao-tang-gia-nam-2027-5160734.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Vàng, bạc dự báo tăng giá năm 2027",
+    "description": "Vàng, bạc dự báo tăng giá trong khi bạch kim và đồng chịu sức ép vào năm sau, theo khảo sát của Kitco.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/27/2026t135021z-rc2caja8cr8m-rtrm-8705-1738-1798361501.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=W0l65vM_TB2DMzf7BCU8KQ",
+    "link": "https://vnexpress.net/vang-bac-du-bao-tang-gia-nam-2027-5160734.html",
+    "published_at": "Mon, 28 Dec 2026 05:46:08 +0700",
+    "createAt": "2026-12-27T22:46:08.000Z",
+    "thumbnail_blurhash": "LLGRxA_NT2?I.9xt%L-=ETIVad%M"
+  },
+  {
+    "id": "https://vnexpress.net/dong-von-dau-tu-mao-hiem-vao-viet-nam-thap-nhat-9-nam-5160761.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Dòng vốn đầu tư mạo hiểm vào Việt Nam thấp nhất 9 năm",
+    "description": "Năm 2026, giá trị vốn mạo hiểm (VC) và khoản vay dành cho doanh nghiệp khởi nghiệp đạt gần 164 triệu USD, thấp nhất kể từ năm 2018.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/27/HUY-3709-9816-1798368967.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=EZ20hgEUdpT5Vg-oGlNwRw",
+    "link": "https://vnexpress.net/dong-von-dau-tu-mao-hiem-vao-viet-nam-thap-nhat-9-nam-5160761.html",
+    "published_at": "Mon, 28 Dec 2026 05:50:10 +0700",
+    "createAt": "2026-12-27T22:50:10.000Z",
+    "thumbnail_blurhash": "LdK^:8$i^*rV~Xr?$zMxs;-qWAWA"
+  },
+  {
+    "id": "https://vnexpress.net/nhip-dieu-chinh-bat-dong-san-lan-nay-khac-gi-truoc-5159691.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Nhịp điều chỉnh bất động sản lần này khác gì trước?",
+    "description": "Giá nhà giảm nhưng giao dịch vẫn trầm lắng khi nguồn cung không thiếu, tạo nhịp điều chỉnh khác chu kỳ trước.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/24/TTB111796790629-1798117172-4150-1798117226.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=s3vUiFnE-xJvSnUHn_v0Sg",
+    "link": "https://vnexpress.net/nhip-dieu-chinh-bat-dong-san-lan-nay-khac-gi-truoc-5159691.html",
+    "published_at": "Mon, 28 Dec 2026 06:00:00 +0700",
+    "createAt": "2026-12-27T23:00:00.000Z",
+    "thumbnail_blurhash": "LPDcRIoJV[xu%%Rjoet7OuogfkR*"
   }
 ]
