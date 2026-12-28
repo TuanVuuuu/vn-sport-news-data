@@ -583,5 +583,31 @@
     "published_at": "Mon, 28 Dec 2026 11:00:00 +0700",
     "createAt": "2026-12-28T04:00:00.000Z",
     "thumbnail_blurhash": "LNNArDD%%M_4~U9FoeobR*t7ofxu"
+  },
+  {
+    "id": "https://vnexpress.net/lien-thong-du-lieu-y-te-47-benh-vien-o-tp-hcm-benh-nhan-khong-can-tai-chup-chieu-5160885.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Liên thông dữ liệu y tế 47 bệnh viện ở TP HCM, bệnh nhân không cần tái chụp chiếu",
+    "description": "Hơn 23 triệu bản ghi từ 47 bệnh viện đã kết nối vào kho dữ liệu y tế TP HCM, giúp bác sĩ tra cứu kết quả xét nghiệm và hình ảnh chẩn đoán bệnh nhân từ tuyến trước.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/28/wm1-wm1-td5-1798429511-9882-1798430152.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=GsKibNr-8wTUqQcxtK3jdA",
+    "link": "https://vnexpress.net/lien-thong-du-lieu-y-te-47-benh-vien-o-tp-hcm-benh-nhan-khong-can-tai-chup-chieu-5160885.html",
+    "published_at": "Mon, 28 Dec 2026 11:21:16 +0700",
+    "createAt": "2026-12-28T04:21:16.000Z",
+    "thumbnail_blurhash": "LTFYik?dM|xZRNITivnMM}tRxaRj"
+  },
+  {
+    "id": "https://vnexpress.net/u-ung-thu-o-bo-cong-da-day-nguoi-phu-nu-5160853.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "U ung thư ở bờ cong dạ dày người phụ nữ",
+    "description": "Người phụ nữ 52 tuổi, đau bụng âm ỉ, chướng bụng, tưởng rối loạn tiêu hóa, bác sĩ phát hiện ung thư dạ dày ở vị trí bờ cong cùng 29 hạch xung quanh.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/28/daday-1798422250-8423-1798422337.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=7hDJGgyTMh4Ta4AhJqgxcA",
+    "link": "https://vnexpress.net/u-ung-thu-o-bo-cong-da-day-nguoi-phu-nu-5160853.html",
+    "published_at": "Mon, 28 Dec 2026 12:00:00 +0700",
+    "createAt": "2026-12-28T05:00:00.000Z",
+    "thumbnail_blurhash": "LbL#nX_2ItM}~QV@adxtD%NKa#xt"
   }
 ]
