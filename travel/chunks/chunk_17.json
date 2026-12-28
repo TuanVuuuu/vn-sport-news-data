@@ -934,5 +934,31 @@
     "published_at": "Mon, 28 Dec 2026 12:42:14 +0700",
     "createAt": "2026-12-28T05:42:14.000Z",
     "thumbnail_blurhash": "LGFi43r=o}.TH@xuD*J:?HR*Rjx]"
+  },
+  {
+    "id": "https://vnexpress.net/phu-quoc-trinh-dien-phao-hoa-cao-toi-300-m-don-nam-moi-5161025.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "Phú Quốc trình diễn pháo hoa cao tới 300 m đón năm mới",
+    "description": "Gần 4.000 đơn vị pháo hoa, trong đó có loại cỡ 10 inch, sẽ được sử dụng trong màn trình diễn kéo dài 15 phút tại Phú Quốc đêm giao thừa.",
+    "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2026/12/28/screenshot-1798439633-5317-1798439754.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=CpKltHgtf-8RQbaKFHLAgQ",
+    "link": "https://vnexpress.net/phu-quoc-trinh-dien-phao-hoa-cao-toi-300-m-don-nam-moi-5161025.html",
+    "published_at": "Mon, 28 Dec 2026 14:00:00 +0700",
+    "createAt": "2026-12-28T07:00:00.000Z",
+    "thumbnail_blurhash": "L4B{M|?d0jA3Tz-N}lxZ00IS%Kxo"
+  },
+  {
+    "id": "https://vnexpress.net/qua-luu-niem-mang-dau-an-ca-nhan-va-van-hoa-singapore-5152475.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "Quà lưu niệm mang dấu ấn cá nhân và văn hóa Singapore",
+    "description": "Nước hoa tự pha, đĩa sứ in hình đời sống đô thị và khăn lụa họa tiết di sản Singapore, được nhiều du khách chọn làm quà lưu niệm khi đến đảo quốc.",
+    "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2026/12/25/image002-1798173189-9324-1798173258.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=mN5uQ2Rd5TvjqNSH1IzLKA",
+    "link": "https://vnexpress.net/qua-luu-niem-mang-dau-an-ca-nhan-va-van-hoa-singapore-5152475.html",
+    "published_at": "Mon, 28 Dec 2026 14:00:00 +0700",
+    "createAt": "2026-12-28T07:00:00.000Z",
+    "thumbnail_blurhash": "L5JHUGXFHXve00^i5YEP}hH;^GMc"
   }
 ]
