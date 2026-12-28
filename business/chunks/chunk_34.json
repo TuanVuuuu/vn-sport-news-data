@@ -440,5 +440,44 @@
     "published_at": "Mon, 28 Dec 2026 08:00:00 +0700",
     "createAt": "2026-12-28T01:00:00.000Z",
     "thumbnail_blurhash": "LYL#C3?I8_t5?bjZt7of_Nx]t7WB"
+  },
+  {
+    "id": "https://vnexpress.net/chung-khoan-co-the-phuc-hoi-sau-tuan-giam-sau-5160808.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Chứng khoán có thể phục hồi sau tuần giảm sâu",
+    "description": "Trong tuần giao dịch cuối của năm 2026, các công ty chứng khoán dự báo chứng khoán có thể tăng điểm nhờ yếu tố kỹ thuật.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/233a8010-1798397370-2655-1798397378.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=FZjlSRFSlEYrEmSLHYdlAA",
+    "link": "https://vnexpress.net/chung-khoan-co-the-phuc-hoi-sau-tuan-giam-sau-5160808.html",
+    "published_at": "Mon, 28 Dec 2026 09:11:40 +0700",
+    "createAt": "2026-12-28T02:11:40.000Z",
+    "thumbnail_blurhash": "L9BDyy0L5A}%00-W?F9tMHyEW9bL"
+  },
+  {
+    "id": "https://vnexpress.net/trung-quoc-hoan-tat-dieu-tra-cac-rao-can-thuong-mai-cua-my-5160872.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Trung Quốc hoàn tất điều tra các rào cản thương mại của Mỹ",
+    "description": "Sau 9 tháng, giới chức Trung Quốc hoàn thành hai cuộc điều tra về chính sách thương mại của Mỹ, nhưng chưa công bố kết quả.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/2025t135050z-mt1zuma000qb457n-6100-1467-1798426271.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=oQYdWioqt4MzyzZigD2xBg",
+    "link": "https://vnexpress.net/trung-quoc-hoan-tat-dieu-tra-cac-rao-can-thuong-mai-cua-my-5160872.html",
+    "published_at": "Mon, 28 Dec 2026 09:57:36 +0700",
+    "createAt": "2026-12-28T02:57:36.000Z",
+    "thumbnail_blurhash": "LDD+rc^*};tnwOvzVYsE7#:*xC%N"
+  },
+  {
+    "id": "https://vnexpress.net/sun-phuquoc-airways-khai-thac-duong-bay-thang-phu-quoc-astana-5159648.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Sun PhuQuoc Airways khai thác đường bay thẳng Phú Quốc - Astana",
+    "description": "Đường bay Phú Quốc - Astana (Kazakhstan) được Sun PhuQuoc Airways (SPA) khai thác ba chuyến mỗi tuần bằng tàu bay thân rộng Airbus A330-200, bắt đầu từ 26/12.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/a-1798426840-6605-1798426947.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=9-xm4ImfN4x05aOUAXbulA",
+    "link": "https://vnexpress.net/sun-phuquoc-airways-khai-thac-duong-bay-thang-phu-quoc-astana-5159648.html",
+    "published_at": "Mon, 28 Dec 2026 10:15:00 +0700",
+    "createAt": "2026-12-28T03:15:00.000Z",
+    "thumbnail_blurhash": "LVOMjRoKOX%g_NadxuxZkXaJi^s."
   }
 ]
