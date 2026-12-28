@@ -1246,5 +1246,31 @@
     "published_at": "Mon, 28 Dec 2026 15:43:39 +0700",
     "createAt": "2026-12-28T08:43:39.000Z",
     "thumbnail_blurhash": "L2HC1NVY01_30000~V4n0000~BD%"
+  },
+  {
+    "id": "https://vnexpress.net/tuan-cuoi-nhan-uu-dai-gan-75-trieu-dong-cho-vinfast-vf-6-5161194.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Tuần cuối nhận ưu đãi gần 75 triệu đồng cho VinFast VF 6",
+    "description": "Người mua VinFast VF 6 đủ điều kiện hưởng ưu đãi 9% và quy đổi gói bảo hiểm có thể sở hữu xe với giá từ 575 triệu đồng.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/1-1798458100-2130-1798458187.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=8Id35ZQodjX-HmNm1FqCrg",
+    "link": "https://vnexpress.net/tuan-cuoi-nhan-uu-dai-gan-75-trieu-dong-cho-vinfast-vf-6-5161194.html",
+    "published_at": "Mon, 28 Dec 2026 19:00:00 +0700",
+    "createAt": "2026-12-28T12:00:00.000Z",
+    "thumbnail_blurhash": "LXK1qD~q?b-;_1xtf+xvMxxZt9t7"
+  },
+  {
+    "id": "https://vnexpress.net/cach-vinfast-vf-wild-dap-ung-nhu-cau-cong-viec-va-gia-dinh-5161193.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Cách VinFast VF Wild đáp ứng nhu cầu công việc và gia đình",
+    "description": "Thùng hàng có tải trọng 750 kg, cabin 5 chỗ và nền tảng REEV mở rộng phạm vi di chuyển là những yếu tố hút khách trên bán tải VinFast VF Wild.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/1-1798458307-8268-1798458377.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Njm_ncajFtDBjhZBvPbI9Q",
+    "link": "https://vnexpress.net/cach-vinfast-vf-wild-dap-ung-nhu-cau-cong-viec-va-gia-dinh-5161193.html",
+    "published_at": "Mon, 28 Dec 2026 20:00:00 +0700",
+    "createAt": "2026-12-28T13:00:00.000Z",
+    "thumbnail_blurhash": "LXG[=?x]xttR.9o#RPoz?^f,RQt8"
   }
 ]
