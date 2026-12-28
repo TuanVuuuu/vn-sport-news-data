@@ -830,5 +830,31 @@
     "published_at": "Mon, 28 Dec 2026 19:00:00 +0700",
     "createAt": "2026-12-28T12:00:00.000Z",
     "thumbnail_blurhash": "LJL|}j%LyG~p%LayogoJ%i%MRjoh"
+  },
+  {
+    "id": "https://vnexpress.net/dau-bung-tren-co-the-canh-bao-benh-gi-5160526.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Đau bụng trên có thể cảnh báo bệnh gì?",
+    "description": "Đau vùng bụng trên có thể liên quan đến viêm, loét dạ dày - tá tràng, sỏi mật, viêm tụy hoặc tắc ruột.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/26/dau-bung-1798271447-1484-1798271470.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=TvMMKjQQ_JIJxH_sU3ETWw",
+    "link": "https://vnexpress.net/dau-bung-tren-co-the-canh-bao-benh-gi-5160526.html",
+    "published_at": "Tue, 29 Dec 2026 00:05:00 +0700",
+    "createAt": "2026-12-28T17:05:00.000Z",
+    "thumbnail_blurhash": "LbKTxu?ZwFsj.TxBnMn$JWRkRif,"
+  },
+  {
+    "id": "https://vnexpress.net/suc-khoe/cam-nang/hoi-chung-nhip-tim-nhanh-tu-the-dung-472",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Hội chứng nhịp tim nhanh tư thế đứng",
+    "description": "Hội chứng nhịp tim nhanh tư thế đứng là rối loạn tuần hoàn và điều hòa nhịp tim, khiến tim đập nhanh, gây chóng mặt, choáng váng khi đứng lên.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/28/potswhiteshirt900x750-17984474-6428-3870-1798447496.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=nyShOuIZMvtElSpisT8yxA",
+    "link": "https://vnexpress.net/suc-khoe/cam-nang/hoi-chung-nhip-tim-nhanh-tu-the-dung-472",
+    "published_at": "Tue, 29 Dec 2026 00:05:00 +0700",
+    "createAt": "2026-12-28T17:05:00.000Z",
+    "thumbnail_blurhash": "LiOy|yx^Inr=_4RjtSoztmV?ROkD"
   }
 ]
