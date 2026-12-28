@@ -1,6 +1,19 @@
 {
   "featured": [
     {
+      "id": "https://vnexpress.net/cac-ngan-hang-tim-cach-thu-hoi-khoan-no-1-000-ty-cua-trung-ga-ba-huan-5160949.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Các ngân hàng tìm cách thu hồi khoản nợ 1.000 tỷ của trứng gà Ba Huân",
+      "description": "Sau BIDV, thêm một ngân hàng quốc doanh rao bán khoản nợ của Ba Huân Long An, được bảo đảm bằng trang trại, máy móc và cổ phần.",
+      "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/bahuan1-1798432902-3759-1798433228.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=oPXazRfv1AU776ThLQvbvQ",
+      "link": "https://vnexpress.net/cac-ngan-hang-tim-cach-thu-hoi-khoan-no-1-000-ty-cua-trung-ga-ba-huan-5160949.html",
+      "published_at": "Mon, 28 Dec 2026 14:43:21 +0700",
+      "createAt": "2026-12-28T07:43:21.000Z",
+      "thumbnail_blurhash": "LbHBuexaac-o.9Nb%MWB~qs,V@fS"
+    },
+    {
       "id": "https://vnexpress.net/my-tap-kich-vao-cuba-5161052.html",
       "category_id": "featured",
       "category_name": "Tin nổi bật",
@@ -25,6 +38,19 @@
       "published_at": "Mon, 28 Dec 2026 15:55:54 +0700",
       "createAt": "2026-12-28T08:55:54.000Z",
       "thumbnail_blurhash": "LXI5Pd-=Na%z_Nn+R+ozRQIUROIU"
+    },
+    {
+      "id": "https://vnexpress.net/6-000-binh-si-xep-hang-vuong-van-chup-anh-voi-ong-kim-jong-un-5161124.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "6.000 binh sĩ xếp hàng vuông vắn chụp ảnh với ông Kim Jong-un",
+      "description": "Khoảng 5.000-6.000 binh sĩ Triều Tiên đã tập trung kín một sườn đồi để chụp bức ảnh tập thể với lãnh đạo Kim Jong-un tại khu nghỉ dưỡng mới.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/tt-1798449338-4107-1798449570.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=JhVZ5GjN5bgasKR3Pf3PCA",
+      "link": "https://vnexpress.net/6-000-binh-si-xep-hang-vuong-van-chup-anh-voi-ong-kim-jong-un-5161124.html",
+      "published_at": "Mon, 28 Dec 2026 16:40:34 +0700",
+      "createAt": "2026-12-28T09:40:34.000Z",
+      "thumbnail_blurhash": "L+IX~zogM{ofxbofM{j[~qofM{of"
     },
     {
       "id": "https://vnexpress.net/loat-nuoc-chi-trich-my-tan-cong-cuba-5161137.html",
@@ -129,6 +155,45 @@
       "published_at": "Mon, 28 Dec 2026 20:25:50 +0700",
       "createAt": "2026-12-28T13:25:50.000Z",
       "thumbnail_blurhash": "L9A[}*A[B:~B}sM{NaxZ0$=G,pEM"
+    },
+    {
+      "id": "https://vnexpress.net/kho-phe-lieu-chay-ngun-ngut-trong-khu-dan-cu-o-tp-hcm-5161215.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Kho phế liệu cháy ngùn ngụt trong khu dân cư ở TP HCM",
+      "description": "Khói lửa bùng lên dữ dội tại kho phế liệu nằm trong khu dân cư ở xã Bình Hưng (huyện Bình Chánh cũ), nhiều người hoảng loạn, tối 28/12.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/973169341109119760400787478654-4307-1806-1798464350.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=wOtWmcwkcmAWks_d2M_EqQ&t=image",
+      "link": "https://vnexpress.net/kho-phe-lieu-chay-ngun-ngut-trong-khu-dan-cu-o-tp-hcm-5161215.html",
+      "published_at": "Mon, 28 Dec 2026 20:25:50 +0700",
+      "createAt": "2026-12-28T13:25:50.000Z",
+      "thumbnail_blurhash": "L9A[}*A[B:~B}sM{NaxZ0$=G,pEM"
+    },
+    {
+      "id": "https://vnexpress.net/lui-moc-hoan-thanh-cao-toc-cam-lo-la-son-den-cuoi-nam-2027-5161204.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Lùi mốc hoàn thành cao tốc Cam Lộ - La Sơn đến cuối năm 2027",
+      "description": "Dự án mở rộng cao tốc Cam Lộ - La Sơn dài hơn 98 km được điều chỉnh tiến độ, trong đó tuyến chính hoàn thành quý II/2027, hạng mục còn lại cuối năm.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/wm1-wm1-caotoc-11-jpg-1798461296-3740-1798461426.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=02nVrsB9BElbmM9dn1brJw",
+      "link": "https://vnexpress.net/lui-moc-hoan-thanh-cao-toc-cam-lo-la-son-den-cuoi-nam-2027-5161204.html",
+      "published_at": "Mon, 28 Dec 2026 20:45:00 +0700",
+      "createAt": "2026-12-28T13:45:00.000Z",
+      "thumbnail_blurhash": "LODT35s,4.kD.TRixaxu.9adxHt7"
+    },
+    {
+      "id": "https://vnexpress.net/viet-nam-keu-goi-cham-dut-ngay-hoat-dong-quan-su-nham-vao-cuba-5161211.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Việt Nam kêu gọi chấm dứt ngay hoạt động quân sự nhằm vào Cuba",
+      "description": "Việt Nam ủng hộ kiên định độc lập, chủ quyền và toàn vẹn lãnh thổ của Cuba, kêu gọi chấm dứt ngay hoạt động quân sự nhằm vào nước này.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/wm10-wm10-nhphtngy2812-1798464883-7723-1798464916.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=4HDipboa0q5latRozaf0eA",
+      "link": "https://vnexpress.net/viet-nam-keu-goi-cham-dut-ngay-hoat-dong-quan-su-nham-vao-cuba-5161211.html",
+      "published_at": "Mon, 28 Dec 2026 20:45:30 +0700",
+      "createAt": "2026-12-28T13:45:30.000Z",
+      "thumbnail_blurhash": "LiJPs92|ER+=TxnTweXLbrnPR+t4"
     }
   ]
 }
