@@ -323,5 +323,31 @@
     "published_at": "Mon, 28 Dec 2026 07:24:18 +0700",
     "createAt": "2026-12-28T00:24:18.000Z",
     "thumbnail_blurhash": "L:I5umMyM_Wo?wM|flj[%MkDt7fk"
+  },
+  {
+    "id": "https://vnexpress.net/benh-vien-viet-nam-dau-tien-noi-voi-trung-bang-robot-da-vinci-xi-5160351.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Bệnh viện Việt Nam đầu tiên nối vòi trứng bằng robot Da Vinci Xi",
+    "description": "Bệnh nhân đến từ Đài Loan, Trung Quốc đã triệt sản 10 năm, được vi phẫu nối vòi trứng bằng \"siêu robot\" Da Vinci Xi tại Bệnh viện Tâm Anh TP HCM, mở ra cơ hội mang thai tự nhiên.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/1-1798246923-6234-1798252114.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=D5pOkA8OLpeNp7wtM_aYhQ",
+    "link": "https://vnexpress.net/benh-vien-viet-nam-dau-tien-noi-voi-trung-bang-robot-da-vinci-xi-5160351.html",
+    "published_at": "Mon, 28 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-28T01:00:00.000Z",
+    "thumbnail_blurhash": "LVGmDs-mIVp0_4o#t6j@xutTt7ju"
+  },
+  {
+    "id": "https://vnexpress.net/mot-nam-nhieu-thay-doi-ve-chinh-sach-cho-khoa-hoc-cong-nghe-viet-5159008.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Một năm nhiều thay đổi về chính sách cho khoa học công nghệ Việt",
+    "description": "Nhiều luật mới bắt đầu có hiệu lực, cơ chế tài trợ nghiên cứu được mở rộng, nguồn lực tập trung vào công nghệ chiến lược... tạo nên bước chuyển trong cách Việt Nam phát triển khoa học công nghệ năm 2026.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/11-1797999150-1170-1797999224.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=L3kowL1lbwtEGnplWnrBVw",
+    "link": "https://vnexpress.net/mot-nam-nhieu-thay-doi-ve-chinh-sach-cho-khoa-hoc-cong-nghe-viet-5159008.html",
+    "published_at": "Mon, 28 Dec 2026 08:30:00 +0700",
+    "createAt": "2026-12-28T01:30:00.000Z",
+    "thumbnail_blurhash": "LWJ*n{Di00of~qITD$tRIA%2IVWq"
   }
 ]
