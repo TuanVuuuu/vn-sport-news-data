@@ -297,5 +297,31 @@
     "published_at": "Mon, 28 Dec 2026 05:00:00 +0700",
     "createAt": "2026-12-27T22:00:00.000Z",
     "thumbnail_blurhash": "L7HetW-;00?b004nMw~p8_IV4oWX"
+  },
+  {
+    "id": "https://vnexpress.net/iphone-duo-2-co-the-doi-cum-camera-giong-18-pro-5159923.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "iPhone Duo 2 có thể đổi cụm camera giống 18 Pro",
+    "description": "Apple được cho là đang thử nghiệm iPhone Duo 2 với thiết kế cụm camera tương tự trên iPhone 18 Pro, bổ sung ống kính tele.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/24/dscf0068-1798124540-1617-1798124585.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ZFglrt0-gMguD1-NAj-xKA",
+    "link": "https://vnexpress.net/iphone-duo-2-co-the-doi-cum-camera-giong-18-pro-5159923.html",
+    "published_at": "Mon, 28 Dec 2026 07:00:00 +0700",
+    "createAt": "2026-12-28T00:00:00.000Z",
+    "thumbnail_blurhash": "LZKx3gof~qxvt8ayxtof~qoyD%ay"
+  },
+  {
+    "id": "https://vnexpress.net/starlink-mini-vua-ban-tai-viet-nam-da-co-ban-ke-nhiem-5160802.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Starlink Mini vừa bán tại Việt Nam đã có bản kế nhiệm",
+    "description": "SpaceX bán ra Starlink Mini 2 với pin tích hợp, cổng USB-C, vài tháng sau khi phiên bản Mini đầu tiên có mặt tại Việt Nam.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/27/ntg07199-1798389849-2711-1798390344.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=tMZwmFkTj6W29dX2yIIjWA",
+    "link": "https://vnexpress.net/starlink-mini-vua-ban-tai-viet-nam-da-co-ban-ke-nhiem-5160802.html",
+    "published_at": "Mon, 28 Dec 2026 07:24:18 +0700",
+    "createAt": "2026-12-28T00:24:18.000Z",
+    "thumbnail_blurhash": "L:I5umMyM_Wo?wM|flj[%MkDt7fk"
   }
 ]
