@@ -1,5 +1,5 @@
 {
-  "total_articles": 1983,
+  "total_articles": 1984,
   "files": [
     "chunk_1.json",
     "chunk_2.json",
@@ -29,7 +29,7 @@
     "copyright": "",
     "logo_url": "https://s.vnecdn.net/vnexpress/i/v20/logos/vne_logo_rss.png",
     "link": "https://vnexpress.net/rss/giao-duc.rss",
-    "last_updated": "Mon, 28 Dec 2026 20:31:26 +0700"
+    "last_updated": "Mon, 28 Dec 2026 23:01:40 +0700"
   },
-  "last_updated": "2026-12-28T16:01:40.487Z"
+  "last_updated": "2026-12-28T16:11:08.331Z"
 }
