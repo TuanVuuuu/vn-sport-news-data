@@ -323,5 +323,31 @@
     "published_at": "Mon, 28 Dec 2026 18:49:56 +0700",
     "createAt": "2026-12-28T11:49:56.000Z",
     "thumbnail_blurhash": "LNIDkM_ORjGJ:b}pE*Ab8_%gxw%2"
+  },
+  {
+    "id": "https://vnexpress.net/viet-nam-keu-goi-cham-dut-ngay-hoat-dong-quan-su-nham-vao-cuba-5161211.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Việt Nam kêu gọi chấm dứt ngay hoạt động quân sự nhằm vào Cuba",
+    "description": "Việt Nam ủng hộ kiên định độc lập, chủ quyền và toàn vẹn lãnh thổ của Cuba, kêu gọi chấm dứt ngay hoạt động quân sự nhằm vào nước này.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/wm10-wm10-nhphtngy2812-1798464883-7723-1798464916.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=4HDipboa0q5latRozaf0eA",
+    "link": "https://vnexpress.net/viet-nam-keu-goi-cham-dut-ngay-hoat-dong-quan-su-nham-vao-cuba-5161211.html",
+    "published_at": "Mon, 28 Dec 2026 20:45:30 +0700",
+    "createAt": "2026-12-28T13:45:30.000Z",
+    "thumbnail_blurhash": "LiJPs92|ER+=TxnTweXLbrnPR+t4"
+  },
+  {
+    "id": "https://vnexpress.net/dai-su-cuba-tai-viet-nam-len-an-cuoc-tap-kich-cua-my-vao-havana-5161203.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Đại sứ Cuba tại Việt Nam lên án cuộc tập kích của Mỹ vào Havana",
+    "description": "Đại sứ Rogelio Polanco Fuentes cho rằng cuộc tấn công của Mỹ vào Cuba được thực hiện \"một cách trắng trợn, bất chấp luật pháp quốc tế\".",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/cats-1798462862-7044-1798462898.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=fTBTLnlr_4-WmHKemDKfUw",
+    "link": "https://vnexpress.net/dai-su-cuba-tai-viet-nam-len-an-cuoc-tap-kich-cua-my-vao-havana-5161203.html",
+    "published_at": "Mon, 28 Dec 2026 21:04:33 +0700",
+    "createAt": "2026-12-28T14:04:33.000Z",
+    "thumbnail_blurhash": "LiIqM=vgxGXT~VMdRma$s:aKRjob"
   }
 ]
