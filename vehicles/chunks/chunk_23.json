@@ -1272,5 +1272,31 @@
     "published_at": "Mon, 28 Dec 2026 20:00:00 +0700",
     "createAt": "2026-12-28T13:00:00.000Z",
     "thumbnail_blurhash": "LXG[=?x]xttR.9o#RPoz?^f,RQt8"
+  },
+  {
+    "id": "https://vnexpress.net/nganh-oto-2026-nguoi-viet-mua-xe-nhieu-ky-luc-nhan-xanh-len-ngoi-5161031.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Ngành ôtô 2026: Người Việt mua xe nhiều kỷ lục, 'nhãn xanh' lên ngôi",
+    "description": "Ngành ôtô Việt 2026 lập kỷ lục doanh số khi có thể cán đích mốc 650.000 xe, những mẫu xe \"xanh\" điện hoá lên ngôi xu hướng.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/29/wm1-wm1-vms502-1798477951-6787-1798478012.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=gm7QBPXFGE-Mmft0gy7umA",
+    "link": "https://vnexpress.net/nganh-oto-2026-nguoi-viet-mua-xe-nhieu-ky-luc-nhan-xanh-len-ngoi-5161031.html",
+    "published_at": "Tue, 29 Dec 2026 04:00:00 +0700",
+    "createAt": "2026-12-28T21:00:00.000Z",
+    "thumbnail_blurhash": "LDEB:Jni0eDjyYxu-VM{0xxu}ubv"
+  },
+  {
+    "id": "https://vnexpress.net/xe-may-dien-vespa-elettrica-sap-ra-mat-thi-truong-viet-nam-5160948.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Xe máy điện Vespa Elettrica sắp ra mắt thị trường Việt Nam",
+    "description": "Mẫu xe máy điện đầu tiên của Vespa ấn định ngày ra mắt vào tháng đầu tiên của năm 2027.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/vespa-elettrica-1798433142-3880-1798434661.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=4uxmF8za33dgLUzXMMZBfA",
+    "link": "https://vnexpress.net/xe-may-dien-vespa-elettrica-sap-ra-mat-thi-truong-viet-nam-5160948.html",
+    "published_at": "Tue, 29 Dec 2026 05:29:00 +0700",
+    "createAt": "2026-12-28T22:29:00.000Z",
+    "thumbnail_blurhash": "LEEf.pma?]nWy-,1O;$,KGMe%z-;"
   }
 ]
