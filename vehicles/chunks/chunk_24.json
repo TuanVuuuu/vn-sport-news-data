@@ -154,5 +154,31 @@
     "published_at": "Wed, 30 Dec 2026 00:00:00 +0700",
     "createAt": "2026-12-29T17:00:00.000Z",
     "thumbnail_blurhash": "LCGIr|=@~V_3Mt9YobxZyXM_NHNH"
+  },
+  {
+    "id": "https://vnexpress.net/tu-the-nao-ngoi-lai-xe-an-toan-5161450.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Tư thế nào ngồi lái xe an toàn?",
+    "description": "Tư thế ngồi quyết định việc phần lớn việc lái xe an toàn, nhiều người có thể cho xe di chuyển nhưng tư thế ngồi chưa chuẩn.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/29/screenshot20261229162333-17985-9457-8468-1798536247.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=q5yO7_U_bl8Et7N0IhOcLA",
+    "link": "https://vnexpress.net/tu-the-nao-ngoi-lai-xe-an-toan-5161450.html",
+    "published_at": "Wed, 30 Dec 2026 05:00:00 +0700",
+    "createAt": "2026-12-29T22:00:00.000Z",
+    "thumbnail_blurhash": "LJEoobOt?b^+t-Djw@9G.TNHxtxa"
+  },
+  {
+    "id": "https://vnexpress.net/volvo-es90-chat-sang-bac-au-trong-ky-nguyen-thuan-dien-5160603.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Volvo ES90 - chất sang Bắc Âu trong kỷ nguyên thuần điện",
+    "description": "ES90 tạo nét riêng ở thiết kế pha trộn giữa sedan và SUV, khả năng tăng tốc choáng ngợp, không gian nội thất rộng, cao cấp nhưng chưa hoàn hảo.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/29/wm1-wm1-volvoes90vnexpress25jpg-17-8090-5576-1798510059.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=dAvM_R4tPkKKmDg5Mm2e_A",
+    "link": "https://vnexpress.net/volvo-es90-chat-sang-bac-au-trong-ky-nguyen-thuan-dien-5160603.html",
+    "published_at": "Wed, 30 Dec 2026 05:32:00 +0700",
+    "createAt": "2026-12-29T22:32:00.000Z",
+    "thumbnail_blurhash": "LbFsMl%2nLtRyZoLR3kC.Aj]IARj"
   }
 ]
