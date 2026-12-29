@@ -1181,5 +1181,44 @@
     "published_at": "Tue, 29 Dec 2026 07:09:32 +0700",
     "createAt": "2026-12-29T00:09:32.000Z",
     "thumbnail_blurhash": "L7BgMo8z00_L0M-l.A0000r.?dtT"
+  },
+  {
+    "id": "https://vnexpress.net/25-nam-thang-tram-cua-san-my-dinh-5161103.html",
+    "category_id": "sports",
+    "category_name": "Thể thao",
+    "source": "VnExpress",
+    "title": "25 năm thăng trầm của sân Mỹ Đình",
+    "description": "Từ niềm tự hào của thể thao Việt Nam, chứng kiến nhiều vinh quang đến những năm tháng xuống cấp và vướng sai phạm quản lý, sân Mỹ Đình bước sang chương mới sau một phần tư thế kỷ.",
+    "thumbnail_url": "https://vcdn1-thethao.vnecdn.net/2026/12/28/1798438922648b503544d90b31ef78846d6cb8e337e1-1798449844.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TSE3q9bh4iDJAUdD_BMmQA",
+    "link": "https://vnexpress.net/25-nam-thang-tram-cua-san-my-dinh-5161103.html",
+    "published_at": "Tue, 29 Dec 2026 07:14:26 +0700",
+    "createAt": "2026-12-29T00:14:26.000Z",
+    "thumbnail_blurhash": "L4CPqsT000E*00Sd~CS600niu4xa"
+  },
+  {
+    "id": "https://vnexpress.net/barca-bao-ve-nhung-messi-moi-truoc-mang-xa-hoi-nhu-the-nao-5161132.html",
+    "category_id": "sports",
+    "category_name": "Thể thao",
+    "source": "VnExpress",
+    "title": "Barca bảo vệ những 'Messi mới' trước mạng xã hội như thế nào",
+    "description": "Lò đào tạo La Masia hạn chế đăng bài riêng về từng cầu thủ nhí và tránh so sánh các em với đàn anh ở đội một, bởi sự nổi tiếng trên mạng không phải lúc nào cũng song hành với bước tiến trên sân cỏ.",
+    "thumbnail_url": "https://vcdn1-thethao.vnecdn.net/2026/12/28/177cb89658374eddab91e6ac1929bb-7983-7945-1798448420.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=L9KoHo04_MRkyWW-xwrvow",
+    "link": "https://vnexpress.net/barca-bao-ve-nhung-messi-moi-truoc-mang-xa-hoi-nhu-the-nao-5161132.html",
+    "published_at": "Tue, 29 Dec 2026 07:22:16 +0700",
+    "createAt": "2026-12-29T00:22:16.000Z",
+    "thumbnail_blurhash": "LdI2?TOrVYa0{|Ntj]$PMyV@t7xu"
+  },
+  {
+    "id": "https://vnexpress.net/carlsen-mat-chuc-vo-dich-co-nhanh-the-gioi-vao-ky-thu-20-tuoi-5161280.html",
+    "category_id": "sports",
+    "category_name": "Thể thao",
+    "source": "VnExpress",
+    "title": "Carlsen mất chức vô địch cờ nhanh thế giới vào kỳ thủ 20 tuổi",
+    "description": "Magnus Carlsen bỏ lỡ cơ hội thắng ở ván cuối, mất chức vô địch cờ nhanh thế giới 2026 vào tay kỳ thủ Ấn Độ Pranav Venkatesh.",
+    "thumbnail_url": "https://vcdn1-thethao.vnecdn.net/2026/12/29/carlsen-1798506879-8417-1798506997.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=bRVsMIe9JBzXfUQMYMuklg",
+    "link": "https://vnexpress.net/carlsen-mat-chuc-vo-dich-co-nhanh-the-gioi-vao-ky-thu-20-tuoi-5161280.html",
+    "published_at": "Tue, 29 Dec 2026 08:19:04 +0700",
+    "createAt": "2026-12-29T01:19:04.000Z",
+    "thumbnail_blurhash": "LUEyoR_Nbvo|pISvivV?W,IUITj?"
   }
 ]
