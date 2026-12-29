@@ -882,5 +882,83 @@
     "published_at": "Tue, 29 Dec 2026 06:00:00 +0700",
     "createAt": "2026-12-28T23:00:00.000Z",
     "thumbnail_blurhash": "LDL3cG00.8~BoN-UJ7n+01IpWBt7"
+  },
+  {
+    "id": "https://vnexpress.net/nhung-thuc-pham-an-cung-nhau-them-bo-duong-5160938.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Những thực phẩm ăn cùng nhau thêm bổ dưỡng",
+    "description": "Trứng ăn cùng rau củ nhiều màu sắc, tinh bột nghệ kết hợp hạt tiêu đen, uống trà xanh cho thêm nước cốt chanh tươi sẽ tăng dinh dưỡng.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/28/image001-1798430493-5150-1798430514.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=lrUFyYF3wLzMRmNc6eOaww",
+    "link": "https://vnexpress.net/nhung-thuc-pham-an-cung-nhau-them-bo-duong-5160938.html",
+    "published_at": "Tue, 29 Dec 2026 07:00:00 +0700",
+    "createAt": "2026-12-29T00:00:00.000Z",
+    "thumbnail_blurhash": "LMI=YiJ3^,~n%LnfX6xU$,$z=fV|"
+  },
+  {
+    "id": "https://vnexpress.net/be-trai-mac-tay-chan-mieng-boi-nhiem-vi-khuan-5161263.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Bé trai mắc tay chân miệng bội nhiễm vi khuẩn",
+    "description": "Bé trai 5 tuổi sốt cao, đau họng, nổi mụn nước ở tay chân, chỉ số viêm gấp 26 lần do mắc tay chân miệng bội nhiễm.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/29/image001-1798503254-9939-1798503260.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=vwZOiF_I-7RzHJMlQc6CLw",
+    "link": "https://vnexpress.net/be-trai-mac-tay-chan-mieng-boi-nhiem-vi-khuan-5161263.html",
+    "published_at": "Tue, 29 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-29T01:00:00.000Z",
+    "thumbnail_blurhash": "LEJ7:p%y.A4-DNxu%19]0~n3-pV@"
+  },
+  {
+    "id": "https://vnexpress.net/chang-trai-suy-than-cap-sau-4-thang-an-lam-dung-protein-5161261.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Chàng trai suy thận cấp sau 4 tháng ăn lạm dụng protein",
+    "description": "Hoàng, 24 tuổi, mệt mỏi, buồn nôn, tiểu ít, bác sĩ chẩn đoán tổn thương thận cấp sau 4 tháng ăn hơn 200 g protein mỗi ngày.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/29/bs-thu-y-1798502815-3852-1798502999.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=stC-U5pG4OJ2HSoJkD30ug",
+    "link": "https://vnexpress.net/chang-trai-suy-than-cap-sau-4-thang-an-lam-dung-protein-5161261.html",
+    "published_at": "Tue, 29 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-29T01:00:00.000Z",
+    "thumbnail_blurhash": "LCO3|Y0100Mz~LMHIU4mI99vM{W9"
+  },
+  {
+    "id": "https://vnexpress.net/u-gan-lon-dan-sau-ba-thang-5161259.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "U gan lớn dần sau ba tháng",
+    "description": "Cụ bà 80 tuổi có khối u gan gần 8 cm nhưng không phẫu thuật, sau ba tháng u lớn thêm gần 2 cm.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/29/vne-1798506540-1531-1798506729.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=jM7TVuOoTIs4EzUoi6mPAw",
+    "link": "https://vnexpress.net/u-gan-lon-dan-sau-ba-thang-5161259.html",
+    "published_at": "Tue, 29 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-29T01:00:00.000Z",
+    "thumbnail_blurhash": "LQJ+yCtU8{?b~0?YR%xu-.i^t8of"
+  },
+  {
+    "id": "https://vnexpress.net/cham-soc-suc-khoe-tu-som-de-song-khoe-lau-hon-5161077.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "'Chăm sóc sức khỏe từ sớm để sống khỏe lâu hơn'",
+    "description": "Việc phát hiện sớm bệnh mạn tính, kiểm soát yếu tố nguy cơ và duy trì lối sống lành mạnh giúp giảm nguy cơ biến chứng, nâng cao chất lượng sống.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/28/1795691362072db213c28e502731af-6961-8924-1798447164.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ftZsk1iRnkQXmgA0aMgnXw",
+    "link": "https://vnexpress.net/cham-soc-suc-khoe-tu-som-de-song-khoe-lau-hon-5161077.html",
+    "published_at": "Tue, 29 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-29T01:00:00.000Z",
+    "thumbnail_blurhash": "LgPZfW-pV?xu~qtRo#oz$%kCRjoe"
+  },
+  {
+    "id": "https://vnexpress.net/be-gai-deo-ba-lo-khong-lo-o-vien-k-mac-ung-thu-mo-bao-da-o-5161207.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Bé gái 'đeo ba lô khổng lồ ở viện K' mắc ung thư mô bào đa ổ",
+    "description": "Bé gái 8 tuổi \"đeo ba lô vượt người' ở Bệnh viện K đang điều trị u mô bào Langerhans đa ổ, đã hoàn thành 10 trong tổng số 12 tuần truyền hóa chất.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/29/2-1798506059-1617-1798506583.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=fQ0RHh4RYzAOLamaQijXRA",
+    "link": "https://vnexpress.net/be-gai-deo-ba-lo-khong-lo-o-vien-k-mac-ung-thu-mo-bao-da-o-5161207.html",
+    "published_at": "Tue, 29 Dec 2026 08:16:08 +0700",
+    "createAt": "2026-12-29T01:16:08.000Z",
+    "thumbnail_blurhash": "LUOplZ-nyDEL_MxtMxIANxIpt7oI"
   }
 ]
