@@ -895,5 +895,44 @@
     "published_at": "Tue, 29 Dec 2026 22:26:06 +0700",
     "createAt": "2026-12-29T15:26:06.000Z",
     "thumbnail_blurhash": "LMEo_PIW%#$+~pE1WGt8W@x[xGW="
+  },
+  {
+    "id": "https://vnexpress.net/ngan-hang-toan-cau-mo-hau-bao-de-ngan-tan-cong-mang-5161506.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Ngân hàng toàn cầu 'mở hầu bao' để ngăn tấn công mạng",
+    "description": "Các nhà băng từ Trung Quốc, Mỹ đến châu Âu sẽ rót thêm tiền cho nhân sự, máy móc, công nghệ sau khi liên tiếp bị tấn công năm nay.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/29/screenshot-1798534975-3037-1798534988.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=LO8s9uyOtr5HK7d_zq8JZQ",
+    "link": "https://vnexpress.net/ngan-hang-toan-cau-mo-hau-bao-de-ngan-tan-cong-mang-5161506.html",
+    "published_at": "Wed, 30 Dec 2026 00:01:00 +0700",
+    "createAt": "2026-12-29T17:01:00.000Z",
+    "thumbnail_blurhash": "L868RfT59DrSwDRVNatS9itA-hM]"
+  },
+  {
+    "id": "https://vnexpress.net/cac-thi-truong-tang-mua-xuat-khau-rau-qua-lan-dau-vuot-10-ty-usd-5161472.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Các thị trường tăng mua, xuất khẩu rau quả lần đầu vượt 10 tỷ USD",
+    "description": "Xuất khẩu rau quả Việt Nam lần đầu vượt 10 tỷ USD, cả 10 thị trường lớn nhất tăng mua mạnh, nổi bật Trung Quốc, Mỹ, Hà Lan, Đức.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/29/img-1798532114-4788-1798532568.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ei_jnPb04ratZqwC78oHRQ",
+    "link": "https://vnexpress.net/cac-thi-truong-tang-mua-xuat-khau-rau-qua-lan-dau-vuot-10-ty-usd-5161472.html",
+    "published_at": "Wed, 30 Dec 2026 00:01:00 +0700",
+    "createAt": "2026-12-29T17:01:00.000Z",
+    "thumbnail_blurhash": "LMECwb00IW~pt3t8R*ax01?axv9F"
+  },
+  {
+    "id": "https://vnexpress.net/nhung-thay-doi-ve-thue-phi-tu-nam-2027-5160976.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Những thay đổi về thuế, phí từ năm 2027",
+    "description": "Từ 2027, nhiều hàng hóa trở lại VAT 10%, rượu bia và nước ngọt chịu thuế cao hơn, trong khi đất bỏ hoang bắt đầu bị đánh thuế 0,2%.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/wm1-wm1-dsc2035-1798437547-9373-1798437628.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=VVBaBgEdD48CEnAPHb_prw",
+    "link": "https://vnexpress.net/nhung-thay-doi-ve-thue-phi-tu-nam-2027-5160976.html",
+    "published_at": "Wed, 30 Dec 2026 00:05:00 +0700",
+    "createAt": "2026-12-29T17:05:00.000Z",
+    "thumbnail_blurhash": "LDK0{I}=00%$-6tRNem+4.I:ks%1"
   }
 ]
