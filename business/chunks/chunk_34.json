@@ -713,5 +713,31 @@
     "published_at": "Tue, 29 Dec 2026 06:03:00 +0700",
     "createAt": "2026-12-28T23:03:00.000Z",
     "thumbnail_blurhash": "LWH-=2t:jYoIV;s:o~adS7xCWAS5"
+  },
+  {
+    "id": "https://vnexpress.net/wall-street-mat-diem-vi-my-tap-kich-cuba-5161266.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Wall Street mất điểm vì Mỹ tập kích Cuba",
+    "description": "Cả ba chỉ số chính của chứng khoán Mỹ cùng đi xuống phiên đầu tuần, khi rủi ro địa chính trị gây sức ép lên giá cổ phiếu.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/29/Screenshot20261229074543-17985-3400-6367-1798505308.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Ia3s389A2MMbTI05Wnf1_A",
+    "link": "https://vnexpress.net/wall-street-mat-diem-vi-my-tap-kich-cuba-5161266.html",
+    "published_at": "Tue, 29 Dec 2026 07:55:04 +0700",
+    "createAt": "2026-12-29T00:55:04.000Z",
+    "thumbnail_blurhash": "LABW72x99F9F~X%19ZaOs*S4Rkxb"
+  },
+  {
+    "id": "https://vnexpress.net/nguoi-dan-co-the-dong-tien-dien-nuoc-bao-hiem-qua-vneid-5161195.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Người dân có thể đóng tiền điện, nước, bảo hiểm qua VNeID",
+    "description": "Người có tài khoản định danh điện tử mức độ 2 có thể tra cứu, thanh toán hóa đơn điện, nước, cước viễn thông, đóng bảo hiểm xã hội tự nguyện bằng mã QR qua ứng dụng ngân hàng.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/qua-ng-ca-o-vneid-giu-a-sa-nh-7991-8357-1798458656.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=T3DaNzL5mHkFbwFicuht4g",
+    "link": "https://vnexpress.net/nguoi-dan-co-the-dong-tien-dien-nuoc-bao-hiem-qua-vneid-5161195.html",
+    "published_at": "Tue, 29 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-29T01:00:00.000Z",
+    "thumbnail_blurhash": "L8F$k#Hqr9~8JY?E-;s:}fnS9j5F"
   }
 ]
