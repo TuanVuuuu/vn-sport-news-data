@@ -1,5 +1,5 @@
 {
-  "total_articles": 2900,
+  "total_articles": 2901,
   "files": [
     "chunk_1.json",
     "chunk_2.json",
@@ -29,7 +29,8 @@
     "chunk_26.json",
     "chunk_27.json",
     "chunk_28.json",
-    "chunk_29.json"
+    "chunk_29.json",
+    "chunk_30.json"
   ],
   "channel": {
     "title": "Pháp luật - VnExpress RSS",
@@ -38,7 +39,7 @@
     "copyright": "",
     "logo_url": "https://s.vnecdn.net/vnexpress/i/v20/logos/vne_logo_rss.png",
     "link": "https://vnexpress.net/rss/phap-luat.rss",
-    "last_updated": "Tue, 29 Dec 2026 10:51:19 +0700"
+    "last_updated": "Tue, 29 Dec 2026 12:41:34 +0700"
   },
-  "last_updated": "2026-12-29T05:51:16.188Z"
+  "last_updated": "2026-12-29T06:01:50.230Z"
 }
