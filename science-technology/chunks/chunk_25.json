@@ -544,5 +544,31 @@
     "published_at": "Tue, 29 Dec 2026 08:00:00 +0700",
     "createAt": "2026-12-29T01:00:00.000Z",
     "thumbnail_blurhash": "L36td;4SIoQT.AO@RjrW0dzr-BY3"
+  },
+  {
+    "id": "https://vnexpress.net/diem-nhan-cong-nghe-tren-thiet-bi-giai-tri-tai-nha-cua-samsung-5161229.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Điểm nhấn công nghệ trên thiết bị giải trí tại nhà của Samsung",
+    "description": "Từ TV đến loa thanh, các thiết bị Samsung trang bị loạt công nghệ tối ưu hình ảnh, âm thanh cho nhiều mục đích, được vinh danh ở nhiều giải thưởng.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/2026-micro-rgb-r95h-front-wall-5399-7964-1798469081.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=pZS9xRXa0mPBMrxwkYAlYQ",
+    "link": "https://vnexpress.net/diem-nhan-cong-nghe-tren-thiet-bi-giai-tri-tai-nha-cua-samsung-5161229.html",
+    "published_at": "Tue, 29 Dec 2026 09:00:00 +0700",
+    "createAt": "2026-12-29T02:00:00.000Z",
+    "thumbnail_blurhash": "LJCiQ_~AwH?F=_?F%0xZWXj[t7t6"
+  },
+  {
+    "id": "https://vnexpress.net/iphone-20-pro-co-the-rong-hon-va-pin-lon-hon-5161221.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "iPhone 20 Pro có thể rộng hơn và pin lớn hơn",
+    "description": "Bộ đôi iPhone kỷ niệm 20 năm được cho là sẽ tăng nhẹ chiều rộng thân máy, đồng thời nâng cấp dung lượng pin vượt mốc 4.288 và 5.567 mAh của thế hệ hiện tại.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/iphone-pro-nearly-edge-to-edge-5151-7429-1798465405.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=dkXaL94sCk-R4B3e-KX8WA",
+    "link": "https://vnexpress.net/iphone-20-pro-co-the-rong-hon-va-pin-lon-hon-5161221.html",
+    "published_at": "Tue, 29 Dec 2026 10:00:00 +0700",
+    "createAt": "2026-12-29T03:00:00.000Z",
+    "thumbnail_blurhash": "LjQJTExu_4%M-:kBR.af%Lj[M{WB"
   }
 ]
