@@ -1090,5 +1090,44 @@
     "published_at": "Wed, 30 Dec 2026 14:00:00 +0700",
     "createAt": "2026-12-30T07:00:00.000Z",
     "thumbnail_blurhash": "L,FtsBq]m,v#y?i_R5nir@ofi_bH"
+  },
+  {
+    "id": "https://vnexpress.net/sacombank-sbj-gioi-thieu-bo-qua-tet-ket-hop-nhan-bac-va-bao-li-xi-5161827.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Sacombank-SBJ giới thiệu bộ quà Tết kết hợp nhẫn bạc và bao lì xì",
+    "description": "Nhẫn bạc Kim-Phúc-Lộc của Sacombank-SBJ có hai trọng lượng 0,5 chỉ và một chỉ, đi kèm bao lì xì mang hình tượng linh vật Đinh Mùi, phù hợp làm quà Tết.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/30/img-1798613593-2607-1798613676.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=hHVgynTrVl_V9xeJ7XP6kA",
+    "link": "https://vnexpress.net/sacombank-sbj-gioi-thieu-bo-qua-tet-ket-hop-nhan-bac-va-bao-li-xi-5161827.html",
+    "published_at": "Wed, 30 Dec 2026 15:00:00 +0700",
+    "createAt": "2026-12-30T08:00:00.000Z",
+    "thumbnail_blurhash": "LDOVMp|B3FO[19veMJE-19H=]zEn"
+  },
+  {
+    "id": "https://vnexpress.net/loat-ngan-hang-doi-mat-rui-ro-an-ninh-mang-5161243.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Loạt ngân hàng đối mặt rủi ro an ninh mạng",
+    "description": "Woori Bank Việt Nam vừa dừng dịch vụ Internet Banking cá nhân, nối dài danh sách nhà băng bảo trì, siết hoạt động trực tuyến trước các sự cố an ninh mạng.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/woori-bank-vietnam-1798475452-9353-1798475619.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=CC_xAG_nCgeILl19hKEdyg",
+    "link": "https://vnexpress.net/loat-ngan-hang-doi-mat-rui-ro-an-ninh-mang-5161243.html",
+    "published_at": "Wed, 30 Dec 2026 15:34:25 +0700",
+    "createAt": "2026-12-30T08:34:25.000Z",
+    "thumbnail_blurhash": "LgL#@ENeNt?b_NbFNIoeWBS5afRQ"
+  },
+  {
+    "id": "https://vnexpress.net/msb-trien-khai-chuoi-hoat-dong-gioi-thieu-the-m-wave-toi-chu-ho-kinh-doanh-5161850.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "MSB triển khai chuỗi hoạt động giới thiệu thẻ M.Wave tới chủ hộ kinh doanh",
+    "description": "MSB triển khai chuỗi hoạt động M.Wave Tours: livestream, roadshow tư vấn trực tiếp tại nhiều chi nhánh trên toàn quốc nhằm giới thiệu thẻ tín dụng M.Wave cùng các giải pháp tài chính ưu đãi tới hộ kinh doanh.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/30/msb-1798615603-8855-1798615660.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=uG7Y6ob0d3TYSGRg36Es2w",
+    "link": "https://vnexpress.net/msb-trien-khai-chuoi-hoat-dong-gioi-thieu-the-m-wave-toi-chu-ho-kinh-doanh-5161850.html",
+    "published_at": "Wed, 30 Dec 2026 16:00:00 +0700",
+    "createAt": "2026-12-30T09:00:00.000Z",
+    "thumbnail_blurhash": "LDHT%BMJ1H4n_M4n^+,@3p9Z$+Ip"
   }
 ]
