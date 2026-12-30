@@ -752,5 +752,31 @@
     "published_at": "Wed, 30 Dec 2026 13:51:45 +0700",
     "createAt": "2026-12-30T06:51:45.000Z",
     "thumbnail_blurhash": "LKJHOIs;xwb|Uan#S9spiGV@bLng"
+  },
+  {
+    "id": "https://vnexpress.net/spacex-muon-trien-khai-605-ve-tinh-phu-song-mat-trang-5161798.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "SpaceX muốn triển khai 605 vệ tinh phủ sóng Mặt Trăng",
+    "description": "Mạng lưới vệ tinh Lunarlink trên quỹ đạo Mặt Trăng sẽ hỗ trợ liên lạc với tàu vũ trụ và tăng cường an toàn cho hoạt động thám hiểm.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/VNEMoon-1798606658-4388-1798606866.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=is82cZ-JDnlYcADtybpoJA",
+    "link": "https://vnexpress.net/spacex-muon-trien-khai-605-ve-tinh-phu-song-mat-trang-5161798.html",
+    "published_at": "Wed, 30 Dec 2026 15:00:00 +0700",
+    "createAt": "2026-12-30T08:00:00.000Z",
+    "thumbnail_blurhash": "LA7-Zw00~q9Ff6ofM{-;9F?b9G%M"
+  },
+  {
+    "id": "https://vnexpress.net/doanh-nghiep-co-the-vay-von-dua-tren-tai-san-tri-tue-5161842.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Doanh nghiệp có thể vay vốn dựa trên tài sản trí tuệ",
+    "description": "Bộ Khoa học và Công nghệ công bố hai giải pháp hỗ trợ vốn cho doanh nghiệp đổi mới công nghệ, trong đó lần đầu áp dụng với tài sản trí tuệ.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/tai-chinh-1798617630-1326-1798617653.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=kdOjoVvLEyNGzKkrYVwG3g",
+    "link": "https://vnexpress.net/doanh-nghiep-co-the-vay-von-dua-tren-tai-san-tri-tue-5161842.html",
+    "published_at": "Wed, 30 Dec 2026 15:22:29 +0700",
+    "createAt": "2026-12-30T08:22:29.000Z",
+    "thumbnail_blurhash": "LgCIRvyZGcrp%joGRVj;s,oIWnf,"
   }
 ]
