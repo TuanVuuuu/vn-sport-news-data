@@ -778,5 +778,31 @@
     "published_at": "Wed, 30 Dec 2026 20:18:06 +0700",
     "createAt": "2026-12-30T13:18:06.000Z",
     "thumbnail_blurhash": "LSLFH[%L.8%gyZxaRPWB?vxtIUae"
+  },
+  {
+    "id": "https://vnexpress.net/trai-nghiem-lich-su-ve-dem-tai-bao-tang-o-tp-hcm-5159999.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "Trải nghiệm lịch sử về đêm tại bảo tàng ở TP HCM",
+    "description": "Bảo tàng Chứng tích chiến tranh mở cửa ban đêm, kết hợp công nghệ 3D mapping và nghệ thuật thực cảnh để tái hiện lịch sử, thu hút đông khách trải nghiệm.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/baotangngang-1798163828-7669-1798163901.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=LnLAfhm5LU5Uq6rXYz8w3Q",
+    "link": "https://vnexpress.net/trai-nghiem-lich-su-ve-dem-tai-bao-tang-o-tp-hcm-5159999.html",
+    "published_at": "Wed, 30 Dec 2026 20:23:55 +0700",
+    "createAt": "2026-12-30T13:23:55.000Z",
+    "thumbnail_blurhash": "LB8gz29*9Z^#JG%jkEISJCs?j_tl"
+  },
+  {
+    "id": "https://vnexpress.net/chi-tieu-hoc-phi-dai-hoc-khoa-hoc-xa-hoi-va-nhan-van-ussh-nam-2027-chi-tiet-nhat-5161997.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "ĐH Khoa học Xã hội và Nhân văn Hà Nội tăng học phí",
+    "description": "Trường Đại học Khoa học Xã hội và Nhân văn (USSH) dự kiến giảm chỉ tiêu tuyển sinh, còn học phí với tân sinh viên là 22-38 triệu đồng, tăng so với hiện tại.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/wm1-wm1-hgn03160-1798632377-4593-1798632501.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=LFDfqWgRUNwbfT4KiekWcw",
+    "link": "https://vnexpress.net/chi-tieu-hoc-phi-dai-hoc-khoa-hoc-xa-hoi-va-nhan-van-ussh-nam-2027-chi-tiet-nhat-5161997.html",
+    "published_at": "Wed, 30 Dec 2026 20:30:00 +0700",
+    "createAt": "2026-12-30T13:30:00.000Z",
+    "thumbnail_blurhash": "L8H-Mj%%01JP7}j_-P-A0hR.#kM_"
   }
 ]
