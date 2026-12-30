@@ -232,5 +232,57 @@
     "published_at": "Wed, 30 Dec 2026 10:30:00 +0700",
     "createAt": "2026-12-30T03:30:00.000Z",
     "thumbnail_blurhash": "LWJI^is??^%h?^Mdngo}x]IAVsxv"
+  },
+  {
+    "id": "https://vnexpress.net/thu-nghiem-kiem-tra-nang-luc-hanh-nghe-bac-si-tren-may-tinh-5161722.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Thử nghiệm kiểm tra năng lực hành nghề bác sĩ trên máy tính",
+    "description": "Hội đồng Y khoa Quốc gia diễn tập đánh giá năng lực hành nghề bác sĩ trên máy tính tại Đại học Y Hà Nội ngày 30/12, chạy thử hệ thống trước kỳ kiểm tra chính thức đầu tiên vào tháng 3/2027.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/30/233a2947-1798599414-7304-1798599438.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=EFuJbutXcEVLe9mSZlUSGg",
+    "link": "https://vnexpress.net/thu-nghiem-kiem-tra-nang-luc-hanh-nghe-bac-si-tren-may-tinh-5161722.html",
+    "published_at": "Wed, 30 Dec 2026 10:59:47 +0700",
+    "createAt": "2026-12-30T03:59:47.000Z",
+    "thumbnail_blurhash": "LXHVSTt,I.o}.T%gt6t8%0V[V_xa"
+  },
+  {
+    "id": "https://vnexpress.net/cach-cham-soc-mat-sau-mo-can-5161740.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Cách chăm sóc mắt sau mổ cận",
+    "description": "Dùng thuốc nhỏ mắt theo chỉ định của bác sĩ, bảo vệ mắt khỏi chấn thương và tái khám định kỳ giúp duy trì kết quả phẫu thuật, phát hiện sớm thay đổi khúc xạ.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/30/adeno-1798601099-5283-1798601106.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=ZroHOCILtTVC1jDUg__zEw",
+    "link": "https://vnexpress.net/cach-cham-soc-mat-sau-mo-can-5161740.html",
+    "published_at": "Wed, 30 Dec 2026 11:00:00 +0700",
+    "createAt": "2026-12-30T04:00:00.000Z",
+    "thumbnail_blurhash": "LHLXGH8wD%?b~qIWM{-:4n%MbE%M"
+  },
+  {
+    "id": "https://vnexpress.net/an-yen-mach-thay-com-co-giup-dieu-hoa-mo-mau-5161728.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Ăn yến mạch thay cơm có giúp điều hòa mỡ máu?",
+    "description": "Yến mạch thay cơm trắng có thể giúp giảm cholesterol và cải thiện mỡ máu, đúng không? Người bị mỡ máu cao nên ăn yến mạch như thế nào? (Hải Yến, TP HCM)",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/30/image001-1798599813-1291-1798599826.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=O8ViIiIetLxYSIpcgonR-g",
+    "link": "https://vnexpress.net/an-yen-mach-thay-com-co-giup-dieu-hoa-mo-mau-5161728.html",
+    "published_at": "Wed, 30 Dec 2026 11:00:00 +0700",
+    "createAt": "2026-12-30T04:00:00.000Z",
+    "thumbnail_blurhash": "LEI;^gwu_3Nh~p?GxbV_?ubc9Fr;"
+  },
+  {
+    "id": "https://vnexpress.net/san-phu-bang-huyet-sau-sinh-con-thu-5-5159955.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Sản phụ băng huyết sau sinh con thứ 5",
+    "description": "Sản phụ 40 tuổi, bị đờ tử cung gây băng huyết sau sinh con thứ 5, được bác sĩ cầm máu kịp thời.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/25/image001-1798158527-5784-1798158713.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=kxWqY-IUYvSnJta-E6croQ",
+    "link": "https://vnexpress.net/san-phu-bang-huyet-sau-sinh-con-thu-5-5159955.html",
+    "published_at": "Wed, 30 Dec 2026 11:00:00 +0700",
+    "createAt": "2026-12-30T04:00:00.000Z",
+    "thumbnail_blurhash": "LDGu^3~XA1Xp?jMxrq$yI7oyIVI8"
   }
 ]
