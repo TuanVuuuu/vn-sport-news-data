@@ -245,5 +245,57 @@
     "published_at": "Wed, 30 Dec 2026 12:00:52 +0700",
     "createAt": "2026-12-30T05:00:52.000Z",
     "thumbnail_blurhash": "LZINdAxC={%2}?t6R*R--5S5NIRk"
+  },
+  {
+    "id": "https://vnexpress.net/loat-oto-ngung-ban-o-viet-nam-2026-5161741.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Loạt ôtô ngừng bán ở Việt Nam 2026",
+    "description": "Hàng loạt cái tên như Toyota Altis, Honda Accord, Wuling mini EV, MG RX5, GAC M6 Pro không còn nhập về bản mới trong 2026.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/wm1-wm1-xengungban2026vnexpress-17-8637-6657-1798609215.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=umr1yAWFRjLHQfSUfCrXSQ",
+    "link": "https://vnexpress.net/loat-oto-ngung-ban-o-viet-nam-2026-5161741.html",
+    "published_at": "Wed, 30 Dec 2026 13:36:43 +0700",
+    "createAt": "2026-12-30T06:36:43.000Z",
+    "thumbnail_blurhash": "LAEfi]GY00~WQ=rWD%%M-YW9IqxH"
+  },
+  {
+    "id": "https://vnexpress.net/bentley-tim-chat-am-cho-ky-nguyen-dien-hoa-5161427.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Bentley tìm chất âm cho kỷ nguyên điện hóa",
+    "description": "Thay vì mô phỏng tiếng động cơ đốt trong, Bentley tìm đến âm nhạc, nghệ thuật chế tác thủ công để xây dựng âm thanh, kết nối người lái với xe thuần điện đầu tiên của hãng.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/f59f31dee3844f23b7b9cc85bd13bd-6520-9005-1798614802.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=W2nJmH343gK5QvlvLRoPyg",
+    "link": "https://vnexpress.net/bentley-tim-chat-am-cho-ky-nguyen-dien-hoa-5161427.html",
+    "published_at": "Wed, 30 Dec 2026 14:00:00 +0700",
+    "createAt": "2026-12-30T07:00:00.000Z",
+    "thumbnail_blurhash": "L+IY2z%2s.s:_NkCbFbISjRkbGa#"
+  },
+  {
+    "id": "https://vnexpress.net/duoc-canh-bao-nguoi-phu-nu-van-co-di-xe-may-nguoc-chieu-5161669.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Được cảnh báo, người phụ nữ vẫn cố đi xe máy ngược chiều",
+    "description": "Ở làn đường cho phép ôtô đi tốc độ tối đa xuất hiện một người phụ nữ đi xe máy ngược chiều, hôm 29/12 tại địa phận Thái Hà.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/0fbe741fe41e4209a763d7afb4b86a-7258-2512-1798594599.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=DPmlyo0RyOPx4JfsGvJsow&t=image",
+    "link": "https://vnexpress.net/duoc-canh-bao-nguoi-phu-nu-van-co-di-xe-may-nguoc-chieu-5161669.html",
+    "published_at": "Wed, 30 Dec 2026 14:57:05 +0700",
+    "createAt": "2026-12-30T07:57:05.000Z",
+    "thumbnail_blurhash": "LaDJR~E2WBt6~oIqj[s:_2M}axoe"
+  },
+  {
+    "id": "https://vnexpress.net/vinfast-uu-dai-oto-dien-den-9-truoc-khi-ket-thuc-nam-5161849.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "VinFast ưu đãi ôtô điện đến 9% trước khi kết thúc năm",
+    "description": "Người mua ôtô điện VinFast đủ điều kiện được hỗ trợ đến 9% giá niêm yết, tặng bảo hiểm vật chất và tiếp cận chính sách trả góp đến hết ngày 31/12.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/a2-1798615377-9975-1798615429.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ESjGccJmkGG8AzO9MHSaaA",
+    "link": "https://vnexpress.net/vinfast-uu-dai-oto-dien-den-9-truoc-khi-ket-thuc-nam-5161849.html",
+    "published_at": "Wed, 30 Dec 2026 15:00:00 +0700",
+    "createAt": "2026-12-30T08:00:00.000Z",
+    "thumbnail_blurhash": "L~JRz7RjR*og_4a}WCofNbt7j[fQ"
   }
 ]
