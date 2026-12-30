@@ -661,5 +661,31 @@
     "published_at": "Wed, 30 Dec 2026 16:55:36 +0700",
     "createAt": "2026-12-30T09:55:36.000Z",
     "thumbnail_blurhash": "L4AvnK}[000L010e^+}[Ek%K-nD*"
+  },
+  {
+    "id": "https://vnexpress.net/trang-phuc-tet-lay-cam-hung-tu-hoi-hoa-claude-monet-5161394.html",
+    "category_id": "entertainment",
+    "category_name": "Giải trí",
+    "source": "VnExpress",
+    "title": "Trang phục Tết lấy cảm hứng từ hội họa Claude Monet",
+    "description": "Nhà thiết kế Đỗ Long chọn vẻ đẹp của những khu vườn xuân trong tranh danh họa Claude Monet để sáng tạo bộ sưu tập Tết Đinh Mùi.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/29/BST-Yen-xuan-vien-cua-Do-Long-18-top-1-1798517893.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=WWbF7FP4jZMF0CfrJrVQIQ",
+    "link": "https://vnexpress.net/trang-phuc-tet-lay-cam-hung-tu-hoi-hoa-claude-monet-5161394.html",
+    "published_at": "Wed, 30 Dec 2026 18:30:00 +0700",
+    "createAt": "2026-12-30T11:30:00.000Z",
+    "thumbnail_blurhash": "L9C=o9O@X-~Clnofs;?a_1Me-Ux["
+  },
+  {
+    "id": "https://vnexpress.net/phim-viet-nam-2027-the-loai-nao-len-ngoi-5161422.html",
+    "category_id": "entertainment",
+    "category_name": "Giải trí",
+    "source": "VnExpress",
+    "title": "Phim Việt năm 2027: Thể loại nào lên ngôi?",
+    "description": "Dòng lịch sử, chiến tranh được dự báo chiếm lĩnh điện ảnh Việt 2027, còn thể loại kinh dị là ẩn số của cuộc đua \"trăm tỷ\" ở phòng vé.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/30/dac-cong-rung-sac-jpeg-1798613-8494-1640-1798613972.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=corgA7rhmxF_rBXQALt-Tg",
+    "link": "https://vnexpress.net/phim-viet-nam-2027-the-loai-nao-len-ngoi-5161422.html",
+    "published_at": "Wed, 30 Dec 2026 18:55:12 +0700",
+    "createAt": "2026-12-30T11:55:12.000Z",
+    "thumbnail_blurhash": "L39@bJ^j00CR%yr_QmRi01%L~BMf"
   }
 ]
