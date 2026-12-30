@@ -674,5 +674,70 @@
     "published_at": "Wed, 30 Dec 2026 07:15:49 +0700",
     "createAt": "2026-12-30T00:15:49.000Z",
     "thumbnail_blurhash": "LbHe,?x^.TogGdo}%$W=%gs:X8tR"
+  },
+  {
+    "id": "https://vnexpress.net/va-nhau-giua-san-bay-hai-tiem-kich-f-16-my-chay-du-doi-5161628.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Va nhau giữa sân bay, hai tiêm kích F-16 Mỹ cháy dữ dội",
+    "description": "Hai tiêm kích F-16 va chạm khi đang di chuyển trên đường lăn sân bay Arizona, gây cháy và buộc phi công bỏ máy bay thoát hiểm.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/f16-1798588759-9277-1798588885.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=ixZQibwf27vU0g0RGWMP1Q",
+    "link": "https://vnexpress.net/va-nhau-giua-san-bay-hai-tiem-kich-f-16-my-chay-du-doi-5161628.html",
+    "published_at": "Wed, 30 Dec 2026 07:15:49 +0700",
+    "createAt": "2026-12-30T00:15:49.000Z",
+    "thumbnail_blurhash": "LbHe,?x^.TogGdo}%$W=%gs:X8tR"
+  },
+  {
+    "id": "https://vnexpress.net/vung-vinh-tra-gia-vi-dat-cuoc-vao-ong-trump-5161033.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Vùng Vịnh trả giá vì đặt cược vào ông Trump",
+    "description": "Từng nồng nhiệt đón ông Trump, các nước vùng Vịnh giờ đây phải trả giá bằng cả bất ổn an ninh từ Iran lẫn các cuộc điều tra tại Mỹ.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/AFP-20251119-84JG4JN-v2-HighRe-6015-6509-1798445684.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=OS4vcnKG_7eVa1qCbmNh_Q",
+    "link": "https://vnexpress.net/vung-vinh-tra-gia-vi-dat-cuoc-vao-ong-trump-5161033.html",
+    "published_at": "Wed, 30 Dec 2026 08:04:48 +0700",
+    "createAt": "2026-12-30T01:04:48.000Z",
+    "thumbnail_blurhash": "LkC%2+EO$aI]xzoyj_WENes,S8sm"
+  },
+  {
+    "id": "https://vnexpress.net/washington-noi-lenh-cam-may-bay-thuong-mai-my-di-chuyen-qua-cuba-5161639.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Washington nới lệnh cấm máy bay thương mại Mỹ di chuyển qua Cuba",
+    "description": "FAA nới một phần lệnh cấm máy bay thương mại Mỹ bay qua không phận Cuba, nhưng nhiều hãng vẫn hủy chuyến vì lo ngại căng thẳng.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/jose-marti-jpeg-1798591690-8671-1798591963.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=gUYx7Q0EItVWA160cVlB-Q",
+    "link": "https://vnexpress.net/washington-noi-lenh-cam-may-bay-thuong-mai-my-di-chuyen-qua-cuba-5161639.html",
+    "published_at": "Wed, 30 Dec 2026 08:30:32 +0700",
+    "createAt": "2026-12-30T01:30:32.000Z",
+    "thumbnail_blurhash": "L7HB#k.ToY^*00%K9EIT4m--NgNG"
+  },
+  {
+    "id": "https://vnexpress.net/nga-lan-dau-tap-kich-ukraine-bang-ten-lua-kinzhal-sau-hon-nua-nam-5161626.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Nga 'lần đầu tập kích Ukraine bằng tên lửa Kinzhal' sau hơn nửa năm",
+    "description": "Nga phóng loạt tên lửa vào Ukraine trước lệnh ngừng bắn, dường như đã lần đầu khai hỏa tên lửa Kinzhal sau hơn 6 tháng.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/mig-1798596870-9354-1798596886.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=0pTT9Ve1Hm_8AsRiauz1Iw",
+    "link": "https://vnexpress.net/nga-lan-dau-tap-kich-ukraine-bang-ten-lua-kinzhal-sau-hon-nua-nam-5161626.html",
+    "published_at": "Wed, 30 Dec 2026 09:11:42 +0700",
+    "createAt": "2026-12-30T02:11:42.000Z",
+    "thumbnail_blurhash": "LG9um:nLMztpV{j@kBaeXrkZi@aI"
+  },
+  {
+    "id": "https://vnexpress.net/viet-nam-keu-goi-cham-dut-ngay-moi-cuoc-tan-cong-quan-su-vao-cuba-5161675.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Việt Nam kêu gọi chấm dứt ngay mọi cuộc tấn công quân sự vào Cuba",
+    "description": "Việt Nam quan ngại sâu sắc trước cuộc tấn công quân sự nhằm vào Cuba, kêu gọi nỗ lực ngăn xung đột leo thang tại cuộc họp của Hội đồng Bảo an LHQ.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/cats-1798597725-7498-1798597737.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=9N5_3A4lJOwLO11g0ttzrg",
+    "link": "https://vnexpress.net/viet-nam-keu-goi-cham-dut-ngay-moi-cuoc-tan-cong-quan-su-vao-cuba-5161675.html",
+    "published_at": "Wed, 30 Dec 2026 09:27:45 +0700",
+    "createAt": "2026-12-30T02:27:45.000Z",
+    "thumbnail_blurhash": "L8CG4F%KOqMa4;NJD%NGzTK0={~X"
   }
 ]
