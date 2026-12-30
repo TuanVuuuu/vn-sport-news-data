@@ -791,5 +791,31 @@
     "published_at": "Wed, 30 Dec 2026 00:01:00 +0700",
     "createAt": "2026-12-29T17:01:00.000Z",
     "thumbnail_blurhash": "LOP5lx%M00v|~DRORWx^-DV[rrbc"
+  },
+  {
+    "id": "https://vnexpress.net/dao-hang-tom-gon-o-ca-dong-5161084.html",
+    "category_id": "relax",
+    "category_name": "Thư giãn",
+    "source": "VnExpress",
+    "title": "Đào hang tóm gọn ổ cá đồng",
+    "description": "Chiếc xô đã lưng lửng cá nhưng bàn tay vẫn miệt mài moi sâu vào hang bùn. Càng lần xuống, \"kho báu\" bên trong càng khiến dân mạng ngỡ ngàng.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/29/5b4dac0c97c0422daa79eea8545e74-8436-6264-1798532813.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=qE4mVyAWXC84FT0fW3Pvgg&t=image",
+    "link": "https://vnexpress.net/dao-hang-tom-gon-o-ca-dong-5161084.html",
+    "published_at": "Wed, 30 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-30T01:00:00.000Z",
+    "thumbnail_blurhash": "LCHxZ@~q_NtQD%~WtRtR-VRjNG%M"
+  },
+  {
+    "id": "https://vnexpress.net/cai-gi-nam-thi-ngan-dung-lai-dai-ra-5161302.html",
+    "category_id": "relax",
+    "category_name": "Thư giãn",
+    "source": "VnExpress",
+    "title": "Cái gì nằm thì ngắn, đứng lại dài ra?",
+    "description": "Một vật quen thuộc luôn ở bên bạn có thể thay đổi độ dài tùy tư thế. Bạn có đoán được đó là gì?",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/29/gemini-generated-image-1798527-9011-6853-1798528165.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=5dqDMeEKypujt7P22XtcaA",
+    "link": "https://vnexpress.net/cai-gi-nam-thi-ngan-dung-lai-dai-ra-5161302.html",
+    "published_at": "Wed, 30 Dec 2026 08:50:22 +0700",
+    "createAt": "2026-12-30T01:50:22.000Z",
+    "thumbnail_blurhash": "LKON5t~WV?~q-;%MM{tRnzjXM|oz"
   }
 ]
