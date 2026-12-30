@@ -1025,5 +1025,31 @@
     "published_at": "Wed, 30 Dec 2026 08:06:56 +0700",
     "createAt": "2026-12-30T01:06:56.000Z",
     "thumbnail_blurhash": "L3DcEr00?v~V0000_2~U00_300D="
+  },
+  {
+    "id": "https://vnexpress.net/tai-san-tren-san-chung-khoan-cua-cac-ty-phu-viet-the-nao-nam-nay-5161566.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Tài sản trên sàn chứng khoán của các tỷ phú Việt thế nào năm nay",
+    "description": "Năm nay, 5 tỷ phú Việt Nam đã ghi nhận tài sản giảm, trong khi các thành viên trong gia đình ông Phạm Nhật Vượng vẫn tăng hơn chục tỷ USD.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/29/screenshot-1798540515-6693-1798540555.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=umlVltDgBdG_gyVllmWRIg",
+    "link": "https://vnexpress.net/tai-san-tren-san-chung-khoan-cua-cac-ty-phu-viet-the-nao-nam-nay-5161566.html",
+    "published_at": "Wed, 30 Dec 2026 06:30:00 +0700",
+    "createAt": "2026-12-29T23:30:00.000Z",
+    "thumbnail_blurhash": "LhNmH6T0~p$i_MnOIobv.7ozoMjZ"
+  },
+  {
+    "id": "https://vnexpress.net/usd-so-dang-lan-luot-bitcoin-5161685.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "'USD số' đang lấn lướt Bitcoin",
+    "description": "USDT duy trì tỷ trọng trên 9% tổng vốn hóa thị trường tiền số trong 27 ngày liên tiếp, mức chưa từng có, trở thành lực cản đối với Bitcoin.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/30/dlnirejkzrjnxlsrzkbifb4wmi-179-5424-6190-1798596472.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=tQdFeCnHvOLFePF-vTVOnA",
+    "link": "https://vnexpress.net/usd-so-dang-lan-luot-bitcoin-5161685.html",
+    "published_at": "Wed, 30 Dec 2026 10:33:07 +0700",
+    "createAt": "2026-12-30T03:33:07.000Z",
+    "thumbnail_blurhash": "LGHwJbMw~V-U^*t7xF-oJB%2M{%1"
   }
 ]
