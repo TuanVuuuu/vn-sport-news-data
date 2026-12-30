@@ -713,5 +713,31 @@
     "published_at": "Wed, 30 Dec 2026 10:57:31 +0700",
     "createAt": "2026-12-30T03:57:31.000Z",
     "thumbnail_blurhash": "LJ563%V}pMkubeS7bejJRMn}jCn#"
+  },
+  {
+    "id": "https://vnexpress.net/vinmotion-nhan-giai-thuong-nho-cong-nghe-dieu-khien-robot-xuyen-luc-dia-5161578.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "VinMotion nhận giải thưởng nhờ công nghệ điều khiển robot xuyên lục địa",
+    "description": "VinMotion giành giải tại hội nghị quốc tế Humanoids 2026 sau màn trình diễn điều khiển toàn thân robot hình người theo thời gian thực từ Việt Nam đến Mỹ.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/1-1798607136-5875-1798607189.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=uqeOrOppLjMpXRyXdal07Q",
+    "link": "https://vnexpress.net/vinmotion-nhan-giai-thuong-nho-cong-nghe-dieu-khien-robot-xuyen-luc-dia-5161578.html",
+    "published_at": "Wed, 30 Dec 2026 12:30:00 +0700",
+    "createAt": "2026-12-30T05:30:00.000Z",
+    "thumbnail_blurhash": "L7Ac;_r-9#I^~XxZXUXU~TNNSjoz"
+  },
+  {
+    "id": "https://vnexpress.net/ky-su-anthropic-xin-loi-vi-thu-nghiem-giong-phan-mem-gian-diep-5161779.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Kỹ sư Anthropic xin lỗi vì thử nghiệm giống 'phần mềm gián điệp'",
+    "description": "Kỹ sư Anthropic nhận sai sau khi công ty âm thầm thử nghiệm thu thập dữ liệu trên ứng dụng Claude dành cho máy tính mà người dùng không hay biết.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/afp20260213hljmbarrere3058962v-9640-1640-1798605300.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=bw4CzyVUPNLzjwG7n7fAeQ",
+    "link": "https://vnexpress.net/ky-su-anthropic-xin-loi-vi-thu-nghiem-giong-phan-mem-gian-diep-5161779.html",
+    "published_at": "Wed, 30 Dec 2026 12:39:24 +0700",
+    "createAt": "2026-12-30T05:39:24.000Z",
+    "thumbnail_blurhash": "LlIrBDxu0KWW~qj]RPt7j[ofofWB"
   }
 ]
