@@ -1168,5 +1168,31 @@
     "published_at": "Wed, 30 Dec 2026 00:00:00 +0700",
     "createAt": "2026-12-29T17:00:00.000Z",
     "thumbnail_blurhash": "LSD9-xxcRjtQ_3t9ozt1?dRkoJxu"
+  },
+  {
+    "id": "https://vnexpress.net/quan-pho-ngay-ban-150-con-vit-quay-o-lang-son-5161330.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "Quán phở ngày bán 150 con vịt quay ở Lạng Sơn",
+    "description": "Mở từ năm 1980, quán Hải Xồm hút khách với vịt quay ướp lá mắc mật theo công thức gia đình, giờ cao điểm thường kín chỗ cả hai tầng.",
+    "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2026/12/29/vi-t-1798546390.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=IyaOXVoJw1t-LZyk9OsFnA",
+    "link": "https://vnexpress.net/quan-pho-ngay-ban-150-con-vit-quay-o-lang-son-5161330.html",
+    "published_at": "Wed, 30 Dec 2026 07:00:00 +0700",
+    "createAt": "2026-12-30T00:00:00.000Z",
+    "thumbnail_blurhash": "LGHBi700BV_N.9I:ic?vyDoexajG"
+  },
+  {
+    "id": "https://vnexpress.net/14-trieu-dong-moi-nguoi-di-thai-lan-hay-phu-quoc-dip-tet-5161115.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "14 triệu đồng mỗi người, đi Thái Lan hay Phú Quốc dịp Tết?",
+    "description": "Chuyến 4 ngày dịp Tết 2027 từ Hà Nội đến Bangkok có chi phí khoảng 13,9 triệu đồng mỗi người, Phú Quốc 14,3 triệu đồng, theo tính toán của đơn vị lữ hành.",
+    "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2026/12/28/phu-quoc-1798447636-7401-1798447873.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=q44yyrgXIu-Tblg4OGZ2fw",
+    "link": "https://vnexpress.net/14-trieu-dong-moi-nguoi-di-thai-lan-hay-phu-quoc-dip-tet-5161115.html",
+    "published_at": "Wed, 30 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-30T01:00:00.000Z",
+    "thumbnail_blurhash": "LZHwcK%2xB-U};NHoeWAwGRknie."
   }
 ]
