@@ -648,5 +648,31 @@
     "published_at": "Wed, 30 Dec 2026 07:00:00 +0700",
     "createAt": "2026-12-30T00:00:00.000Z",
     "thumbnail_blurhash": "LOB#PRIW8{rq?wRiH;xab|xaRPRO"
+  },
+  {
+    "id": "https://vnexpress.net/vi-sao-giao-dich-khoa-hoc-cong-nghe-o-viet-nam-con-it-5161561.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Vì sao giao dịch khoa học công nghệ ở Việt Nam còn ít?",
+    "description": "Nhiều sản phẩm đưa lên sàn giao dịch chưa đủ độ hoàn thiện, thiếu cơ chế định giá và chưa kết nối hiệu quả với nhu cầu doanh nghiệp, khiến hiệu quả thương mại hóa thấp.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/29/2aobor34wlckgptbtumegccdglmyyj-3844-5667-1798542650.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=-a46ZwisykfxCpXXLhXNCw",
+    "link": "https://vnexpress.net/vi-sao-giao-dich-khoa-hoc-cong-nghe-o-viet-nam-con-it-5161561.html",
+    "published_at": "Wed, 30 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-30T01:00:00.000Z",
+    "thumbnail_blurhash": "LSEy_VpfMxRpt.S*VXxDWZNInix]"
+  },
+  {
+    "id": "https://vnexpress.net/bac-si-dung-ai-mo-noi-soi-lay-u-nao-qua-duong-mui-5161209.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Bác sĩ dùng AI mổ nội soi, lấy u não qua đường mũi",
+    "description": "Ông Hoàng, 63 tuổi, tái phát u não lần ba, sẹo - xơ dính gây \"mù\" phẫu trường, được bác sĩ Bệnh viện Tâm Anh dùng hệ thống nội soi với AI dẫn đường, lấy trọn khối u qua đường mũi.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/29/3-1798510805-5253-1798511561.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=RUadGrLRzOJFtHbhxU-WDg",
+    "link": "https://vnexpress.net/bac-si-dung-ai-mo-noi-soi-lay-u-nao-qua-duong-mui-5161209.html",
+    "published_at": "Wed, 30 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-30T01:00:00.000Z",
+    "thumbnail_blurhash": "LpJb%P=_sq$|~AWBNGWG%1bxjrax"
   }
 ]
