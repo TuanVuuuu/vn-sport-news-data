@@ -1,3 +1,56 @@
 {
-  "featured": []
+  "featured": [
+    {
+      "id": "https://vnexpress.net/nam-sinh-xay-dung-vo-oa-nhan-thuong-150-trieu-dong-5161599.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Nam sinh Xây dựng vỡ òa nhận thưởng 150 triệu đồng",
+      "description": "Được đánh giá là \"xuất sắc của xuất sắc\", Nguyễn Việt Hùng vỡ òa khi nhận giải thưởng 150 triệu đồng của Trường Đại học Xây dựng Hà Nội - kỷ lục với sinh viên phía Bắc.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/29/wm1-wm1-e5c5b41f-dadec64-be2da03b8-7008-1260-1798560484.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=jo_RwkX6ZZCsbi1YSC4UAg",
+      "link": "https://vnexpress.net/nam-sinh-xay-dung-vo-oa-nhan-thuong-150-trieu-dong-5161599.html",
+      "published_at": "Wed, 30 Dec 2026 00:02:00 +0700",
+      "createAt": "2026-12-29T17:02:00.000Z",
+      "thumbnail_blurhash": "LIECkm%i0=RjEYIq-;${M^%1xH9z"
+    },
+    {
+      "id": "https://vnexpress.net/the-kho-cua-nguoi-di-van-dong-sinh-them-con-5160243.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Thế khó của người đi vận động sinh thêm con",
+      "description": "Gõ cửa căn phòng trọ chật hẹp của đôi vợ chồng trẻ để vận động sinh thêm, bà Lê Thị Phi khựng lại, không biết mở lời ra sao.",
+      "thumbnail_url": "https://vcdn1-giadinh.vnecdn.net/2026/12/29/1798190941185adccdd496593a8975-6142-7845-1798521597.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=n-e2eDCtnqJtk3Ql1gWu4Q",
+      "link": "https://vnexpress.net/the-kho-cua-nguoi-di-van-dong-sinh-them-con-5160243.html",
+      "published_at": "Wed, 30 Dec 2026 06:28:00 +0700",
+      "createAt": "2026-12-29T23:28:00.000Z",
+      "thumbnail_blurhash": "LEF=gaMN0N-gkXDi.8tRThxTxS4q"
+    },
+    {
+      "id": "https://vnexpress.net/bo-y-te-khuyen-cao-tam-soat-dai-thao-duong-tu-35-tuoi-5161588.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Bộ Y tế khuyến cáo tầm soát đái tháo đường từ 35 tuổi",
+      "description": "Bộ Y tế khuyến cáo nười trưởng thành không có triệu chứng hay yếu tố nguy cơ đặc biệt nên xét nghiệm phát hiện đái tháo đường từ 35 tuổi, sớm hơn 10 năm so với trước.",
+      "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/29/td5-1798548528-7824-1798548586.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=fVMnQIaP-Gv4rUm-gF0JFg",
+      "link": "https://vnexpress.net/bo-y-te-khuyen-cao-tam-soat-dai-thao-duong-tu-35-tuoi-5161588.html",
+      "published_at": "Wed, 30 Dec 2026 07:00:00 +0700",
+      "createAt": "2026-12-30T00:00:00.000Z",
+      "thumbnail_blurhash": "LYEyVyD%9FV@~qM_D%RjtRagRjRj"
+    },
+    {
+      "id": "https://vnexpress.net/quan-pho-ngay-ban-150-con-vit-quay-o-lang-son-5161330.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Quán phở ngày bán 150 con vịt quay ở Lạng Sơn",
+      "description": "Mở từ năm 1980, quán Hải Xồm hút khách với vịt quay ướp lá mắc mật theo công thức gia đình, giờ cao điểm thường kín chỗ cả hai tầng.",
+      "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2026/12/29/vi-t-1798546390.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=IyaOXVoJw1t-LZyk9OsFnA",
+      "link": "https://vnexpress.net/quan-pho-ngay-ban-150-con-vit-quay-o-lang-son-5161330.html",
+      "published_at": "Wed, 30 Dec 2026 07:00:00 +0700",
+      "createAt": "2026-12-30T00:00:00.000Z",
+      "thumbnail_blurhash": "LGHBi700BV_N.9I:ic?vyDoexajG"
+    }
+  ]
 }
