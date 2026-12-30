@@ -1,5 +1,5 @@
 {
-  "total_articles": 48916,
+  "total_articles": 48932,
   "files": [
     "chunk_1.json",
     "chunk_2.json",
@@ -499,7 +499,7 @@
     "copyright": "",
     "logo_url": "https://s.vnecdn.net/vnexpress/i/v20/logos/vne_logo_rss.png",
     "link": "https://vnexpress.net/rss/tin-moi-nhat.rss",
-    "last_updated": "Wed, 30 Dec 2026 10:10:55 +0700"
+    "last_updated": "Wed, 30 Dec 2026 12:10:59 +0700"
   },
-  "last_updated": "2026-12-30T05:10:59.797Z"
+  "last_updated": "2026-12-30T05:21:13.281Z"
 }
