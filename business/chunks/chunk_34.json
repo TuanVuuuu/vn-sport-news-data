@@ -1194,5 +1194,31 @@
     "published_at": "Wed, 30 Dec 2026 20:00:00 +0700",
     "createAt": "2026-12-30T13:00:00.000Z",
     "thumbnail_blurhash": "LFI5YyMxyC4npyI8Ot=sxo4:NYoz"
+  },
+  {
+    "id": "https://vnexpress.net/gioi-dau-tu-san-tim-doanh-nghiep-tang-nang-suat-nho-ai-5161958.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Giới đầu tư săn tìm doanh nghiệp tăng năng suất nhờ AI",
+    "description": "Sau cơn sốt chip và trung tâm dữ liệu, giới đầu tư được dự báo sẽ săn tìm các doanh nghiệp dùng AI để thực sự giảm chi phí, tăng lợi nhuận.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/30/dsc00678-jpg-1798625229-6232-1798625682.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Q7kQyZ0JtJUGrHnz940RAg",
+    "link": "https://vnexpress.net/gioi-dau-tu-san-tim-doanh-nghiep-tang-nang-suat-nho-ai-5161958.html",
+    "published_at": "Thu, 31 Dec 2026 00:02:00 +0700",
+    "createAt": "2026-12-30T17:02:00.000Z",
+    "thumbnail_blurhash": "LYGIyCt7Nex]_Ns:IokCE1aeMxRj"
+  },
+  {
+    "id": "https://vnexpress.net/quyen-luc-cua-nvidia-dan-suy-yeu-5161775.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Quyền lực của Nvidia dần suy yếu",
+    "description": "Hơn một tháng sau bê bối đời tư của CEO Jensen Huang, Nvidia đang đối mặt với cạnh tranh ngày càng tăng từ chính các khách hàng lớn nhất.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/30/AFP-20261203-D9EN4HT-v1-HighRe-9787-4572-1798604586.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=9gGOJxkenra1bmfyXErdUA",
+    "link": "https://vnexpress.net/quyen-luc-cua-nvidia-dan-suy-yeu-5161775.html",
+    "published_at": "Thu, 31 Dec 2026 00:05:00 +0700",
+    "createAt": "2026-12-30T17:05:00.000Z",
+    "thumbnail_blurhash": "LGB{M%v}01}@-nR*EMxt5=Nbw]N_"
   }
 ]
