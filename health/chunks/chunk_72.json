@@ -752,5 +752,31 @@
     "published_at": "Thu, 31 Dec 2026 11:30:00 +0700",
     "createAt": "2026-12-31T04:30:00.000Z",
     "thumbnail_blurhash": "LSMP1}R.t7kW~pjuofWX?G$yj?s8"
+  },
+  {
+    "id": "https://vnexpress.net/ken-khi-chiem-1-3-phoi-nguoi-dan-ong-5162180.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Kén khí chiếm 1/3 phổi người đàn ông",
+    "description": "Người đàn ông 60 tuổi mắc bệnh phổi tắc nghẽn mạn tính khoảng 8 năm, nay bác sĩ phát hiện kén khí lớn chiếm khoảng 1/3 diện tích phổi.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/31/image003-1798686845-2808-1798687009.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Ali5E04DxD2xTSxQqRrfXQ",
+    "link": "https://vnexpress.net/ken-khi-chiem-1-3-phoi-nguoi-dan-ong-5162180.html",
+    "published_at": "Thu, 31 Dec 2026 12:00:00 +0700",
+    "createAt": "2026-12-31T05:00:00.000Z",
+    "thumbnail_blurhash": "LBO;3]M|%f_N-=01WF$~0LD%E8?b"
+  },
+  {
+    "id": "https://vnexpress.net/va-mang-nao-cho-nguoi-ung-thu-da-day-di-can-5161847.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Vá màng não cho người ung thư dạ dày di căn",
+    "description": "Ông Dương, 56 tuổi, ung thư dạ dày di căn màng não từng tái tạo bằng vật liệu tự thân, nay được phẫu thuật thay bằng miếng vá nhân tạo.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/30/a-duc-anh-mo-nao-sang-17986152-5234-3538-1798615278.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=a9ViqQbpPXdkstNMSF1EdA",
+    "link": "https://vnexpress.net/va-mang-nao-cho-nguoi-ung-thu-da-day-di-can-5161847.html",
+    "published_at": "Thu, 31 Dec 2026 12:00:00 +0700",
+    "createAt": "2026-12-31T05:00:00.000Z",
+    "thumbnail_blurhash": "LQGcyQ%f8|-p~kxu-;tRWrtTxofS"
   }
 ]
