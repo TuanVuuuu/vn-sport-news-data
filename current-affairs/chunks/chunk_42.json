@@ -661,5 +661,44 @@
     "published_at": "Thu, 31 Dec 2026 19:00:00 +0700",
     "createAt": "2026-12-31T12:00:00.000Z",
     "thumbnail_blurhash": "LHCP@gIUxv9F~BtRShX9I:VXWC%2"
+  },
+  {
+    "id": "https://vnexpress.net/trung-tam-ha-noi-tp-hcm-dong-nghit-nguoi-don-nam-moi-5162481.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Trung tâm Hà Nội, TP HCM đông nghịt người đón năm mới",
+    "description": "Tối 31/12, các khu vực quanh Hồ Gươm, trường đua F1 Mỹ Đình ở Hà Nội và phố đi bộ Nguyễn Huệ ở TP HCM đông nghịt người xem đại nhạc hội, chờ đón năm 2027.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/31/2aobornnxl0btkeykptqaefma9vrz15ttgo8fpe027-1798733691.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=f54IIV76JC0bOR6qz3JfbA",
+    "link": "https://vnexpress.net/trung-tam-ha-noi-tp-hcm-dong-nghit-nguoi-don-nam-moi-5162481.html",
+    "published_at": "Thu, 31 Dec 2026 23:29:12 +0700",
+    "createAt": "2026-12-31T16:29:12.000Z",
+    "thumbnail_blurhash": "LJDu7O-;s;-W?d-XI;ogtTbvNFjv"
+  },
+  {
+    "id": "https://vnexpress.net/thiet-ke-duong-hoa-nguyen-hue-tet-dinh-mui-2027-5162443.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Thiết kế đường hoa Nguyễn Huệ Tết Đinh Mùi 2027",
+    "description": "Linh vật dê lấy cảm hứng từ các làng nghề, đại cảnh tái hiện miền sông nước và không gian ánh sáng nghệ thuật là những điểm nhấn của đường hoa Tết 2027.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2027/01/01/cong-chao-dhoa-1798737574.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=xLzuTKQW9Wrf3w3cx0PVgg",
+    "link": "https://vnexpress.net/thiet-ke-duong-hoa-nguyen-hue-tet-dinh-mui-2027-5162443.html",
+    "published_at": "Fri, 01 Jan 2027 00:00:00 +0700",
+    "createAt": "2026-12-31T17:00:00.000Z",
+    "thumbnail_blurhash": "LyK-ap%MS5s:yDxvf+of?wogn%WV"
+  },
+  {
+    "id": "https://vnexpress.net/chinh-sach-noi-bat-co-hieu-luc-tu-thang-1-5161659.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Chính sách nổi bật có hiệu lực từ tháng 1",
+    "description": "Tháng 1/2027, hàng loạt chính sách về tăng lương tối thiểu, mức hỗ trợ cho phụ nữ sinh đủ hai con, bữa ăn học sinh có hiệu lực.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/a-nh3-jpg-1798595074-5733-1798595428.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ukk5h0mj3VK6k8eu7L8M6A",
+    "link": "https://vnexpress.net/chinh-sach-noi-bat-co-hieu-luc-tu-thang-1-5161659.html",
+    "published_at": "Fri, 01 Jan 2027 00:00:00 +0700",
+    "createAt": "2026-12-31T17:00:00.000Z",
+    "thumbnail_blurhash": "LILX3,R%_NxATdkWx^xu.StSNHt7"
   }
 ]
