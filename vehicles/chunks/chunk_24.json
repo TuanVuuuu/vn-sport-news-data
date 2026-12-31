@@ -362,5 +362,31 @@
     "published_at": "Thu, 31 Dec 2026 05:38:00 +0700",
     "createAt": "2026-12-30T22:38:00.000Z",
     "thumbnail_blurhash": "LBFPW;.9-oITX:tR00Io.7D$og_N"
+  },
+  {
+    "id": "https://vnexpress.net/chinh-sach-hau-mai-yeu-to-hut-khach-cua-oto-dien-vinfast-5161984.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Chính sách hậu mãi - yếu tố hút khách của ôtô điện VinFast",
+    "description": "VinFast áp dụng chính sách bảo hành ôtô điện đến 10 năm hoặc 200.000 km, tùy dòng xe, cùng mạng lưới gần 450 xưởng dịch vụ trên toàn quốc.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/31/a2-1798679728-8850-1798679824.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ZYNLDN5OUqklji2osdJgxw",
+    "link": "https://vnexpress.net/chinh-sach-hau-mai-yeu-to-hut-khach-cua-oto-dien-vinfast-5161984.html",
+    "published_at": "Thu, 31 Dec 2026 08:30:00 +0700",
+    "createAt": "2026-12-31T01:30:00.000Z",
+    "thumbnail_blurhash": "LGDc2bxu?]xv$mkBo_j?tkofxbV@"
+  },
+  {
+    "id": "https://vnexpress.net/nguoi-dan-ong-di-xe-may-lao-thang-vao-dau-oto-5161642.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Người đàn ông đi xe máy lao thẳng vào đầu ôtô",
+    "description": "Va chạm với xe cùng chiều, người đàn ông đi xe máy lao vào đầu ôtô đi ở hướng ngược chiều, hôm 28/12 tại Phú Túc.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/a17a196559084fc8ab2fab1443aa51-5619-3593-1798591614.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=T2KyQuch9F40UlWgcfWmkw&t=image",
+    "link": "https://vnexpress.net/nguoi-dan-ong-di-xe-may-lao-thang-vao-dau-oto-5161642.html",
+    "published_at": "Thu, 31 Dec 2026 08:46:04 +0700",
+    "createAt": "2026-12-31T01:46:04.000Z",
+    "thumbnail_blurhash": "LjEVvss.xbjE?wWUogWA.9R*WVj?"
   }
 ]

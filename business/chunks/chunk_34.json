@@ -1259,5 +1259,44 @@
     "published_at": "Thu, 31 Dec 2026 08:01:40 +0700",
     "createAt": "2026-12-31T01:01:40.000Z",
     "thumbnail_blurhash": "LB9bb4R;Rkx]?^NGj@xu4TjFs:WE"
+  },
+  {
+    "id": "https://vnexpress.net/hd-securities-chot-danh-sach-co-dong-chia-co-tuc-ty-le-50-5162093.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "HD Securities chốt danh sách cổ đông chia cổ tức tỷ lệ 50%",
+    "description": "HD Securities vừa chốt danh sách cổ đông để lấy ý kiến về phương án chia cổ tức bằng tiền mặt tỷ lệ 20%, phát hành cổ phiếu thưởng tỷ lệ 30%, ngay trước khi lên sàn, ngày 31/12.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/31/hinh-1798680933-8054-1798680946.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Kza_msWQCoe4FKZNR4Kw2w",
+    "link": "https://vnexpress.net/hd-securities-chot-danh-sach-co-dong-chia-co-tuc-ty-le-50-5162093.html",
+    "published_at": "Thu, 31 Dec 2026 08:40:00 +0700",
+    "createAt": "2026-12-31T01:40:00.000Z",
+    "thumbnail_blurhash": "LM7VJwx]xox]yZfTWBf,WFaeafae"
+  },
+  {
+    "id": "https://vnexpress.net/msr-duoc-vinh-danh-trong-top-100-sao-vang-dat-viet-2026-5162049.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "MSR được vinh danh trong Top 100 Sao Vàng Đất Việt 2026",
+    "description": "Masan High-Tech Materials (MSR) lần thứ 5 nhận giải thưởng Sao Vàng Đất Việt, nhờ phát triển công nghiệp chế biến sâu khoáng sản và mở rộng thị trường vật liệu công nghệ cao.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/31/so-huu-nen-tang-cong-nghe-duoc-9886-3652-1798650509.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=9tVn0hW6alO9MfU-pN0w7g",
+    "link": "https://vnexpress.net/msr-duoc-vinh-danh-trong-top-100-sao-vang-dat-viet-2026-5162049.html",
+    "published_at": "Thu, 31 Dec 2026 09:00:00 +0700",
+    "createAt": "2026-12-31T02:00:00.000Z",
+    "thumbnail_blurhash": "L6ECm?3M0JMf0J^$~Usr%d?bNNoa"
+  },
+  {
+    "id": "https://vnexpress.net/247express-dua-giai-phap-chuoi-cung-ung-den-khu-cong-nghiep-5161768.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "247Express đưa giải pháp chuỗi cung ứng đến khu công nghiệp",
+    "description": "247Express đồng hành IPForum đưa chuyên gia và giải pháp chuỗi cung ứng đến các khu công nghiệp tại Hải Phòng, Hà Nội, hỗ trợ doanh nghiệp sản xuất cập nhật tiêu chuẩn và tháo gỡ vướng mắc vận hành.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/30/tt1-1798614219-8035-1798614231.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qBKSSU6WbzAHnmWJcXm-bg",
+    "link": "https://vnexpress.net/247express-dua-giai-phap-chuoi-cung-ung-den-khu-cong-nghiep-5161768.html",
+    "published_at": "Thu, 31 Dec 2026 09:00:00 +0700",
+    "createAt": "2026-12-31T02:00:00.000Z",
+    "thumbnail_blurhash": "L9DS5wmP0K%%-=EK56-q2T0L].?I"
   }
 ]
