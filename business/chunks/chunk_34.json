@@ -1220,5 +1220,44 @@
     "published_at": "Thu, 31 Dec 2026 00:05:00 +0700",
     "createAt": "2026-12-30T17:05:00.000Z",
     "thumbnail_blurhash": "LGB{M%v}01}@-nR*EMxt5=Nbw]N_"
+  },
+  {
+    "id": "https://vnexpress.net/gia-vang-the-gioi-tiep-tuc-giam-ve-sat-3-500-usd-5162075.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Giá vàng thế giới tiếp tục giảm, về sát 3.500 USD",
+    "description": "Sau nhiều phiên liên tiếp đi xuống, giá vàng thế giới đang hướng đến năm giảm mạnh nhất kể từ 2013.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/31/screenshot20260816172443-17986-3554-5978-1798676643.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=N_F5twsMVnaDGUbMZC9ZPw",
+    "link": "https://vnexpress.net/gia-vang-the-gioi-tiep-tuc-giam-ve-sat-3-500-usd-5162075.html",
+    "published_at": "Thu, 31 Dec 2026 07:27:29 +0700",
+    "createAt": "2026-12-31T00:27:29.000Z",
+    "thumbnail_blurhash": "L8BMl6_29+?b039FVpRi~WkCV[%1"
+  },
+  {
+    "id": "https://vnexpress.net/tong-tai-san-agribank-can-moc-3-trieu-ty-dong-5162042.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Tổng tài sản Agribank cán mốc 3 triệu tỷ đồng",
+    "description": "Kết thúc năm 2026, tổng tài sản của Agribank đạt 3 triệu tỷ đồng, tương đương 110 tỷ USD, tiếp tục nằm trong nhóm ngân hàng thương mại có quy mô tổng tài sản lớn nhất Việt Nam.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/30/1798645400909f8897ffffd0a2f66b-4849-8215-1798647347.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=GvUtIXiqRzkRM7Ocl2VxWQ",
+    "link": "https://vnexpress.net/tong-tai-san-agribank-can-moc-3-trieu-ty-dong-5162042.html",
+    "published_at": "Thu, 31 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-31T01:00:00.000Z",
+    "thumbnail_blurhash": "LiLgz|jJt7s9?wkXt7S0%MRjM_kD"
+  },
+  {
+    "id": "https://vnexpress.net/nam-song-gio-cua-nha-dau-tu-5161810.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Năm sóng gió của nhà đầu tư",
+    "description": "Quyển sách 'Tâm lý học về tiền' đã nằm trên bàn làm việc của Phúc gần một tháng qua. Anh không đọc để học cách làm giàu, mà để hiểu vì sao năm nay mình mất tiền và cách nào kiếm lại.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/30/settopnamsonggio-1798627559-2894-1798627563.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=sICY5d_WZtYER7ni55r5Tg",
+    "link": "https://vnexpress.net/nam-song-gio-cua-nha-dau-tu-5161810.html",
+    "published_at": "Thu, 31 Dec 2026 08:01:40 +0700",
+    "createAt": "2026-12-31T01:01:40.000Z",
+    "thumbnail_blurhash": "LB9bb4R;Rkx]?^NGj@xu4TjFs:WE"
   }
 ]

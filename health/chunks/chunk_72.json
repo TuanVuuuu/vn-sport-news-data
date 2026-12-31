@@ -609,5 +609,44 @@
     "published_at": "Thu, 31 Dec 2026 06:02:00 +0700",
     "createAt": "2026-12-30T23:02:00.000Z",
     "thumbnail_blurhash": "LAA+,Wi[0eOb~Bsl9vI@-pWVI;oM"
+  },
+  {
+    "id": "https://vnexpress.net/nhin-doi-do-bien-chung-cuong-giap-5162082.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Nhìn đôi do biến chứng cường giáp",
+    "description": "Người phụ nữ 59 tuổi, lồi mắt, nhìn đôi, bác sĩ chẩn đoán bệnh cường giáp biến chứng ảnh hưởng chức năng thị giác.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/31/1-1798677794-4997-1798677877.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=9uzjFWpJtStRirvMT_h02g",
+    "link": "https://vnexpress.net/nhin-doi-do-bien-chung-cuong-giap-5162082.html",
+    "published_at": "Thu, 31 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-31T01:00:00.000Z",
+    "thumbnail_blurhash": "LcODOe-A-;?w_NS$-;aJoybHV@M{"
+  },
+  {
+    "id": "https://vnexpress.net/nhau-bong-non-san-phu-sinh-mo-khan-5162072.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Nhau bong non, sản phụ sinh mổ khẩn",
+    "description": "Chị Phương Anh, 27 tuổi, mang thai 37 tuần thì đau bụng dữ dội do nhau bong non, được bác sĩ mổ cứu mẹ và con trong 10 phút.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/31/image001-1798675813-2027-1798675847.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=gKf0HB9hhI_MxXzgViNqjg",
+    "link": "https://vnexpress.net/nhau-bong-non-san-phu-sinh-mo-khan-5162072.html",
+    "published_at": "Thu, 31 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-31T01:00:00.000Z",
+    "thumbnail_blurhash": "L8MQx8020J0M?[AG?w8w8{-?.9RO"
+  },
+  {
+    "id": "https://vnexpress.net/dot-song-cao-tan-giu-lai-mot-phan-tuyen-giap-cho-nguoi-phu-nu-5161856.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Đốt sóng cao tần giữ lại một phần tuyến giáp cho người phụ nữ",
+    "description": "Người phụ nữ 33 tuổi, từng phải cắt thùy trái tuyến giáp vì nhân lớn, nay được đốt sóng cao tần (RFA) giữ thùy tuyến giáp còn lại.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/30/vne-1798615714-6581-1798615814.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=GnpVHqJcB4gKkmZdbJX8_A",
+    "link": "https://vnexpress.net/dot-song-cao-tan-giu-lai-mot-phan-tuyen-giap-cho-nguoi-phu-nu-5161856.html",
+    "published_at": "Thu, 31 Dec 2026 08:00:00 +0700",
+    "createAt": "2026-12-31T01:00:00.000Z",
+    "thumbnail_blurhash": "LlJIqwojnPxt~CR%W;s-%bxAk9Rk"
   }
 ]
