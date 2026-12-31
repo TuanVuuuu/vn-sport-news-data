@@ -531,5 +531,31 @@
     "published_at": "Thu, 31 Dec 2026 13:00:00 +0700",
     "createAt": "2026-12-31T06:00:00.000Z",
     "thumbnail_blurhash": "LMQ9WY_3O@qG?vr=X8ni.mVsVst,"
+  },
+  {
+    "id": "https://vnexpress.net/biet-thu-phap-co-o-hue-xuong-cap-nghiem-trong-5162257.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Biệt thự Pháp cổ ở Huế 'xuống cấp nghiêm trọng'",
+    "description": "Biệt thự Pháp cổ trên đường Lê Lợi có thể di dời về mặt kỹ thuật, song kết cấu xuống cấp nghiêm trọng, chi phí gia cố, phục hồi ước tính 5-7 tỷ đồng.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/31/wm1-wm1-img-5651-jpg-1798693046-7939-1798693444.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=iwqEdLe7Yoyu0uyuCtrtzA",
+    "link": "https://vnexpress.net/biet-thu-phap-co-o-hue-xuong-cap-nghiem-trong-5162257.html",
+    "published_at": "Thu, 31 Dec 2026 12:50:49 +0700",
+    "createAt": "2026-12-31T05:50:49.000Z",
+    "thumbnail_blurhash": "LlHB#mRjS$%M_NWBt7xu_Nt6t6t8"
+  },
+  {
+    "id": "https://vnexpress.net/vingroup-dang-ky-them-36-252-ty-dong-tri-an-nguoi-co-cong-5159005.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Vingroup đăng ký thêm 36.252 tỷ đồng tri ân người có công",
+    "description": "Vingroup đề xuất dành thêm 36.252 tỷ đồng hỗ trợ hơn 545.000 người có công với cách mạng và thân nhân liệt sĩ, dự kiến hoàn thành giải ngân trước 27/7/2027.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/22/wm1-wm1-2hgb6fgz4k7ymds6l2gbd4c9ev-9647-2399-1797933583.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=hX7yYCFqp3I_96_m9HFg0g",
+    "link": "https://vnexpress.net/vingroup-dang-ky-them-36-252-ty-dong-tri-an-nguoi-co-cong-5159005.html",
+    "published_at": "Thu, 31 Dec 2026 13:20:01 +0700",
+    "createAt": "2026-12-31T06:20:01.000Z",
+    "thumbnail_blurhash": "LGD+lE-q%2xH~UNFa_aJR#E0M_Ri"
   }
 ]
