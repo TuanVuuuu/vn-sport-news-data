@@ -440,5 +440,31 @@
     "published_at": "Thu, 31 Dec 2026 05:24:47 +0700",
     "createAt": "2026-12-30T22:24:47.000Z",
     "thumbnail_blurhash": "L8B{=6#%9@^Q07aeEir_hPEgogWB"
+  },
+  {
+    "id": "https://vnexpress.net/djokovc-thua-musetti-lo-phan-thuong-6-trieu-usd-5162060.html",
+    "category_id": "sports",
+    "category_name": "Thể thao",
+    "source": "VnExpress",
+    "title": "Djokovc thua Musetti, lỡ phần thưởng 6 triệu USD",
+    "description": "Novak Djokovic thua Lorenzo Musetti 2-6, 7-5, 6-7(4) ở chung kết giải quần vợt Six Kings Slam, lỡ cơ hội nhận khoản thưởng kỷ lục của tennis năm nay.",
+    "thumbnail_url": "https://vcdn1-thethao.vnecdn.net/2026/12/31/novakdjokovicsharesmessagedese-9414-3171-1798671235.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=-q9CHhvEwE816MBkCZnDzA",
+    "link": "https://vnexpress.net/djokovc-thua-musetti-lo-phan-thuong-6-trieu-usd-5162060.html",
+    "published_at": "Thu, 31 Dec 2026 08:18:01 +0700",
+    "createAt": "2026-12-31T01:18:01.000Z",
+    "thumbnail_blurhash": "LJG8}~%3NM_4Mc-=-=%M4oxtxtRO"
+  },
+  {
+    "id": "https://vnexpress.net/carlsen-vo-dich-co-chop-the-gioi-lan-thu-10-5162059.html",
+    "category_id": "sports",
+    "category_name": "Thể thao",
+    "source": "VnExpress",
+    "title": "Carlsen vô địch cờ chớp thế giới lần thứ 10",
+    "description": "Magnus Carlsen thắng đại kiện tướng chủ nhà Ediz Gurel 2,5–0,5 ở chung kết tại Istanbul ngày 30/12, nối dài kỷ lục vô địch cờ chớp thế giới.",
+    "thumbnail_url": "https://vcdn1-thethao.vnecdn.net/2026/12/31/carlsen-1798670918-4340-1798670928.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Ie-5G1IQNiqcnlNqn87bOQ",
+    "link": "https://vnexpress.net/carlsen-vo-dich-co-chop-the-gioi-lan-thu-10-5162059.html",
+    "published_at": "Thu, 31 Dec 2026 08:19:06 +0700",
+    "createAt": "2026-12-31T01:19:06.000Z",
+    "thumbnail_blurhash": "LoMzbN2^o%j_{dTKJ8R*kXv}OESh"
   }
 ]
