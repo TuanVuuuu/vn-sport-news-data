@@ -466,5 +466,18 @@
     "published_at": "Fri, 01 Jan 2027 05:00:00 +0700",
     "createAt": "2026-12-31T22:00:00.000Z",
     "thumbnail_blurhash": "LNF691~qSOspSiofjaWGNeWCenR+"
+  },
+  {
+    "id": "https://vnexpress.net/tesla-dat-nguyen-tac-4-khong-cho-nguoi-dung-xe-tu-lai-5162078.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Tesla đặt nguyên tắc '4 không' cho người dùng xe tự lái",
+    "description": "Chiếc Tesla Cybercab giá gần 30.000 USD không được chạy trên 80 km/h, cấm lên cao tốc, tránh mưa lớn và phải nằm im khi trời xuống -2 độ C.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/31/TeslaCybercab1-1798692063-1959-1798692618.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=3H_qHTcGmP7z1M1-UX76JQ",
+    "link": "https://vnexpress.net/tesla-dat-nguyen-tac-4-khong-cho-nguoi-dung-xe-tu-lai-5162078.html",
+    "published_at": "Fri, 01 Jan 2027 06:00:00 +0700",
+    "createAt": "2026-12-31T23:00:00.000Z",
+    "thumbnail_blurhash": "LLFYicNXIUo$_4D%V]xuNaIXt7-."
   }
 ]
