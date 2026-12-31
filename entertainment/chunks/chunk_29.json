@@ -752,5 +752,31 @@
     "published_at": "Thu, 31 Dec 2026 10:03:30 +0700",
     "createAt": "2026-12-31T03:03:30.000Z",
     "thumbnail_blurhash": "LGEyMT~q0000?GoL?bxu%MRP-o%M"
+  },
+  {
+    "id": "https://vnexpress.net/nham-doanh-doanh-hua-tinh-gay-sot-khi-tai-xuat-5162123.html",
+    "category_id": "entertainment",
+    "category_name": "Giải trí",
+    "source": "VnExpress",
+    "title": "'Nhậm Doanh Doanh' Hứa Tình gây sốt khi tái xuất",
+    "description": "Hứa Tình, \"Nhậm Doanh Doanh\" của \"Tiếu ngạo giang hồ\", được khán giả chú ý với cảnh diễn khép lại 13 năm gắn bó vở \"Như mộng chi mộng\".",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/31/tophuatinh1-1798687502-9031-1798687744.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=XN0uXRC2NWbuyuDaYS1YNg",
+    "link": "https://vnexpress.net/nham-doanh-doanh-hua-tinh-gay-sot-khi-tai-xuat-5162123.html",
+    "published_at": "Thu, 31 Dec 2026 10:49:50 +0700",
+    "createAt": "2026-12-31T03:49:50.000Z",
+    "thumbnail_blurhash": "LSGazi}?00M{IUaxx[ozIVRk%1xa"
+  },
+  {
+    "id": "https://vnexpress.net/pham-tuyen-nguoi-viet-nhac-cho-tuoi-tho-va-dat-nuoc-5162166.html",
+    "category_id": "entertainment",
+    "category_name": "Giải trí",
+    "source": "VnExpress",
+    "title": "Phạm Tuyên - người viết nhạc cho tuổi thơ và đất nước",
+    "description": "Những sáng tác của nhạc sĩ Phạm Tuyên đi cùng nhiều dấu mốc của đất nước, nuôi dưỡng tâm hồn trẻ thơ, trở thành ký ức văn hóa chung của dân tộc.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/31/nha-c-si-pha-m-tuye-n-17986898-8490-8394-1798690209.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=CKYNcZSlpS9ovFyoMLlOjg",
+    "link": "https://vnexpress.net/pham-tuyen-nguoi-viet-nhac-cho-tuoi-tho-va-dat-nuoc-5162166.html",
+    "published_at": "Thu, 31 Dec 2026 10:55:49 +0700",
+    "createAt": "2026-12-31T03:55:49.000Z",
+    "thumbnail_blurhash": "LNGkLC~pT^pH%1xaRlbK9uNG-7R%"
   }
 ]
