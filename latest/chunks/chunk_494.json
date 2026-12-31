@@ -648,5 +648,31 @@
     "published_at": "Thu, 31 Dec 2026 19:00:00 +0700",
     "createAt": "2026-12-31T12:00:00.000Z",
     "thumbnail_blurhash": "LC9@_M]vI#KUx^xS-:.9yEs%i[kG"
+  },
+  {
+    "id": "https://vnexpress.net/dai-hoc-khoa-hoc-tu-nhien-ha-noi-bo-8-to-hop-xet-tuyen-5162440.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "Đại học Khoa học Tự nhiên Hà Nội bỏ 8 tổ hợp xét tuyển",
+    "description": "Trường Đại học Khoa học Tự nhiên (HUS), Đại học Quốc gia Hà Nội sử dụng 18 tổ hợp xét tuyển, giảm 8, xét thêm chứng chỉ A-Level, ACT.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/31/wm1-wm1-hgn03167-1798717636-5086-1798717692.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=n5xCCSnFh6Lp9Dg3FBfIIQ",
+    "link": "https://vnexpress.net/dai-hoc-khoa-hoc-tu-nhien-ha-noi-bo-8-to-hop-xet-tuyen-5162440.html",
+    "published_at": "Thu, 31 Dec 2026 19:10:35 +0700",
+    "createAt": "2026-12-31T12:10:35.000Z",
+    "thumbnail_blurhash": "LNNS.,bF?Gxu~V%2ofs:9ZNGW?WB"
+  },
+  {
+    "id": "https://vnexpress.net/pvcfc-lan-dau-vao-top-10-sao-vang-dat-viet-5162441.html",
+    "category_id": "latest",
+    "category_name": "Tin mới nhất",
+    "source": "VnExpress",
+    "title": "PVCFC lần đầu vào Top 10 Sao Vàng Đất Việt",
+    "description": "Phân bón Cà Mau được vinh danh nhờ những kết quả trong tăng trưởng kinh doanh, phát triển sản phẩm, ứng dụng khoa học công nghệ và nâng cao năng lực cạnh tranh trên thị trường.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/31/o-ng-nguye-n-du-c-ha-nh-tha-nh-5552-7720-1798718661.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=lkQrJYiNBbvNApzK16Uk3Q",
+    "link": "https://vnexpress.net/pvcfc-lan-dau-vao-top-10-sao-vang-dat-viet-5162441.html",
+    "published_at": "Thu, 31 Dec 2026 19:30:00 +0700",
+    "createAt": "2026-12-31T12:30:00.000Z",
+    "thumbnail_blurhash": "LPF3+Es:Mxnj{zjZoen%J6WVX9bH"
   }
 ]
