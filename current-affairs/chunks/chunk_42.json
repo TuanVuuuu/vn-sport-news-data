@@ -440,5 +440,31 @@
     "published_at": "Thu, 31 Dec 2026 09:15:30 +0700",
     "createAt": "2026-12-31T02:15:30.000Z",
     "thumbnail_blurhash": "LSD]Vp?wD%IU_3xvIAWBjYNFRPt7"
+  },
+  {
+    "id": "https://vnexpress.net/dem-nay-khong-khi-lanh-tran-xuong-mien-bac-5162158.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Đêm nay không khí lạnh tràn xuống miền Bắc",
+    "description": "Miền Bắc đón không khí lạnh mạnh từ đêm giao thừa, nhiệt độ thấp nhất phổ biến 11-14 độ C, vùng núi có nơi dưới 8 độ; Hà Nội 12-14 độ C.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/31/dsc04550-1798685954-4688-1798686159.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=3fnbr9gjV9Tib3r6iofDSA",
+    "link": "https://vnexpress.net/dem-nay-khong-khi-lanh-tran-xuong-mien-bac-5162158.html",
+    "published_at": "Thu, 31 Dec 2026 10:35:55 +0700",
+    "createAt": "2026-12-31T03:35:55.000Z",
+    "thumbnail_blurhash": "L9Hxg7_3PC_400WE9ZDiO[DiMwMx"
+  },
+  {
+    "id": "https://vnexpress.net/o-nhiem-khong-khi-bao-trum-ha-noi-5162152.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Ô nhiễm không khí bao trùm Hà Nội",
+    "description": "Chất lượng không khí tại Hà Nội và nhiều tỉnh miền Bắc tiếp tục suy giảm, có thời điểm chỉ số AQI vượt 250, thuộc mức rất xấu, sáng 31/12.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/31/ebf2d5a1-a03db37-a64acffc9b139-2984-1399-1798685062.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=tEJ1ARbCBiVDZcNng1OrcQ",
+    "link": "https://vnexpress.net/o-nhiem-khong-khi-bao-trum-ha-noi-5162152.html",
+    "published_at": "Thu, 31 Dec 2026 10:35:56 +0700",
+    "createAt": "2026-12-31T03:35:56.000Z",
+    "thumbnail_blurhash": "LYLEc,xuD*t7~qofWCkBRjayayay"
   }
 ]
