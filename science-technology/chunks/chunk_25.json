@@ -999,5 +999,31 @@
     "published_at": "Thu, 31 Dec 2026 15:00:00 +0700",
     "createAt": "2026-12-31T08:00:00.000Z",
     "thumbnail_blurhash": "LGK-to}y0304^j%0ahXCRQniWTX9"
+  },
+  {
+    "id": "https://vnexpress.net/chuong-trinh-truyen-hinh-ton-vinh-nguoi-lam-khoa-hoc-cong-nghe-5162258.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Chương trình truyền hình tôn vinh người làm khoa học công nghệ",
+    "description": "Chương trình Khát vọng Hải đăng 2026 kể sáu câu chuyện về hành trình nghiên cứu, làm chủ công nghệ và ứng dụng khoa học vào đời sống.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/31/uav-vn-1798693586-6301-1798693626.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=pO1yxvSBm9WO_Gkqo2y7Ww",
+    "link": "https://vnexpress.net/chuong-trinh-truyen-hinh-ton-vinh-nguoi-lam-khoa-hoc-cong-nghe-5162258.html",
+    "published_at": "Thu, 31 Dec 2026 15:41:52 +0700",
+    "createAt": "2026-12-31T08:41:52.000Z",
+    "thumbnail_blurhash": "LgKKvd%2M{%Ms%IUITV??wM{snxb"
+  },
+  {
+    "id": "https://vnexpress.net/robot-hinh-nguoi-cua-vindynamics-phuc-vu-tai-hai-trung-tam-thuong-mai-lon-5162347.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Robot hình người của VinDynamics phục vụ tại hai trung tâm thương mại lớn",
+    "description": "Từ 31/12, bốn robot Dyno hoạt động tại Vincom Times City và Royal City, nhằm kiểm tra, cảnh báo bất thường liên quan tới an toàn, chất lượng biển báo.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/31/a2-1798705283-1656-1798705352.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=RHIiwRKvdPc0KTRf7K7ciw",
+    "link": "https://vnexpress.net/robot-hinh-nguoi-cua-vindynamics-phuc-vu-tai-hai-trung-tam-thuong-mai-lon-5162347.html",
+    "published_at": "Thu, 31 Dec 2026 16:00:00 +0700",
+    "createAt": "2026-12-31T09:00:00.000Z",
+    "thumbnail_blurhash": "LHJj-$$-pxjD^So_tkJ.~pWERibv"
   }
 ]
