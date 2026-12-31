@@ -339,6 +339,19 @@
       "thumbnail_blurhash": "LnMQ@d~qIAoeRjofayfQD%axj]WB"
     },
     {
+      "id": "https://vnexpress.net/thiet-ke-duong-hoa-nguyen-hue-tet-dinh-mui-2027-5162443.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Thiết kế đường hoa Nguyễn Huệ Tết Đinh Mùi 2027",
+      "description": "Linh vật dê lấy cảm hứng từ các làng nghề, đại cảnh tái hiện miền sông nước và không gian ánh sáng nghệ thuật là những điểm nhấn của đường hoa Tết 2027.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2027/01/01/cong-chao-dhoa-1798737574.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=xLzuTKQW9Wrf3w3cx0PVgg",
+      "link": "https://vnexpress.net/thiet-ke-duong-hoa-nguyen-hue-tet-dinh-mui-2027-5162443.html",
+      "published_at": "Fri, 01 Jan 2027 00:00:00 +0700",
+      "createAt": "2026-12-31T17:00:00.000Z",
+      "thumbnail_blurhash": "LyK-ap%MS5s:yDxvf+of?wogn%WV"
+    },
+    {
       "id": "https://vnexpress.net/dan-ca-si-khuay-dong-le-hoi-countdown-5162496.html",
       "category_id": "featured",
       "category_name": "Tin nổi bật",
@@ -350,6 +363,32 @@
       "published_at": "Fri, 01 Jan 2027 00:22:18 +0700",
       "createAt": "2026-12-31T17:22:18.000Z",
       "thumbnail_blurhash": "LEBWGP~W00009EIUx]-;I:WBxaxu"
+    },
+    {
+      "id": "https://vnexpress.net/dong-nguoi-chen-nhau-len-metro-sau-giao-thua-5162510.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Dòng người chen nhau lên metro sau giao thừa",
+      "description": "Sau màn pháo hoa, metro TP HCM đông nghịt khách, tàu đến mọi người chen nhau lên, nhân viên phải chăng dây phân luồng từ xa để không hỗn loạn.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2027/01/01/wm1-233A2684-1798743898.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=pdoSo0nLs5IAEFW7Rmx9Yg",
+      "link": "https://vnexpress.net/dong-nguoi-chen-nhau-len-metro-sau-giao-thua-5162510.html",
+      "published_at": "Fri, 01 Jan 2027 03:01:18 +0700",
+      "createAt": "2026-12-31T20:01:18.000Z",
+      "thumbnail_blurhash": "LKBpkP-;ngD%%i-:t3n$_4%NV?D%"
+    },
+    {
+      "id": "https://vnexpress.net/cach-thong-bao-luu-tru-qua-vneid-khi-ngu-qua-dem-don-tet-voi-bo-me-5162350.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Cách thông báo lưu trú qua VNeID khi ngủ qua đêm đón Tết với bố mẹ",
+      "description": "Nếu không còn đăng ký thường trú hoặc tạm trú tại nhà bố mẹ, con khi về nghỉ lễ và ở lại qua đêm phải thông báo lưu trú với công an và đây không phải là thủ tục xin phép như nhiều người lầm tưởng.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/31/tetduong-1798705322-9187-1798705359.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=4mlcO23QK5_PSBvafzhOJA",
+      "link": "https://vnexpress.net/cach-thong-bao-luu-tru-qua-vneid-khi-ngu-qua-dem-don-tet-voi-bo-me-5162350.html",
+      "published_at": "Fri, 01 Jan 2027 05:00:00 +0700",
+      "createAt": "2026-12-31T22:00:00.000Z",
+      "thumbnail_blurhash": "LLQJon_4tTxq?ZoIWAof-qnioJof"
     }
   ]
 }
