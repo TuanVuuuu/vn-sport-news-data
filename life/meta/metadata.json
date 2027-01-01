@@ -1,5 +1,5 @@
 {
-  "total_articles": 1700,
+  "total_articles": 1701,
   "files": [
     "chunk_1.json",
     "chunk_2.json",
@@ -17,7 +17,8 @@
     "chunk_14.json",
     "chunk_15.json",
     "chunk_16.json",
-    "chunk_17.json"
+    "chunk_17.json",
+    "chunk_18.json"
   ],
   "channel": {
     "title": "Đời sống - VnExpress RSS",
@@ -26,7 +27,7 @@
     "copyright": "",
     "logo_url": "https://s.vnecdn.net/vnexpress/i/v20/logos/vne_logo_rss.png",
     "link": "https://vnexpress.net/rss/gia-dinh.rss",
-    "last_updated": "Fri, 01 Jan 2027 13:21:12 +0700"
+    "last_updated": "Fri, 01 Jan 2027 15:41:16 +0700"
   },
-  "last_updated": "2027-01-01T08:41:16.461Z"
+  "last_updated": "2027-01-01T08:51:13.292Z"
 }
