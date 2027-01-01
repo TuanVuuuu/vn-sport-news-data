@@ -245,5 +245,57 @@
     "published_at": "Thu, 31 Dec 2026 20:00:00 +0700",
     "createAt": "2026-12-31T13:00:00.000Z",
     "thumbnail_blurhash": "LEM7Z3x]^,:].jK#TzEO4o%D%LO6"
+  },
+  {
+    "id": "https://vnexpress.net/kinh-doanh-nha-hang-o-my-gap-kho-5162379.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Kinh doanh nhà hàng ở Mỹ gặp khó",
+    "description": "Lãi vay, chi phí đầu vào tăng cao trong khi thực khách thắt chặt chi tiêu khiến số vụ nộp đơn phá sản nhà hàng tại Mỹ nhiều kỷ lục từ 2018.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/31/471353184-n-1798709630-6083-1798710613.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=rDaC53a7m5sVSGmOK2hN-Q",
+    "link": "https://vnexpress.net/kinh-doanh-nha-hang-o-my-gap-kho-5162379.html",
+    "published_at": "Fri, 01 Jan 2027 06:20:50 +0700",
+    "createAt": "2026-12-31T23:20:50.000Z",
+    "thumbnail_blurhash": "LDL4c|Rs?u?I~84.EKMxiaMx?c?a"
+  },
+  {
+    "id": "https://vnexpress.net/nganh-tai-chinh-chau-a-doi-pho-tin-tac-bang-giao-dich-thu-cong-5162429.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Ngành tài chính châu Á đối phó tin tặc bằng giao dịch thủ công",
+    "description": "Trước làn sóng tấn công mạng bằng AI, một số tổ chức tài chính châu Á hạn chế dịch vụ số, quay lại giao dịch qua điện thoại, ký tay.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/31/growthnumberlinegreenmoneymark-4694-3160-1798714934.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=QUrM0KEwB6VsZQMeFQ3Etg",
+    "link": "https://vnexpress.net/nganh-tai-chinh-chau-a-doi-pho-tin-tac-bang-giao-dich-thu-cong-5162429.html",
+    "published_at": "Fri, 01 Jan 2027 06:32:58 +0700",
+    "createAt": "2026-12-31T23:32:58.000Z",
+    "thumbnail_blurhash": "L05qz;Dw;8.H-VxYrvnmoIn9oLV^"
+  },
+  {
+    "id": "https://vnexpress.net/nam-nguoi-viet-ban-tam-ve-gia-ca-5162281.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Năm người Việt bận tâm về giá cả",
+    "description": "Từ thịt rau đến từng bịch tã sữa, những biến động giá trở thành mối bận tâm chính của nhiều hộ gia đình Việt năm 2026.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/31/td5-1798701418-3270-1798702528.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Mfwja7bsUk-JYkH2_UE-KA",
+    "link": "https://vnexpress.net/nam-nguoi-viet-ban-tam-ve-gia-ca-5162281.html",
+    "published_at": "Fri, 01 Jan 2027 07:06:26 +0700",
+    "createAt": "2027-01-01T00:06:26.000Z",
+    "thumbnail_blurhash": "LSG*To=WSvkr}Z-UnMS5$*f4rqnl"
+  },
+  {
+    "id": "https://vnexpress.net/my-tang-thue-nhap-khau-oto-tu-canada-len-35-5162519.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Mỹ tăng thuế nhập khẩu ôtô từ Canada lên 35%",
+    "description": "Tổng thống Mỹ Donald Trump vừa nâng thuế nhập khẩu ôtô và linh kiện từ Canada lên 35%, cao hơn 10% so với trước đây.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2027/01/01/anhmanhinh20270101luc070708-17-7392-9653-1798762179.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=fZE27N2ZLAyEI4z_bkQg3A",
+    "link": "https://vnexpress.net/my-tang-thue-nhap-khau-oto-tu-canada-len-35-5162519.html",
+    "published_at": "Fri, 01 Jan 2027 07:16:43 +0700",
+    "createAt": "2027-01-01T00:16:43.000Z",
+    "thumbnail_blurhash": "L2BM}aXlo~?^?vT0NFr=$vt8kVNG"
   }
 ]
