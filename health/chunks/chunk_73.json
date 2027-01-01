@@ -154,5 +154,44 @@
     "published_at": "Fri, 01 Jan 2027 15:00:00 +0700",
     "createAt": "2027-01-01T08:00:00.000Z",
     "thumbnail_blurhash": "LaM7ihyYM{w]ysZ#ITT0XnZ~Nwo#"
+  },
+  {
+    "id": "https://vnexpress.net/khoi-u-vu-ac-tinh-nang-9-kg-sau-hai-nam-khong-dieu-tri-5162336.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Khối u vú ác tính nặng 9 kg sau hai năm không điều trị",
+    "description": "Uống thuốc nam suốt hai năm thay vì đi khám, người phụ nữ 49 tuổi nhập viện trong tình trạng suy kiệt với khối u vú nặng 9 kg.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2027/01/01/1798699286024-1798793765-1883-1798793782.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=K4alTcG6F1hSRchP41V4KQ",
+    "link": "https://vnexpress.net/khoi-u-vu-ac-tinh-nang-9-kg-sau-hai-nam-khong-dieu-tri-5162336.html",
+    "published_at": "Fri, 01 Jan 2027 15:57:06 +0700",
+    "createAt": "2027-01-01T08:57:06.000Z",
+    "thumbnail_blurhash": "LODc]ysmDit8~Cx]xuRj-pnjt7kC"
+  },
+  {
+    "id": "https://vnexpress.net/thu-hoi-hai-loai-mat-na-dat-set-5162592.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Thu hồi hai loại mặt nạ đất sét",
+    "description": "Cục Quản lý Dược yêu cầu thu hồi, tiêu hủy hai lô mặt nạ đất sét nha đam và ôliu được công ty MON đưa ra thị trường, do hết hạn công bố.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2027/01/01/anh-chup-man-hinh-luc-17987904-2123-8952-1798790513.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=BiRFZEOzOcqGkF9sztEjfg",
+    "link": "https://vnexpress.net/thu-hoi-hai-loai-mat-na-dat-set-5162592.html",
+    "published_at": "Fri, 01 Jan 2027 16:00:00 +0700",
+    "createAt": "2027-01-01T09:00:00.000Z",
+    "thumbnail_blurhash": "LQL#RSD$M^_M^*sXROn-kQxvRiaM"
+  },
+  {
+    "id": "https://vnexpress.net/4-loai-rau-quen-thuoc-giau-canxi-5162465.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "4 loại rau quen thuộc giàu canxi",
+    "description": "Cải chíp, đậu bắp, rau dền và cải bó xôi cung cấp canxi cùng chất xơ, vitamin và khoáng chất, giúp đa dạng nguồn dưỡng chất từ thực vật trong chế độ ăn hằng ngày.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/31/dau-bap-1798724398.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=cPCM80eCjw4SgQDYiKrOaw",
+    "link": "https://vnexpress.net/4-loai-rau-quen-thuoc-giau-canxi-5162465.html",
+    "published_at": "Fri, 01 Jan 2027 17:00:00 +0700",
+    "createAt": "2027-01-01T10:00:00.000Z",
+    "thumbnail_blurhash": "LcIYdIxv+~%0*HTJsqWV^QOEjwog"
   }
 ]
