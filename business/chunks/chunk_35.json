@@ -375,5 +375,31 @@
     "published_at": "Fri, 01 Jan 2027 17:11:00 +0700",
     "createAt": "2027-01-01T10:11:00.000Z",
     "thumbnail_blurhash": "LQD+}JW=R-oz~qt8WBt7%LIURixb"
+  },
+  {
+    "id": "https://vnexpress.net/nam-moi-ban-hop-voi-kenh-dau-tu-nao-5161529.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Năm mới, bạn hợp với kênh đầu tư nào?",
+    "description": "7 câu hỏi về thời gian, tài chính và phản ứng trước thua lỗ giúp bạn xác định nên tìm hiểu kênh đầu tư nào phù hợp cho năm mới.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/29/wm1-wm1-00567b5df0c0dcc54aa89e29d2-2581-9434-1798536868.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=k-7bplOH5527r174rJx8ww",
+    "link": "https://vnexpress.net/nam-moi-ban-hop-voi-kenh-dau-tu-nao-5161529.html",
+    "published_at": "Sat, 02 Jan 2027 00:05:00 +0700",
+    "createAt": "2027-01-01T17:05:00.000Z",
+    "thumbnail_blurhash": "LAF$b8IV9v%~}@00M{_2009arp$y"
+  },
+  {
+    "id": "https://vnexpress.net/elon-musk-co-them-gan-227-ty-usd-nam-2026-5162694.html",
+    "category_id": "business",
+    "category_name": "Kinh doanh",
+    "source": "VnExpress",
+    "title": "Elon Musk có thêm gần 227 tỷ USD năm 2026",
+    "description": "Hết năm 2026, tỷ phú Elon Musk sở hữu 953,2 tỷ USD, tăng gần 227 tỷ USD so với đầu năm và vượt quy mô GDP dự báo của một số quốc gia.",
+    "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2027/01/01/2026t162337z-rc26znau7izn-rtrm-6582-5119-1798811117.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=wwPk8KwRtFKvN6OevniSqg",
+    "link": "https://vnexpress.net/elon-musk-co-them-gan-227-ty-usd-nam-2026-5162694.html",
+    "published_at": "Sat, 02 Jan 2027 00:12:00 +0700",
+    "createAt": "2027-01-01T17:12:00.000Z",
+    "thumbnail_blurhash": "LBDS5gR500_NgOE20fg4F|r=icxu"
   }
 ]

@@ -1025,5 +1025,31 @@
     "published_at": "Fri, 01 Jan 2027 20:00:00 +0700",
     "createAt": "2027-01-01T13:00:00.000Z",
     "thumbnail_blurhash": "LEGuam00uODO~oIp8{M_%M%MV@s."
+  },
+  {
+    "id": "https://vnexpress.net/net-xuan-sac-mot-thoi-cua-nghe-si-bach-tuyet-5162558.html",
+    "category_id": "entertainment",
+    "category_name": "Giải trí",
+    "source": "VnExpress",
+    "title": "Nét xuân sắc một thời của nghệ sĩ Bạch Tuyết",
+    "description": "Thời trẻ, bên cạnh tài năng, nghệ sĩ Bạch Tuyết còn ghi dấu trên sân khấu và màn ảnh nhờ vẻ đẹp nền nã cùng đôi mắt giàu biểu cảm.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2027/01/01/280b219dca6-b5bee5c437087dc-1798789014.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=RZxgms0jfRi2pqlFYlXG5w",
+    "link": "https://vnexpress.net/net-xuan-sac-mot-thoi-cua-nghe-si-bach-tuyet-5162558.html",
+    "published_at": "Sat, 02 Jan 2027 00:00:00 +0700",
+    "createAt": "2027-01-01T17:00:00.000Z",
+    "thumbnail_blurhash": "LMFiPwIU_3%MIU~qxuxuof-;xuIU"
+  },
+  {
+    "id": "https://vnexpress.net/nha-van-huu-mai-mot-doi-can-man-viet-5162050.html",
+    "category_id": "entertainment",
+    "category_name": "Giải trí",
+    "source": "VnExpress",
+    "title": "Nhà văn Hữu Mai: Một đời cần mẫn viết",
+    "description": "Hữu Mai, tác giả \"Cao điểm cuối cùng\", \"Vùng trời\", \"Ông cố vấn\", trầm lặng giữa đời, khắt khe với chữ, thức trắng nhiều đêm viết lại bản thảo bị mối ăn.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/31/dai-tuong-vo-nguyen-giap-va-nh-7780-7982-1798651223.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=g57ZG-7lsg8VkTtPvvCQGw",
+    "link": "https://vnexpress.net/nha-van-huu-mai-mot-doi-can-man-viet-5162050.html",
+    "published_at": "Sat, 02 Jan 2027 00:00:00 +0700",
+    "createAt": "2027-01-01T17:00:00.000Z",
+    "thumbnail_blurhash": "LZJH]v-;~q%M%Mt7D%ayWBayj[WB"
   }
 ]
