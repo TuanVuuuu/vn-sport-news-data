@@ -1259,5 +1259,44 @@
     "published_at": "Thu, 31 Dec 2026 19:00:00 +0700",
     "createAt": "2026-12-31T12:00:00.000Z",
     "thumbnail_blurhash": "LdGum[xaD%WB?aWCE0WB~qt7IUWB"
+  },
+  {
+    "id": "https://vnexpress.net/ben-trong-ham-tru-an-tan-the-cua-gioi-sieu-giau-5161139.html",
+    "category_id": "life",
+    "category_name": "Đời sống",
+    "source": "VnExpress",
+    "title": "Bên trong hầm trú ẩn tận thế của giới siêu giàu",
+    "description": "Hầm chứa tên lửa Atlas 'F' ở Kansas xây dựng từ những năm 1960 được cải tạo thành khu căn hộ dưới lòng đất, đủ cho 75 người sống 5 năm không cần tiếp tế.",
+    "thumbnail_url": null,
+    "link": "https://vnexpress.net/ben-trong-ham-tru-an-tan-the-cua-gioi-sieu-giau-5161139.html",
+    "published_at": "Fri, 01 Jan 2027 06:00:00 +0700",
+    "createAt": "2026-12-31T23:00:00.000Z",
+    "thumbnail_blurhash": null
+  },
+  {
+    "id": "https://vnexpress.net/shipper-han-quoc-kho-vi-nhung-chung-cu-nha-giau-5161616.html",
+    "category_id": "life",
+    "category_name": "Đời sống",
+    "source": "VnExpress",
+    "title": "Shipper Hàn Quốc khổ vì những chung cư nhà giàu",
+    "description": "Nghiệp đoàn tài xế Hàn Quốc đánh dấu 263 chung cư hạn chế người giao hàng, hơn một nửa nằm ở hai quận nhà giàu Gangnam và Seocho.",
+    "thumbnail_url": "https://vcdn1-giadinh.vnecdn.net/2026/12/30/screenshot-at-1798568787-8949-1798568952.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=-wtZcxsOUkTZHE8WNzR69A",
+    "link": "https://vnexpress.net/shipper-han-quoc-kho-vi-nhung-chung-cu-nha-giau-5161616.html",
+    "published_at": "Fri, 01 Jan 2027 06:16:00 +0700",
+    "createAt": "2026-12-31T23:16:00.000Z",
+    "thumbnail_blurhash": "LOGu,n?b~q-p01M{IUjbNHD%M{Rj"
+  },
+  {
+    "id": "https://vnexpress.net/ong-bo-vang-nha-quan-4-con-bang-mot-nut-bam-5161631.html",
+    "category_id": "life",
+    "category_name": "Đời sống",
+    "source": "VnExpress",
+    "title": "Ông bố vắng nhà quản 4 con bằng một nút bấm",
+    "description": "Thường xuyên đi công tác, anh Nguyễn Khắc Điện viết ứng dụng nhắc giờ học, khóa TV từ xa để quản lý 4 đứa con ở nhà.",
+    "thumbnail_url": "https://vcdn1-giadinh.vnecdn.net/2026/12/31/1-1798690348-7180-1798691545.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Q51u4ClEebgiREZWR1Pztw",
+    "link": "https://vnexpress.net/ong-bo-vang-nha-quan-4-con-bang-mot-nut-bam-5161631.html",
+    "published_at": "Fri, 01 Jan 2027 06:29:00 +0700",
+    "createAt": "2026-12-31T23:29:00.000Z",
+    "thumbnail_blurhash": "LELd7t{e0xo#X.$krrW.9?=MbvJQ"
   }
 ]
