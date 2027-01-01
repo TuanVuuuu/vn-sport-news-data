@@ -1272,5 +1272,31 @@
     "published_at": "Fri, 01 Jan 2027 09:00:00 +0700",
     "createAt": "2027-01-01T02:00:00.000Z",
     "thumbnail_blurhash": "LOOp}k~V.A%2yDaJS%n$?bt74-t8"
+  },
+  {
+    "id": "https://vnexpress.net/nguoi-dan-tp-hcm-song-tho-trung-binh-76-7-tuoi-5162525.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Người dân TP HCM sống thọ trung bình 76,7 tuổi",
+    "description": "Tuổi thọ trung bình của người dân TP HCM năm 2026 ước đạt 76,7 tuổi, cao hơn gần hai năm so với mức 74,8 tuổi của cả nước.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2027/01/01/233a8498-1798763486-4696-1798763608.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1BwB4M4nauPFgzLwE72RLA",
+    "link": "https://vnexpress.net/nguoi-dan-tp-hcm-song-tho-trung-binh-76-7-tuoi-5162525.html",
+    "published_at": "Fri, 01 Jan 2027 10:00:00 +0700",
+    "createAt": "2027-01-01T03:00:00.000Z",
+    "thumbnail_blurhash": "LZJ8O@%1NLkD~pt6RObE%ft8jEog"
+  },
+  {
+    "id": "https://vnexpress.net/u-quai-trong-nao-co-nguy-hiem-5162478.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "U quái trong não có nguy hiểm?",
+    "description": "Tôi được chẩn đoán có khối u quái trong não. U này là gì, nguy hiểm không, có cần phẫu thuật? (Văn Toàn, 54 tuổi)",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/31/bs-ngan-phau-thuat-1798726443-8797-1798726651.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=nFAdBXZLTwyfxEolgU7GXA",
+    "link": "https://vnexpress.net/u-quai-trong-nao-co-nguy-hiem-5162478.html",
+    "published_at": "Fri, 01 Jan 2027 10:00:00 +0700",
+    "createAt": "2027-01-01T03:00:00.000Z",
+    "thumbnail_blurhash": "LXGA6TM}ai%M~lRit5V[tSRjV?Rn"
   }
 ]
