@@ -1,5 +1,5 @@
 {
-  "total_articles": 3423,
+  "total_articles": 3426,
   "files": [
     "chunk_1.json",
     "chunk_2.json",
@@ -44,7 +44,7 @@
     "copyright": "",
     "logo_url": "https://s.vnecdn.net/vnexpress/i/v20/logos/vne_logo_rss.png",
     "link": "https://vnexpress.net/rss/kinh-doanh.rss",
-    "last_updated": "Fri, 01 Jan 2027 09:41:07 +0700"
+    "last_updated": "Fri, 01 Jan 2027 11:51:01 +0700"
   },
-  "last_updated": "2027-01-01T04:51:01.402Z"
+  "last_updated": "2027-01-01T05:01:28.979Z"
 }
