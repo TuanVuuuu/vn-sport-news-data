@@ -505,5 +505,44 @@
     "published_at": "Fri, 01 Jan 2027 08:00:00 +0700",
     "createAt": "2027-01-01T01:00:00.000Z",
     "thumbnail_blurhash": "LVA-Ybp0t2ofyZXVobj]b{S7ayt7"
+  },
+  {
+    "id": "https://vnexpress.net/nguoi-dung-phat-hien-nguyen-tac-4-khong-tren-xe-tu-lai-cua-tesla-5162078.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Người dùng phát hiện nguyên tắc '4 không' trên xe tự lái của Tesla",
+    "description": "Chiếc Tesla Cybercab giá gần 30.000 USD không được chạy trên 80 km/h, cấm lên cao tốc, tránh mưa lớn và phải nằm im khi trời xuống -2 độ C.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/31/TeslaCybercab1-1798692063-1959-1798692618.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=3H_qHTcGmP7z1M1-UX76JQ",
+    "link": "https://vnexpress.net/nguoi-dung-phat-hien-nguyen-tac-4-khong-tren-xe-tu-lai-cua-tesla-5162078.html",
+    "published_at": "Fri, 01 Jan 2027 06:00:00 +0700",
+    "createAt": "2026-12-31T23:00:00.000Z",
+    "thumbnail_blurhash": "LLFYicNXIUo$_4D%V]xuNaIXt7-."
+  },
+  {
+    "id": "https://vnexpress.net/lang-lach-giua-pho-xe-may-dam-lien-tuc-hai-oto-5162086.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Lạng lách giữa phố, xe máy đâm liên tục hai ôtô",
+    "description": "Lấn làn vượt qua góc khuất của ôtô cùng chiều, nam thanh niên đâm vào ôtô ở hướng ngược chiều đâm hôm 30/12 tại QL21A, Trần Hưng Đạo.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/31/84e71f27ea2c413eaf5088c8626964-4192-6831-1798682125.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=WunfJIpl0Gf-JBUkv4fN7Q&t=image",
+    "link": "https://vnexpress.net/lang-lach-giua-pho-xe-may-dam-lien-tuc-hai-oto-5162086.html",
+    "published_at": "Fri, 01 Jan 2027 08:40:13 +0700",
+    "createAt": "2027-01-01T01:40:13.000Z",
+    "thumbnail_blurhash": "LFG98J~WD+E3T}.Tx]WX9Gt8xu%2"
+  },
+  {
+    "id": "https://vnexpress.net/camera-da-quet-vi-pham-giao-thong-the-nao-trong-2026-5162549.html",
+    "category_id": "vehicles",
+    "category_name": "Xe",
+    "source": "VnExpress",
+    "title": "Camera đã 'quét' vi phạm giao thông thế nào trong 2026?",
+    "description": "Camera AI được mở rộng tại nhiều địa phương, ghi nhận hàng trăm nghìn vi phạm, hỗ trợ điều tiết giao thông và thay đổi cách giám sát trên đường.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2027/01/01/81ce1a30-bb66-43d7-9e26-ea9c7968e9c8-1798769007.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Z9A1E30FvoQ-Vq3YnKpwNQ",
+    "link": "https://vnexpress.net/camera-da-quet-vi-pham-giao-thong-the-nao-trong-2026-5162549.html",
+    "published_at": "Fri, 01 Jan 2027 09:08:21 +0700",
+    "createAt": "2027-01-01T02:08:21.000Z",
+    "thumbnail_blurhash": "LOGRt|1l4;=[~9Adt7w@9bwbxZIq"
   }
 ]
