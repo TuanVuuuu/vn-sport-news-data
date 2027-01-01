@@ -1129,5 +1129,31 @@
     "published_at": "Fri, 01 Jan 2027 00:00:00 +0700",
     "createAt": "2026-12-31T17:00:00.000Z",
     "thumbnail_blurhash": "LDD0l@0e*KE2yG^I5uwbW[-3PExD"
+  },
+  {
+    "id": "https://vnexpress.net/nhung-chinh-sach-khoa-hoc-cong-nghe-thay-doi-trong-nam-2027-5161724.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Những chính sách khoa học công nghệ thay đổi trong năm 2027",
+    "description": "Năm 2027, nhiều chính sách khoa học công nghệ bắt đầu có hiệu lực, tác động đến cả hoạt động nghiên cứu, sản xuất, kinh doanh và đời sống.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/image004-5410-1798617852.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1yvYChFVV3YRcEEbUM5-gA",
+    "link": "https://vnexpress.net/nhung-chinh-sach-khoa-hoc-cong-nghe-thay-doi-trong-nam-2027-5161724.html",
+    "published_at": "Fri, 01 Jan 2027 07:00:00 +0700",
+    "createAt": "2027-01-01T00:00:00.000Z",
+    "thumbnail_blurhash": "L6A2cNv]00^nG[TM+Ep300nA$?D#"
+  },
+  {
+    "id": "https://vnexpress.net/benh-vien-tam-anh-dau-tu-hang-nghin-ty-dong-cho-y-te-cong-nghe-cao-5162492.html",
+    "category_id": "science-technology",
+    "category_name": "Khoa học công nghệ",
+    "source": "VnExpress",
+    "title": "Bệnh viện Tâm Anh đầu tư hàng nghìn tỷ đồng cho y tế công nghệ cao",
+    "description": "BVĐK Tâm Anh đầu tư gần 2.000 tỷ đồng cho hệ thống xạ trị proton của Mỹ, tiếp nhận công nghệ tế bào chữa ung thư, liên tục lập kỷ lục về số ca phẫu thuật với robot.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/31/1-1798730737-8668-1798731287.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=c5M9EGt6ahAWaxFOeOyyHA",
+    "link": "https://vnexpress.net/benh-vien-tam-anh-dau-tu-hang-nghin-ty-dong-cho-y-te-cong-nghe-cao-5162492.html",
+    "published_at": "Fri, 01 Jan 2027 07:30:00 +0700",
+    "createAt": "2027-01-01T00:30:00.000Z",
+    "thumbnail_blurhash": "LVODkN?bn~xv?wNHt7s:s,aeRioz"
   }
 ]

@@ -739,5 +739,57 @@
     "published_at": "Fri, 01 Jan 2027 06:00:00 +0700",
     "createAt": "2026-12-31T23:00:00.000Z",
     "thumbnail_blurhash": "LCIEtv4T9YbV*{~W%gRkt-x]M{jG"
+  },
+  {
+    "id": "https://vnexpress.net/dong-nguoi-ken-dac-o-metro-tp-hcm-dau-nam-moi-5162510.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Dòng người ken đặc ở metro TP HCM đầu năm mới",
+    "description": "Sau màn pháo hoa, metro TP HCM đông nghịt khách, tàu đến mọi người chen nhau lên, nhân viên phải chăng dây phân luồng từ xa để không hỗn loạn.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2027/01/01/233a2684-1798764309.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=5Y2DsoHgpb3Gz7Y4pQuqdg",
+    "link": "https://vnexpress.net/dong-nguoi-ken-dac-o-metro-tp-hcm-dau-nam-moi-5162510.html",
+    "published_at": "Fri, 01 Jan 2027 03:01:18 +0700",
+    "createAt": "2026-12-31T20:01:18.000Z",
+    "thumbnail_blurhash": "LKBpkP-;ngD%%i-:t3n$_4%NV?D%"
+  },
+  {
+    "id": "https://vnexpress.net/tp-hcm-du-kien-khoi-cong-dong-loat-12-du-an-dau-nam-5161896.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "TP HCM dự kiến khởi công đồng loạt 12 dự án đầu năm",
+    "description": "Đường liên cảng Cát Lái - Phú Hữu, mở rộng quốc lộ 22, bãi đỗ xe ngầm 5 tầng, hai tuyến metro kết nối Bình Dương cũ nằm trong 12 dự án TP HCM sẽ khởi công ngày 4/1.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/Anhmanhinh20261230luc152950-17-9974-1923-1798619757.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=ZQ3Zwy4MSAKBa2dtI59zEQ",
+    "link": "https://vnexpress.net/tp-hcm-du-kien-khoi-cong-dong-loat-12-du-an-dau-nam-5161896.html",
+    "published_at": "Fri, 01 Jan 2027 06:00:00 +0700",
+    "createAt": "2026-12-31T23:00:00.000Z",
+    "thumbnail_blurhash": "LHBE2M-;x@t7~q%OtRRO%Ls=ohRi"
+  },
+  {
+    "id": "https://vnexpress.net/ha-noi-se-dung-camera-ai-phat-hien-xe-vi-pham-vung-phat-thai-thap-5162219.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Hà Nội sẽ dùng camera AI phát hiện xe vi phạm vùng phát thải thấp",
+    "description": "Camera tại các cửa ngõ vùng phát thải thấp sẽ nhận dạng biển số, đối chiếu dữ liệu đăng kiểm, cấp phép và ghi nhận hình ảnh, thời gian, vị trí phương tiện vi phạm.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2027/01/01/233a2500-1798746280-9439-1798746296.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=j-1dYUzWjrEsmi3TMI6-GQ",
+    "link": "https://vnexpress.net/ha-noi-se-dung-camera-ai-phat-hien-xe-vi-pham-vung-phat-thai-thap-5162219.html",
+    "published_at": "Fri, 01 Jan 2027 07:00:00 +0700",
+    "createAt": "2027-01-01T00:00:00.000Z",
+    "thumbnail_blurhash": "L7D,=i?_xg[L~qCSQrb]H*yEy3JB"
+  },
+  {
+    "id": "https://vnexpress.net/giao-thua-tinh-lang-cua-4-000-nguoi-duoi-chan-bao-thap-tay-thien-5162505.html",
+    "category_id": "current-affairs",
+    "category_name": "Thời sự",
+    "source": "VnExpress",
+    "title": "Giao thừa tĩnh lặng của 4.000 người dưới chân bảo tháp Tây Thiên",
+    "description": "Khoảng 4.000 người cùng nâng đèn, đếm ngược trong tĩnh lặng và trao lời chúc bình an dưới chân đại bảo tháp Mandala Tây Thiên thời khắc bước sang năm 2027.",
+    "thumbnail_url": "https://vcdn1-giadinh.vnecdn.net/2027/01/01/anh1-1798761723-9812-1798761727.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=wjxhIHxGQao7jLQnrmDNdg",
+    "link": "https://vnexpress.net/giao-thua-tinh-lang-cua-4-000-nguoi-duoi-chan-bao-thap-tay-thien-5162505.html",
+    "published_at": "Fri, 01 Jan 2027 07:00:35 +0700",
+    "createAt": "2027-01-01T00:00:35.000Z",
+    "thumbnail_blurhash": "L2AI_G0K0D*800}[?iV40MJ6]otK"
   }
 ]
