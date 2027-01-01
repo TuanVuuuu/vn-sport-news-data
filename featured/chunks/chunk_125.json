@@ -401,5 +401,44 @@
     "published_at": "Fri, 01 Jan 2027 14:50:32 +0700",
     "createAt": "2027-01-01T07:50:32.000Z",
     "thumbnail_blurhash": "LSL}1-t8NI-p~XM_R$n%?cM{NZV@"
+  },
+  {
+    "id": "https://vnexpress.net/hon-1-000-nguoi-phu-tho-tro-thanh-cong-dan-thu-do-5162637.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Hơn 1.000 người Phú Thọ trở thành công dân Thủ đô",
+    "description": "TP Hà Nội tổ chức thành lập thôn, các tổ chức chính trị - xã hội tại hai thôn Mom và Bu Chằm (xã Thịnh Minh, tỉnh Phú Thọ) và chào đón hơn 1.000 nhân khẩu trở thành công dân Thủ đô.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2027/01/01/bv3-1798792326-2606-1798792330.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=nasszMJ0x1CL7WdLFLm8Kw",
+    "link": "https://vnexpress.net/hon-1-000-nguoi-phu-tho-tro-thanh-cong-dan-thu-do-5162637.html",
+    "published_at": "Fri, 01 Jan 2027 14:34:48 +0700",
+    "createAt": "2027-01-01T07:34:48.000Z",
+    "thumbnail_blurhash": "LKGtdGEeKixDC*t7=znh}sX69@g2"
+  },
+  {
+    "id": "https://vnexpress.net/cong-ty-trung-quoc-ra-mat-robot-than-tuong-5162508.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Công ty Trung Quốc ra mắt robot thần tượng",
+    "description": "Công ty Agibot giới thiệu Nora, robot hình người nữ có khả năng biểu diễn trên sân khấu, phục vụ các hoạt động giải trí và quảng bá.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2027/01/01/nora-1798742284-6589-1798743021.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=BfVnbWzJQ8bUDJ-C5JDlLA",
+    "link": "https://vnexpress.net/cong-ty-trung-quoc-ra-mat-robot-than-tuong-5162508.html",
+    "published_at": "Fri, 01 Jan 2027 15:00:00 +0700",
+    "createAt": "2027-01-01T08:00:00.000Z",
+    "thumbnail_blurhash": "LkLqtt~qIUspx^nhWBWBa#xuofRj"
+  },
+  {
+    "id": "https://vnexpress.net/huynh-hieu-minh-hat-ben-thuong-hai-don-2027-5162627.html",
+    "category_id": "featured",
+    "category_name": "Tin nổi bật",
+    "source": "VnExpress",
+    "title": "Huỳnh Hiểu Minh hát 'Bến Thượng Hải' đón 2027",
+    "description": "Tài tử Trung Quốc Huỳnh Hiểu Minh làm mới \"Bến Thượng Hải\", ca khúc chủ đề phim do anh đóng chính, trong đêm nhạc tạm biệt 2026.",
+    "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2027/01/01/minh-1798789126-6492-1798789475.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Up6kOiz3B0mq2CGADORecA",
+    "link": "https://vnexpress.net/huynh-hieu-minh-hat-ben-thuong-hai-don-2027-5162627.html",
+    "published_at": "Fri, 01 Jan 2027 15:42:48 +0700",
+    "createAt": "2027-01-01T08:42:48.000Z",
+    "thumbnail_blurhash": "LFFi0]00_29Z-h9a%MR.56s9~VD*"
   }
 ]
