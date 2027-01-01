@@ -1207,5 +1207,70 @@
     "published_at": "Fri, 01 Jan 2027 08:04:45 +0700",
     "createAt": "2027-01-01T01:04:45.000Z",
     "thumbnail_blurhash": "LlJ[9goffhxt~qV@aet6_3t7t7oz"
+  },
+  {
+    "id": "https://vnexpress.net/trat-khop-khuyu-tay-o-tre-co-nguy-hiem-5162476.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Trật khớp khuỷu tay ở trẻ có nguy hiểm?",
+    "description": "Con tôi 4 tuổi, sau khi ngã thì khó nâng tay lên, hay giữ cẳng tay sấp sát người nhưng không đau. Tình trạng này là gì, có nguy hiểm không? (Thu Hà, TP HCM)",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/31/image001-1798725843-9475-1798725901.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=vMRFiNUCoco78eaKUvt7dg",
+    "link": "https://vnexpress.net/trat-khop-khuyu-tay-o-tre-co-nguy-hiem-5162476.html",
+    "published_at": "Fri, 01 Jan 2027 09:00:00 +0700",
+    "createAt": "2027-01-01T02:00:00.000Z",
+    "thumbnail_blurhash": "LRIOe3_N9Z-;.8?bV@of%LM_RPV["
+  },
+  {
+    "id": "https://vnexpress.net/tiem-ha-co-khac-phuc-cam-lem-5162419.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Tiêm HA có khắc phục cằm lẹm?",
+    "description": "Cằm tôi hơi lẹm chẻ khiến gương mặt thiếu cân đối khi nhìn nghiêng và chính diện. Có thể khắc phục bằng tiêm HA không, hiệu quả duy trì bao lâu? (Vân Trang, Hà Nội)",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/31/anh-bs-trang-tham-kham-1798712-5834-6452-1798713072.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=k-JKphgi0pmh2DfmCc9kiQ",
+    "link": "https://vnexpress.net/tiem-ha-co-khac-phuc-cam-lem-5162419.html",
+    "published_at": "Fri, 01 Jan 2027 09:00:00 +0700",
+    "createAt": "2027-01-01T02:00:00.000Z",
+    "thumbnail_blurhash": "LWM%$Y00IUnj_Nxut7M{xt?bs:9F"
+  },
+  {
+    "id": "https://vnexpress.net/uong-mot-ly-ca-phe-moi-ngay-co-giup-phong-ung-thu-gan-5162395.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Uống một ly cà phê mỗi ngày có giúp phòng ung thư gan?",
+    "description": "Có thông tin cho biết người uống cà phê mỗi ngày giúp ngừa ung thư gan và các bệnh khác về gan, thực hư thế nào? (Nguyễn Tuấn, Hải Phòng)",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/31/ca-phe-den-tu-pha-1798710083-6822-1798710143.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=mW4-P237OrV5cr6sqNPChQ",
+    "link": "https://vnexpress.net/uong-mot-ly-ca-phe-moi-ngay-co-giup-phong-ung-thu-gan-5162395.html",
+    "published_at": "Fri, 01 Jan 2027 09:00:00 +0700",
+    "createAt": "2027-01-01T02:00:00.000Z",
+    "thumbnail_blurhash": "LcKAfp.7~8s*JXs;4pIo?ukD9bRQ"
+  },
+  {
+    "id": "https://vnexpress.net/bac-si-goi-y-thuc-pham-tot-cho-mat-tuoi-trung-nien-5162305.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Bác sĩ gợi ý thực phẩm tốt cho mắt tuổi trung niên",
+    "description": "Tăng cường thực phẩm chứa lutein, omega-3, vitamin trong rau, cá, trái cây và các loại hạt để hỗ trợ làm chậm quá trình lão hóa khi lớn tuổi.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/31/z6353975977681fd335c5bf-179870-7185-7282-1798701647.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=xUNxP0bT0V3OQuP62N6_Fw",
+    "link": "https://vnexpress.net/bac-si-goi-y-thuc-pham-tot-cho-mat-tuoi-trung-nien-5162305.html",
+    "published_at": "Fri, 01 Jan 2027 09:00:00 +0700",
+    "createAt": "2027-01-01T02:00:00.000Z",
+    "thumbnail_blurhash": "LsLp7|~kl8IY$Sb[x?%0i~RmX7t3"
+  },
+  {
+    "id": "https://vnexpress.net/do-ph-thuc-quan-co-giup-phat-hien-trao-nguoc-da-day-5162250.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Đo pH thực quản có giúp phát hiện trào ngược dạ dày?",
+    "description": "Tôi hay ợ nóng, đau tức ngực giống trào ngược dạ dày. Đo pH thực quản có giúp chẩn đoán bệnh trào ngược? (Ngọc Hạnh, 45 tuổi)",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/31/may-do-ph-1798692670-9481-1798703507.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=bbJGfNghtvous1JiiAxJlQ",
+    "link": "https://vnexpress.net/do-ph-thuc-quan-co-giup-phat-hien-trao-nguoc-da-day-5162250.html",
+    "published_at": "Fri, 01 Jan 2027 09:00:00 +0700",
+    "createAt": "2027-01-01T02:00:00.000Z",
+    "thumbnail_blurhash": "LOOp}k~V.A%2yDaJS%n$?bt74-t8"
   }
 ]
