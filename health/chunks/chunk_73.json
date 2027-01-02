@@ -531,5 +531,31 @@
     "published_at": "Sat, 02 Jan 2027 12:16:50 +0700",
     "createAt": "2027-01-02T05:16:50.000Z",
     "thumbnail_blurhash": "L4ExwZRS05~U?AMx0NoH03%0$$M~"
+  },
+  {
+    "id": "https://vnexpress.net/nhung-dau-hieu-ung-thu-de-bi-bo-qua-5151534.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Những dấu hiệu ung thư dễ bị bỏ qua",
+    "description": "Ung thư đôi khi biểu hiện qua những dấu hiệu ít ngờ tới như đau sau khi uống rượu, dễ gãy xương hoặc tăng canxi máu.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/03/aacbf976-b546ddfbf886328e8b-17-4155-4890-1796289042.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=DtoBRMlafF5zBAJFd6RUlQ",
+    "link": "https://vnexpress.net/nhung-dau-hieu-ung-thu-de-bi-bo-qua-5151534.html",
+    "published_at": "Sat, 02 Jan 2027 13:00:00 +0700",
+    "createAt": "2027-01-02T06:00:00.000Z",
+    "thumbnail_blurhash": "LWPs#S=erYwO?]NbSco}XnTJXmR%"
+  },
+  {
+    "id": "https://vnexpress.net/tien-man-kinh-co-gay-mat-ngu-keo-dai-5162489.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Tiền mãn kinh có gây mất ngủ kéo dài?",
+    "description": "Tôi 43 tuổi, tỉnh giấc lúc 2h-3h khó ngủ lại, có hôm trằn trọc đến gần sáng. Đây có phải dấu hiệu tiền mãn kinh không? (Kim Ngân, Cần Thơ)",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/31/ba-c-si-be-nh-vie-n-da-khoa-ta-9065-5174-1798730038.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=-xbQIu4vOyijb8D-9aGP5w",
+    "link": "https://vnexpress.net/tien-man-kinh-co-gay-mat-ngu-keo-dai-5162489.html",
+    "published_at": "Sat, 02 Jan 2027 13:00:00 +0700",
+    "createAt": "2027-01-02T06:00:00.000Z",
+    "thumbnail_blurhash": "LcK_5z-;00s;~qs:-;t7-oM_x]of"
   }
 ]
