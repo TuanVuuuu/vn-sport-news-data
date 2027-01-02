@@ -362,5 +362,44 @@
     "published_at": "Sat, 02 Jan 2027 10:00:00 +0700",
     "createAt": "2027-01-02T03:00:00.000Z",
     "thumbnail_blurhash": "LcHm.UL1wcer~V%MxYR,%1tkkWr="
+  },
+  {
+    "id": "https://vnexpress.net/hue-30-nam-truoc-5159028.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "Huế 30 năm trước",
+    "description": "Bộ bưu thiếp in hình điện Thái Hòa, lăng vua Nguyễn, cầu Trường Tiền được một người Huế sưu tầm, gợi lại cố đô khoảng 30 năm trước",
+    "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2027/01/01/img-1798810050.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=5XEvqYT7faT-Q-GCrli3WQ",
+    "link": "https://vnexpress.net/hue-30-nam-truoc-5159028.html",
+    "published_at": "Sat, 02 Jan 2027 07:00:00 +0700",
+    "createAt": "2027-01-02T00:00:00.000Z",
+    "thumbnail_blurhash": "LaGk?v?atSWV?wgOo}bH%hozoLWV"
+  },
+  {
+    "id": "https://vnexpress.net/booking-com-ngung-nhan-dat-phong-noi-dia-o-trung-quoc-5162797.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "Booking.com ngừng nhận đặt phòng nội địa ở Trung Quốc",
+    "description": "Từ 1/1, người dùng ở Trung Quốc đại lục không thể đặt mới khách sạn trong nước trên Booking.com, khi nền tảng điều chỉnh chiến lược kinh doanh.",
+    "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2027/01/02/ben-thuong-hai-trung-quoc-1798-1925-9350-1798865049.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=HTC7pIW6H1wQLYz0iY_bKQ",
+    "link": "https://vnexpress.net/booking-com-ngung-nhan-dat-phong-noi-dia-o-trung-quoc-5162797.html",
+    "published_at": "Sat, 02 Jan 2027 11:44:09 +0700",
+    "createAt": "2027-01-02T04:44:09.000Z",
+    "thumbnail_blurhash": "LUBM}v,:kDSPT#NeWBo#TMWrs,oL"
+  },
+  {
+    "id": "https://vnexpress.net/hang-nem-thinh-15-nam-hut-khach-o-cho-an-vat-hai-phong-5160583.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "Hàng nem thính 15 năm hút khách ở chợ ăn vặt Hải Phòng",
+    "description": "Mở từ 14h30, hàng nem thính của cô Cầm ở chợ Lương Văn Can nhiều hôm hết hàng trước 18h, thu hút cả khách Hà Nội đi food tour.",
+    "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2027/01/01/f94c20262075a32bfa64-1798815439.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=EJCq5KpLD6BI7o4G6Qyqqw",
+    "link": "https://vnexpress.net/hang-nem-thinh-15-nam-hut-khach-o-cho-an-vat-hai-phong-5160583.html",
+    "published_at": "Sat, 02 Jan 2027 13:16:01 +0700",
+    "createAt": "2027-01-02T06:16:01.000Z",
+    "thumbnail_blurhash": "LCH_JJF]5Y?vIzIwx^~V~UE29~^%"
   }
 ]
