@@ -414,5 +414,70 @@
     "published_at": "Sat, 02 Jan 2027 08:00:00 +0700",
     "createAt": "2027-01-02T01:00:00.000Z",
     "thumbnail_blurhash": "LEIXsZt19.t800XT9ERj9,SPx]kY"
+  },
+  {
+    "id": "https://vnexpress.net/4-loai-qua-nuoi-duong-loi-khuan-duong-ruot-5162486.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "4 loại quả nuôi dưỡng lợi khuẩn đường ruột",
+    "description": "Chuối, táo, lựu, dưa hấu chứa chất xơ cùng các hợp chất thực vật có lợi, góp phần duy trì sự đa dạng của hệ vi sinh đường ruột và hỗ trợ tiêu hóa.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/31/z5317896053326-ce7566bff627eca0ca68bc5586c885d1-1715944384-1798729146.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=xU5HrDMDxwKZhfJE995ikA",
+    "link": "https://vnexpress.net/4-loai-qua-nuoi-duong-loi-khuan-duong-ruot-5162486.html",
+    "published_at": "Sat, 02 Jan 2027 09:00:00 +0700",
+    "createAt": "2027-01-02T02:00:00.000Z",
+    "thumbnail_blurhash": "LQNI~A-..Ttmvf.T%LxuEmE4skt5"
+  },
+  {
+    "id": "https://vnexpress.net/mui-vaccine-cum-dau-tien-cua-hai-cuu-chien-binh-5162402.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Mũi vaccine cúm đầu tiên của hai cựu chiến binh",
+    "description": "Ông Phạm Hồng Phát, 69 tuổi, từng nghĩ cúm nhẹ như cảm lạnh, còn ông Nguyễn Văn Bạo, 77 tuổi, có lần uống thuốc cả tháng mới đỡ.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/31/cuu-chien-binh-tiem-cum-vnvc-1-9815-7139-1798711349.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=7AKPRIviqI5j2oaBAa1BJQ",
+    "link": "https://vnexpress.net/mui-vaccine-cum-dau-tien-cua-hai-cuu-chien-binh-5162402.html",
+    "published_at": "Sat, 02 Jan 2027 09:00:00 +0700",
+    "createAt": "2027-01-02T02:00:00.000Z",
+    "thumbnail_blurhash": "LQN^e;$+Xfo}_Nob-oWaoht6i^xa"
+  },
+  {
+    "id": "https://vnexpress.net/dau-dau-thanh-nien-27-tuoi-phat-hien-chay-mau-nao-5162680.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Đau đầu, thanh niên 27 tuổi phát hiện chảy máu não",
+    "description": "Thấy đau đầu, đặc biệt vùng sau gáy, thanh niên 27 tuổi đến viện kiểm tra, bác sĩ phát hiện chảy máu não, nguy hiểm tính mạng.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2027/01/01/982041904-n-png-1798802016-9138-1798802031.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=B_7WLym_mDD3fGfnbsSq9Q",
+    "link": "https://vnexpress.net/dau-dau-thanh-nien-27-tuoi-phat-hien-chay-mau-nao-5162680.html",
+    "published_at": "Sat, 02 Jan 2027 09:14:59 +0700",
+    "createAt": "2027-01-02T02:14:59.000Z",
+    "thumbnail_blurhash": "LEECwd-;00IU~qt74nM{IUayM{M{"
+  },
+  {
+    "id": "https://vnexpress.net/an-gi-tot-cho-mat-cua-tre-5162577.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Ăn gì tốt cho mắt của trẻ?",
+    "description": "Trẻ em cần được bổ sung đầy đủ các chất quan trọng cho mắt như vitamin A, C, E, DHA và chất chống oxy hóa để duy trì thị lực tốt.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2027/01/01/vne-hi-nh-1798773486-9425-1798773512.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Sca6Ygj1cEuwbgS0k2zmxQ",
+    "link": "https://vnexpress.net/an-gi-tot-cho-mat-cua-tre-5162577.html",
+    "published_at": "Sat, 02 Jan 2027 10:00:00 +0700",
+    "createAt": "2027-01-02T03:00:00.000Z",
+    "thumbnail_blurhash": "LFO|U.%G_2_3~o?wbHD$X9-;RjMx"
+  },
+  {
+    "id": "https://vnexpress.net/dieu-gi-xay-ra-voi-cholesterol-khi-an-du-chat-xo-hoa-tan-5162362.html",
+    "category_id": "health",
+    "category_name": "Sức khỏe",
+    "source": "VnExpress",
+    "title": "Điều gì xảy ra với cholesterol khi ăn đủ chất xơ hòa tan?",
+    "description": "Chế độ ăn đủ chất xơ hòa tan có thể giảm cholesterol xấu, hỗ trợ kiểm soát mỡ máu, hạn chế tích tụ mảng bám trong động mạch.",
+    "thumbnail_url": "https://vcdn1-suckhoe.vnecdn.net/2026/12/31/ye-n-ma-ch-ly-nguye-n-17987277-4561-6174-1798728400.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=iRt6l43arqQer3CcghN1lg",
+    "link": "https://vnexpress.net/dieu-gi-xay-ra-voi-cholesterol-khi-an-du-chat-xo-hoa-tan-5162362.html",
+    "published_at": "Sat, 02 Jan 2027 10:00:00 +0700",
+    "createAt": "2027-01-02T03:00:00.000Z",
+    "thumbnail_blurhash": "LJL|}j%LyG~p%KWUozoJ.9%MRjoh"
   }
 ]
