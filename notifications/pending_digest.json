@@ -1,3 +1,56 @@
 {
-  "featured": []
+  "featured": [
+    {
+      "id": "https://vnexpress.net/dao-tu-a1j-rapper-gen-z-da-nang-5154122.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Đào Tử A1J, rapper Gen Z đa năng",
+      "description": "Rapper gốc Việt Đào Tử A1J, 27 tuổi, viết nhạc bằng nhiều thứ tiếng để kể câu chuyện về cô gái trẻ lớn lên giữa hai nền văn hóa.",
+      "thumbnail_url": "https://vcdn1-giaitri.vnecdn.net/2027/01/01/dao-tu-a1j6332-1798814488-1332-1798814697.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=dYWziyrOCfhn-yEXpOp99w",
+      "link": "https://vnexpress.net/dao-tu-a1j-rapper-gen-z-da-nang-5154122.html",
+      "published_at": "Sat, 02 Jan 2027 06:00:00 +0700",
+      "createAt": "2027-01-01T23:00:00.000Z",
+      "thumbnail_blurhash": "LECP050fK5}Z,ItPS~rXI;wd-oIo"
+    },
+    {
+      "id": "https://vnexpress.net/ronaldo-khoi-dau-nam-2027-bang-that-bai-5162729.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Ronaldo khởi đầu năm 2027 bằng thất bại",
+      "description": "Cristiano Ronaldo sút trúng xà ngang rồi bị thay ra ở trận Al Nassr thua Al Hilal 0-1 tại vòng 17 Saudi Pro League ngày đầu năm 2027.",
+      "thumbnail_url": "https://vcdn1-thethao.vnecdn.net/2027/01/02/a-nh-ma-n-hi-nh-lu-c-179883518-5401-4701-1798835198.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=XUyMy5Jo6EJhwmG-8Hy6vw",
+      "link": "https://vnexpress.net/ronaldo-khoi-dau-nam-2027-bang-that-bai-5162729.html",
+      "published_at": "Sat, 02 Jan 2027 06:10:19 +0700",
+      "createAt": "2027-01-01T23:10:19.000Z",
+      "thumbnail_blurhash": "LCEM~lXr1O-M9UOIRDV?4jxuxoNG"
+    },
+    {
+      "id": "https://vnexpress.net/my-israel-mo-chien-dich-tan-cong-lon-vao-iran-5162735.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Iran bắt đầu đáp trả chiến dịch tấn công của Mỹ - Israel",
+      "description": "Iran phóng tên lửa nhằm vào các mục tiêu của Mỹ và Israel tại khu vực, nhằm đáp trả chiến dịch tấn công của đối phương.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/ap27002004796607-1798849651-2162-1798849715.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=iNUYgg74UHDwFu-Td62T3Q",
+      "link": "https://vnexpress.net/my-israel-mo-chien-dich-tan-cong-lon-vao-iran-5162735.html",
+      "published_at": "Sat, 02 Jan 2027 06:47:59 +0700",
+      "createAt": "2027-01-01T23:47:59.000Z",
+      "thumbnail_blurhash": "L37w+%I9IA-:00x^xvIV~8RiWBxa"
+    },
+    {
+      "id": "https://vnexpress.net/nhieu-co-phieu-bat-dong-san-mat-mot-nua-thi-gia-nam-2026-5162005.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Nhiều cổ phiếu bất động sản mất một nửa thị giá năm 2026",
+      "description": "Trung vị cổ phiếu bất động sản nhà ở đã giảm khoảng 40% trong năm qua, do thanh khoản thị trường bất động sản đi xuống và lãi suất cao.",
+      "thumbnail_url": "https://vcdn1-kinhdoanh.vnecdn.net/2027/01/01/settopthaybaibiendongcp-179881-2170-1788-1798817328.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=l7Z_5g1fP7j8BJ6BtZXVSQ",
+      "link": "https://vnexpress.net/nhieu-co-phieu-bat-dong-san-mat-mot-nua-thi-gia-nam-2026-5162005.html",
+      "published_at": "Sat, 02 Jan 2027 07:00:00 +0700",
+      "createAt": "2027-01-02T00:00:00.000Z",
+      "thumbnail_blurhash": "LkPZGoMyR*W=~Va1Rjf7_Mxanis."
+    }
+  ]
 }
