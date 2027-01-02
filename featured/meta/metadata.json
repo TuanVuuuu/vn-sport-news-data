@@ -1,5 +1,5 @@
 {
-  "total_articles": 12500,
+  "total_articles": 12502,
   "files": [
     "chunk_1.json",
     "chunk_2.json",
@@ -125,7 +125,8 @@
     "chunk_122.json",
     "chunk_123.json",
     "chunk_124.json",
-    "chunk_125.json"
+    "chunk_125.json",
+    "chunk_126.json"
   ],
   "channel": {
     "title": "Tin nổi bật - VnExpress RSS",
@@ -134,7 +135,7 @@
     "copyright": "",
     "logo_url": "https://s.vnecdn.net/vnexpress/i/v20/logos/vne_logo_rss.png",
     "link": "https://vnexpress.net/rss/tin-noi-bat.rss",
-    "last_updated": "Sat, 02 Jan 2027 18:21:09 +0700"
+    "last_updated": "Sat, 02 Jan 2027 21:01:34 +0700"
   },
-  "last_updated": "2027-01-02T14:01:33.503Z"
+  "last_updated": "2027-01-02T14:11:07.085Z"
 }
