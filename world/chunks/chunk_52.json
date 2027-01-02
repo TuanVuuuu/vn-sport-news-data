@@ -193,5 +193,31 @@
     "published_at": "Sat, 02 Jan 2027 05:00:00 +0700",
     "createAt": "2027-01-01T22:00:00.000Z",
     "thumbnail_blurhash": "L78|@aIVIqxt~pRjIVoIIp%Mt7M|"
+  },
+  {
+    "id": "https://vnexpress.net/loat-vu-no-o-nhieu-thanh-pho-lon-o-iran-5162732.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Loạt vụ nổ ở nhiều thành phố lớn ở Iran",
+    "description": "Truyền thông nhà nước Iran cho biết nhiều tiếng nổ lớn vang lên ở Tehran, Mashhad và Isfahan giữa lúc căng thẳng với Mỹ gia tăng.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/afpqw64g-v4-highres-topshotira-3071-7955-1798845610.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=mioDWOwwDDs7RcjRb5PyRQ",
+    "link": "https://vnexpress.net/loat-vu-no-o-nhieu-thanh-pho-lon-o-iran-5162732.html",
+    "published_at": "Sat, 02 Jan 2027 06:24:20 +0700",
+    "createAt": "2027-01-01T23:24:20.000Z",
+    "thumbnail_blurhash": "LsJi;AS6=_xG}=R*xFs.a~j[IqWC"
+  },
+  {
+    "id": "https://vnexpress.net/my-israel-mo-chien-dich-tan-cong-lon-vao-iran-5162735.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Mỹ - Israel mở chiến dịch tấn công lớn vào Iran",
+    "description": "Tổng thống Trump tuyên bố Mỹ - Israel mở chiến dịch tập kích quy mô lớn nhằm vào Iran, sau khi loạt vụ nổ lớn xảy ra ở nước này.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/AP26358862978609-2052-1798847039.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=cuUxafPSgQjgmOK9AfKp2A",
+    "link": "https://vnexpress.net/my-israel-mo-chien-dich-tan-cong-lon-vao-iran-5162735.html",
+    "published_at": "Sat, 02 Jan 2027 06:47:59 +0700",
+    "createAt": "2027-01-01T23:47:59.000Z",
+    "thumbnail_blurhash": "LBA0RJt*Ew}?~U%LNHV?XAjID*9a"
   }
 ]
