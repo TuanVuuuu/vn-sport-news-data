@@ -1,3 +1,82 @@
 {
-  "featured": []
+  "featured": [
+    {
+      "id": "https://vnexpress.net/my-israel-tan-cong-27-tinh-cua-iran-5162789-tong-thuat.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Mỹ - Israel tiến hành 4 đợt tập kích Iran trong ngày",
+      "description": "Không quân Israel và Mỹ thực hiện ít nhất 4 đợt không kích vào loạt mục tiêu ở Iran trong ngày đầu tiên nối lại chiến dịch tấn công.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/iSRAEL-1798878499-9393-1798878706.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=rt3zu1We4NT8-xfNvaM_dA&t=image",
+      "link": "https://vnexpress.net/my-israel-tan-cong-27-tinh-cua-iran-5162789-tong-thuat.html",
+      "published_at": "Sat, 02 Jan 2027 10:58:58 +0700",
+      "createAt": "2027-01-02T03:58:58.000Z",
+      "thumbnail_blurhash": "L9DS:t~qofxuIUWBxuM{D%M{j[WB"
+    },
+    {
+      "id": "https://vnexpress.net/ngay-chao-lua-trung-dong-bung-chay-tro-lai-5162801.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Ngày chảo lửa Trung Đông bùng cháy trở lại",
+      "description": "Sau nhiều tháng im ắng, Mỹ và Israel nối lại chiến dịch tập kích vào 27 tỉnh của Iran, châm ngòi đòn đáp trả từ Tehran vào loạt quốc gia Trung Đông.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/2027-01-02T031557Z-1981640476-RC23KPADWVYN-RTRMADP-3-IRAN-CRISIS-1-JPG-1798864860.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=NKacbgLpOZcAlr6-kjh6Sg",
+      "link": "https://vnexpress.net/ngay-chao-lua-trung-dong-bung-chay-tro-lai-5162801.html",
+      "published_at": "Sat, 02 Jan 2027 14:00:46 +0700",
+      "createAt": "2027-01-02T07:00:46.000Z",
+      "thumbnail_blurhash": "LWQ*}ID48_%%MLOrS4xVD$T0tRnM"
+    },
+    {
+      "id": "https://vnexpress.net/toa-nha-noi-lanh-tu-iran-du-hop-bi-pha-huy-hoan-toan-5162845.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Tòa nhà nơi lãnh tụ Iran dự họp 'bị phá hủy hoàn toàn'",
+      "description": "Hình ảnh được công bố cho thấy tòa nhà tại thành phố Mashhad, nơi Lãnh tụ Tối cao Iran được cho là đã dự họp, bị phá hủy hoàn toàn.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/iran-1798883594-1225-1798883600.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=BXn3Y2Xxuz4oaR9978LWvw",
+      "link": "https://vnexpress.net/toa-nha-noi-lanh-tu-iran-du-hop-bi-pha-huy-hoan-toan-5162845.html",
+      "published_at": "Sat, 02 Jan 2027 16:53:20 +0700",
+      "createAt": "2027-01-02T09:53:20.000Z",
+      "thumbnail_blurhash": "LbEfH5%2xuof~pt7oes:ofayRjt6"
+    },
+    {
+      "id": "https://vnexpress.net/nguoi-ke-chuyen-duoi-day-bien-bang-anh-5162604.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Người kể chuyện dưới đáy biển bằng ảnh",
+      "description": "Mang theo bộ máy ảnh nặng gần 4 kg, có khi phải nín thở lặn xuống 10 lần để chụp một sinh vật nhỏ, Đào Đặng Công Trung mong vẻ đẹp dưới đáy biển sẽ khiến người trên bờ bớt xả rác.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/wm1-wm1-anh-man-hinh-luc-179888327-6324-2345-1798883336.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=QDqumvIWXz8C2tlCjhLM1w",
+      "link": "https://vnexpress.net/nguoi-ke-chuyen-duoi-day-bien-bang-anh-5162604.html",
+      "published_at": "Sat, 02 Jan 2027 17:00:00 +0700",
+      "createAt": "2027-01-02T10:00:00.000Z",
+      "thumbnail_blurhash": "Lg8EjB#fjBS7OxS7n#r;W[WHb0a_"
+    },
+    {
+      "id": "https://vnexpress.net/dai-nhac-hoi-don-nam-moi-toan-nhan-vat-ai-tren-truyen-hinh-trung-quoc-5162855.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Đại nhạc hội đón năm mới toàn nhân vật AI trên truyền hình Trung Quốc",
+      "description": "Chương trình đón năm mới do đài An Huy và nền tảng iQIYI phối hợp sản xuất bằng AI từ MC, nghệ sĩ tới khán giả, gây tranh cãi trên mạng xã hội.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/VNEGala-1798881660-7917-1798881739.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=7uv6JJt40lNnbB2QwFzCkQ",
+      "link": "https://vnexpress.net/dai-nhac-hoi-don-nam-moi-toan-nhan-vat-ai-tren-truyen-hinh-trung-quoc-5162855.html",
+      "published_at": "Sat, 02 Jan 2027 17:22:33 +0700",
+      "createAt": "2027-01-02T10:22:33.000Z",
+      "thumbnail_blurhash": "LjLyl-xtE1jZ]~sTjJoI~9n$jbxG"
+    },
+    {
+      "id": "https://vnexpress.net/phong-vien-iraq-bi-khong-kich-ngay-tren-song-truc-tiep-5162868.html",
+      "category_id": "featured",
+      "category_name": "Tin nổi bật",
+      "source": "VnExpress",
+      "title": "Phóng viên Iraq bị không kích ngay trên sóng trực tiếp",
+      "description": "Một quay phim truyền hình ở Iraq thiệt mạng, nhiều phóng viên bị thương nặng khi trúng đòn không kích trong lúc đưa tin trực tiếp tại hiện trường vụ tấn công ngày 2/1.",
+      "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/Sequence021ezgifcomoptimize-17-6150-7483-1798888025.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=N8dsaVODvDFosXUdPaTZjQ&t=image",
+      "link": "https://vnexpress.net/phong-vien-iraq-bi-khong-kich-ngay-tren-song-truc-tiep-5162868.html",
+      "published_at": "Sat, 02 Jan 2027 18:13:54 +0700",
+      "createAt": "2027-01-02T11:13:54.000Z",
+      "thumbnail_blurhash": "LHFr9WI;={Eh~q%LE1-p?HbFM_xu"
+    }
+  ]
 }
