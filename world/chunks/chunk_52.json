@@ -232,5 +232,57 @@
     "published_at": "Sat, 02 Jan 2027 08:43:07 +0700",
     "createAt": "2027-01-02T01:43:07.000Z",
     "thumbnail_blurhash": "L06Hr;_N000000ng_2~qTbIqMc,U"
+  },
+  {
+    "id": "https://vnexpress.net/cuba-noi-co-so-bi-my-khong-kich-chi-co-uav-phong-thu-5162721.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Cuba nói cơ sở bị Mỹ không kích 'chỉ có UAV phòng thủ'",
+    "description": "Quan chức quân đội Cuba cho biết các thiết bị không người lái được sản xuất tại cơ sở bị Mỹ tập kích ở Havana \"chỉ có mục đích phòng thủ\".",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/afp-aa-1798857618-6929-1798857631.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=iAq3oftU57ALMX-rPFjEhg",
+    "link": "https://vnexpress.net/cuba-noi-co-so-bi-my-khong-kich-chi-co-uav-phong-thu-5162721.html",
+    "published_at": "Sat, 02 Jan 2027 09:40:31 +0700",
+    "createAt": "2027-01-02T02:40:31.000Z",
+    "thumbnail_blurhash": "LKF65=~qRj%MR4%Mxut6r;ROM{Rk"
+  },
+  {
+    "id": "https://vnexpress.net/phe-dan-chu-quyet-tam-cham-dut-cuoc-chien-o-iran-5162755.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Phe Dân chủ quyết tâm chấm dứt cuộc chiến ở Iran",
+    "description": "Phe Dân chủ tuyên bố sẽ thúc đẩy biện pháp buộc chấm dứt chiến sự với Iran ngay trong tuần tới, sau khi chính quyền Trump nối lại không kích quốc gia này.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/iran-jpeg-1798858220-7357-1798858806.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=jFY_B8g11ZkRESNj2o7Z_g",
+    "link": "https://vnexpress.net/phe-dan-chu-quyet-tam-cham-dut-cuoc-chien-o-iran-5162755.html",
+    "published_at": "Sat, 02 Jan 2027 10:23:50 +0700",
+    "createAt": "2027-01-02T03:23:50.000Z",
+    "thumbnail_blurhash": "L26Hv0.T%#yD009FMxR5Mx-:ofkD"
+  },
+  {
+    "id": "https://vnexpress.net/ong-trump-my-nham-vao-noi-hop-cua-lanh-tu-toi-cao-iran-5162774.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Ông Trump: Mỹ nhắm vào nơi họp của Lãnh tụ Tối cao Iran",
+    "description": "Tổng thống Trump cho biết Mỹ không kích nhắm vào nơi Lãnh tụ Tối cao Iran đang họp và có 50-70% khả năng ông Mojtaba Khamenei đã thiệt mạng.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/mojtaba-khamenei-jpeg-17988603-8827-6161-1798860760.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=S0_QyZ0QHpGZzWYWjuvqmA",
+    "link": "https://vnexpress.net/ong-trump-my-nham-vao-noi-hop-cua-lanh-tu-toi-cao-iran-5162774.html",
+    "published_at": "Sat, 02 Jan 2027 10:45:03 +0700",
+    "createAt": "2027-01-02T03:45:03.000Z",
+    "thumbnail_blurhash": "L7B{x^ER000L00=_?w={t-f5Z$NG"
+  },
+  {
+    "id": "https://vnexpress.net/my-israel-tan-cong-27-tinh-cua-iran-5162789.html",
+    "category_id": "world",
+    "category_name": "Thế giới",
+    "source": "VnExpress",
+    "title": "Mỹ - Israel tấn công 27 tỉnh của Iran",
+    "description": "Iran cho biết cuộc không kích của Mỹ - Israel rạng sáng 2/1 nhắm đến hơn 27 tỉnh trên khắp nước này, trong đó có cả khu vực dân cư.",
+    "thumbnail_url": "https://vcdn1-vnexpress.vnecdn.net/2027/01/02/afp-e3te3f6-v2-midres-topshoti-8852-7714-1798861878.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=eqWqC9wHAXw9-oohkU2ZMQ",
+    "link": "https://vnexpress.net/my-israel-tan-cong-27-tinh-cua-iran-5162789.html",
+    "published_at": "Sat, 02 Jan 2027 10:58:58 +0700",
+    "createAt": "2027-01-02T03:58:58.000Z",
+    "thumbnail_blurhash": "L03Ikvt756o#%4ogOFWYE2ae$zae"
   }
 ]

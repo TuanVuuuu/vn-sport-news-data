@@ -336,5 +336,31 @@
     "published_at": "Sat, 02 Jan 2027 09:00:00 +0700",
     "createAt": "2027-01-02T02:00:00.000Z",
     "thumbnail_blurhash": "LBD]0cI=9GD*_3-UD*E2~VNH%2-o"
+  },
+  {
+    "id": "https://vnexpress.net/lich-trinh-mot-ngay-an-choi-o-tp-hcm-dip-tet-duong-lich-5162657.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "Lịch trình một ngày ăn chơi ở TP HCM dịp Tết Dương lịch",
+    "description": "Ăn sáng quanh chợ Bến Thành, xem triển lãm dưới lòng đất, uống trà trong khách sạn trăm tuổi là gợi ý ăn chơi ở TP HCM dịp nghỉ lễ.",
+    "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2027/01/01/233a0716-1798816711-4916-1798817050.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=c6Pg-giIczSDSQ_rEb8fWQ",
+    "link": "https://vnexpress.net/lich-trinh-mot-ngay-an-choi-o-tp-hcm-dip-tet-duong-lich-5162657.html",
+    "published_at": "Sat, 02 Jan 2027 09:34:21 +0700",
+    "createAt": "2027-01-02T02:34:21.000Z",
+    "thumbnail_blurhash": "LOE{-CcFIo+[-?bKp0$~6Xo}aKM}"
+  },
+  {
+    "id": "https://vnexpress.net/quan-viet-o-london-hut-khach-nho-mon-nhau-kem-nuoc-mam-5161861.html",
+    "category_id": "travel",
+    "category_name": "Du lịch",
+    "source": "VnExpress",
+    "title": "Quán Việt ở London hút khách nhờ món nhậu, kem nước mắm",
+    "description": "Lai Rai bán bánh mì ban ngày, món nhậu kiểu bia hơi buổi tối, nhận danh hiệu Bib Gourmand của Michelin sau chưa đầy một năm mở cửa.",
+    "thumbnail_url": "https://vcdn1-dulich.vnecdn.net/2026/12/30/lai-rai-ghep-ngang-moi-1798515-9628-4401-1798618999.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=eZXbLJhdd8p3cPvQIlOb6w",
+    "link": "https://vnexpress.net/quan-viet-o-london-hut-khach-nho-mon-nhau-kem-nuoc-mam-5161861.html",
+    "published_at": "Sat, 02 Jan 2027 10:00:00 +0700",
+    "createAt": "2027-01-02T03:00:00.000Z",
+    "thumbnail_blurhash": "LcHm.UL1wcer~V%MxYR,%1tkkWr="
   }
 ]
